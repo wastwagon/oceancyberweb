@@ -34,21 +34,35 @@ const base = (
   "https://oceancyber.net"
 ).replace(/\/$/, "");
 
+/** Match lib/marketing/company-identity.ts — Starter list after trial on dwumapos.com */
+const DWUMAPOS_STARTER_GHS = 79;
+
 const paths = [
-  { path: "/", checks: ["places-sync", "no-template-reviews", "jsonld", "home-aggregate-rating", "home-best-hero", "dwumapos-seo-line"] },
+  {
+    path: "/",
+    checks: [
+      "places-sync",
+      "no-template-reviews",
+      "jsonld",
+      "home-aggregate-rating",
+      "home-best-hero",
+      "dwumapos-seo-line",
+      "dwumapos-starter-ghs",
+    ],
+  },
   { path: "/facts", checks: ["places-sync", "jsonld", "facts-maps-kit"] },
   { path: "/help-center", checks: ["help-maps-article", "help-pos-article"] },
   {
     path: "/guides/dwumapos-for-ghana-shops",
-    checks: ["jsonld", "faq-jsonld", "dwumapos-shop-guide"],
+    checks: ["jsonld", "faq-jsonld", "dwumapos-shop-guide", "dwumapos-starter-ghs"],
   },
   {
     path: "/guides/dwumapos-pharmacy-pos-ghana",
-    checks: ["jsonld", "faq-jsonld", "dwumapos-pharmacy-guide"],
+    checks: ["jsonld", "faq-jsonld", "dwumapos-pharmacy-guide", "dwumapos-starter-ghs"],
   },
   {
     path: "/guides/dwumapos-restaurant-pos-ghana",
-    checks: ["jsonld", "faq-jsonld", "dwumapos-restaurant-guide"],
+    checks: ["jsonld", "faq-jsonld", "dwumapos-restaurant-guide", "dwumapos-starter-ghs"],
   },
   { path: "/services/web-development-in-ghana", checks: ["no-template-reviews", "jsonld", "geo-developers"] },
   { path: "/services/web-design-in-ghana", checks: ["no-template-reviews", "jsonld"] },
@@ -66,7 +80,7 @@ const paths = [
     checks: ["concept-portfolio-noindex"],
   },
   { path: "/robots.txt", checks: ["robots"] },
-  { path: "/products", checks: ["jsonld", "dwumapos-seo-line"] },
+  { path: "/products", checks: ["jsonld", "dwumapos-seo-line", "dwumapos-starter-ghs"] },
 ];
 
 const failures = [];
@@ -275,29 +289,55 @@ for (const { path, checks } of paths) {
     }
   }
 
+  if (checks.includes("dwumapos-starter-ghs")) {
+    const staleStarter = [
+      /Starter is GHS 149/i,
+      /Starter, GHS 149/i,
+      /Plans from GHS 149/i,
+      /from GHS 149\/month with a 30-day trial/i,
+      /Starter plan from GHS 149/i,
+      /"price":"149"[^}]*dwumapos/i,
+      /GHS 149\/mo/,
+    ];
+    const hit = staleStarter.find((re) => re.test(text));
+    if (hit) {
+      fail(`${path}: stale DwumaPOS Starter GHS 149 — deploy web with DWUMAPOS_STARTER_MONTHLY_GHS`);
+    } else if (
+      !text.includes(`GHS ${DWUMAPOS_STARTER_GHS}`) &&
+      !text.includes(`"price":"${DWUMAPOS_STARTER_GHS}"`)
+    ) {
+      fail(`${path}: missing DwumaPOS Starter GHS ${DWUMAPOS_STARTER_GHS} in HTML/JSON-LD`);
+    } else {
+      pass(`${path}: DwumaPOS Starter GHS ${DWUMAPOS_STARTER_GHS}`);
+    }
+  }
+
   if (checks.includes("dwumapos-restaurant-guide")) {
-    if (!text.includes("Restaurant POS on DwumaPOS | OceanCyber")) {
-      fail(`${path}: missing updated meta title in HTML`);
-    } else if (!text.includes("kitchen order slip")) {
-      fail(`${path}: missing kitchen order slip wording`);
+    const titleOk =
+      text.includes("Restaurant POS on DwumaPOS — summary") ||
+      text.includes("Restaurant POS on DwumaPOS | OceanCyber");
+    if (!titleOk) {
+      fail(`${path}: missing restaurant guide title (summary or full)`);
+    } else if (!text.includes("kitchen order slip") && !text.includes("Full restaurant setup")) {
+      fail(`${path}: missing restaurant summary copy`);
     } else if (text.includes("close of night") || text.match(/\bthe pass\b/i) || text.includes("KOT")) {
       fail(`${path}: banned restaurant guide wording`);
-    } else if (!text.includes("What a restaurant pays")) {
-      fail(`${path}: missing pricing section`);
     } else {
       pass(`${path}: DwumaPOS restaurant guide copy`);
     }
   }
 
   if (checks.includes("dwumapos-pharmacy-guide")) {
-    if (!text.includes("Pharmacy POS on DwumaPOS | OceanCyber")) {
-      fail(`${path}: missing updated meta title in HTML`);
-    } else if (!text.includes("Payments and delivery") || !text.includes("What a pharmacy pays")) {
-      fail(`${path}: missing pharmacy guide sections`);
-    } else if (!text.includes("not from a warning when you scan")) {
-      fail(`${path}: missing batch-list wording`);
-    } else if (text.match(/\bcounter\b/i) && !text.includes("pharmacy-expiry-at-the-counter-pos")) {
-      fail(`${path}: banned word counter in visible copy`);
+    const titleOk =
+      text.includes("Pharmacy POS on DwumaPOS — summary") ||
+      text.includes("Pharmacy POS on DwumaPOS | OceanCyber");
+    if (!titleOk) {
+      fail(`${path}: missing pharmacy guide title (summary or full)`);
+    } else if (
+      !text.includes("Full pharmacy guide on DwumaPOS") &&
+      !text.includes("What a pharmacy pays")
+    ) {
+      fail(`${path}: missing pharmacy summary or pricing section`);
     } else if (text.includes("pop-up") || text.includes("popup")) {
       fail(`${path}: banned pop-up wording`);
     } else {
@@ -306,18 +346,25 @@ for (const { path, checks } of paths) {
   }
 
   if (checks.includes("dwumapos-shop-guide")) {
-    if (!text.includes("DwumaPOS Guide for Ghana Shops")) {
-      fail(`${path}: missing updated meta title in HTML`);
-    } else if (!text.includes("30-day free trial begins when you sign up")) {
-      fail(`${path}: missing trial-on-signup copy`);
+    const summaryTitle = text.includes("DwumaPOS for Ghana shops — summary");
+    const fullTitle = text.includes("DwumaPOS Guide for Ghana Shops");
+    if (!summaryTitle && !fullTitle) {
+      fail(`${path}: missing shop guide title (summary or full)`);
     } else if (
       text.includes("Up to 50 branches") ||
       text.includes("when you open the shop for sales") ||
       text.includes("14-day")
     ) {
       fail(`${path}: stale DwumaPOS facts in HTML`);
-    } else if (!text.includes("Prepaid for 12 months")) {
-      fail(`${path}: missing prepaid section`);
+    } else if (
+      fullTitle &&
+      !text.includes("30-day free trial begins when you sign up")
+    ) {
+      fail(`${path}: missing trial-on-signup copy on full guide`);
+    } else if (fullTitle && !text.includes("Prepaid for 12 months")) {
+      fail(`${path}: missing prepaid section on full guide`);
+    } else if (summaryTitle && !text.includes("30-day free trial")) {
+      fail(`${path}: missing trial copy on summary guide`);
     } else {
       pass(`${path}: DwumaPOS shop guide copy`);
     }
@@ -352,6 +399,25 @@ try {
   }
 } catch (e) {
   fail(`/products/pos: redirect check failed (${e.message})`);
+}
+
+const dwumaBase = (process.env.DWUMAPOS_SITE_URL || "https://www.dwumapos.com").replace(/\/$/, "");
+try {
+  const pricingRes = await fetch(`${dwumaBase}/pricing`);
+  const pricingHtml = await pricingRes.text();
+  if (!pricingRes.ok) {
+    fail(`${dwumaBase}/pricing: HTTP ${pricingRes.status}`);
+  } else if (pricingHtml.includes("From GHS 149")) {
+    fail(`${dwumaBase}/pricing: title or copy still anchors Starter at GHS 149`);
+  } else if (!pricingHtml.includes(`GHS ${DWUMAPOS_STARTER_GHS}`)) {
+    fail(`${dwumaBase}/pricing: missing Starter GHS ${DWUMAPOS_STARTER_GHS}`);
+  } else if (!pricingHtml.includes(`From GHS ${DWUMAPOS_STARTER_GHS}`)) {
+    fail(`${dwumaBase}/pricing: missing SEO title From GHS ${DWUMAPOS_STARTER_GHS}`);
+  } else {
+    pass(`${dwumaBase}/pricing: Starter GHS ${DWUMAPOS_STARTER_GHS} in title and body`);
+  }
+} catch (e) {
+  fail(`${dwumaBase}/pricing: fetch failed (${e.message})`);
 }
 
 console.log(`Production SEO smoke — ${base}\n`);

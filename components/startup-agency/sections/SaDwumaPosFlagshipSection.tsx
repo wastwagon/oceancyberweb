@@ -11,12 +11,13 @@ import {
   DWUMAPOS_RELATIONSHIP_LINE,
   DWUMAPOS_SIGNUP_URL,
   DWUMAPOS_SITE_URL,
+  DWUMAPOS_STARTER_MONTHLY_GHS,
   OCEANCYBER_CUSTOM_SITE_PITCH,
 } from "@/lib/marketing/company-identity";
 import { fadeUpProps, revealViewport, staggerDelay } from "@/lib/scroll-reveal";
 
 const plans = [
-  { name: "Starter", price: "GHS 149/mo", detail: "1 branch · 3 staff logins" },
+  { name: "Starter", price: `GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/mo`, detail: "1 branch · 3 staff logins" },
   { name: "Business", price: "GHS 249/mo", detail: "Up to 3 branches · 10 logins" },
   { name: "Scale", price: "GHS 399/mo", detail: "Up to 10 branches · 25 logins" },
 ] as const;

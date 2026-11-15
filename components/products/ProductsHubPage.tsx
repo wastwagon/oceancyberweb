@@ -11,6 +11,7 @@ import {
   DWUMAPOS_PRICING_URL,
   DWUMAPOS_RELATIONSHIP_LINE,
   DWUMAPOS_SIGNUP_URL,
+  DWUMAPOS_STARTER_MONTHLY_GHS,
   OCEANCYBER_CUSTOM_SITE_PITCH,
 } from "@/lib/marketing/company-identity";
 import { getPageHeroMotionVariants } from "@/lib/page-hero-motion";
@@ -41,7 +42,7 @@ const products = [
 ] as const;
 
 const dwumaPlans = [
-  { name: "Starter", price: "GHS 149/mo", branches: "1 branch · 3 logins" },
+  { name: "Starter", price: `GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/mo`, branches: "1 branch · 3 logins" },
   { name: "Business", price: "GHS 249/mo", branches: "Up to 3 branches · 10 logins" },
   { name: "Scale", price: "GHS 399/mo", branches: "Up to 10 branches · 25 logins" },
 ] as const;

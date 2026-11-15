@@ -1,4 +1,5 @@
 import { insightCoverPath } from "@/lib/insights/covers";
+import { DWUMAPOS_STARTER_MONTHLY_GHS } from "@/lib/marketing/company-identity";
 
 export type InsightLink = {
   href: string;
@@ -224,7 +225,9 @@ export const insightPosts: InsightPost[] = [
       },
       {
         heading: "Read POS guides when",
-        paragraphs: ["Use DwumaPOS (from GHS 149/month with a 30-day trial) or our short summary guides — then open dwumapos.com for full pricing and setup."],
+        paragraphs: [
+          `Use DwumaPOS (from GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month with a 30-day trial) or our short summary guides — then open dwumapos.com for full pricing and setup.`,
+        ],
         bullets: [
           "Staff sell at a physical counter or multiple branches.",
           "You need inventory, receipts, and branch reporting at the till.",
@@ -246,7 +249,7 @@ export const insightPosts: InsightPost[] = [
     date: "October 28, 2026",
     readTime: "4 min read",
     authorName: DEFAULT_INSIGHT_AUTHOR,
-    lastReviewed: "2026-11-01",
+    lastReviewed: "2026-11-15",
   },
   {
     slug: "google-maps-web-design-ghana-2026",

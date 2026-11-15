@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DWUMAPOS_STARTER_MONTHLY_GHS } from "@/lib/marketing/company-identity";
 import { SITE_CTA } from "@/lib/marketing/site-cta";
 import { withCanonical } from "@/lib/seo/canonical";
 import { extraIntentGuidePages } from "@/lib/seo/intent-guides-extra";
@@ -127,8 +128,7 @@ export function intentPagePath(page: Pick<IntentPage, "kind" | "slug">): string 
 }
 
 /** Shared DwumaPOS facts so the shop, restaurant, and pharmacy guides stay aligned. */
-const dwumaPlanSummary =
-  "Setting up the shop is free. Your 30-day free trial begins when you sign up, on Starter, Business or Scale. Subscribe in Billing before it ends to keep selling. After the trial, Starter is GHS 149 a month, Business is GHS 249 a month and Scale is GHS 399 a month. Billing is in cedis.";
+const dwumaPlanSummary = `Setting up the shop is free. Your 30-day free trial begins when you sign up, on Starter, Business or Scale. Subscribe in Billing before it ends to keep selling. After the trial, Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS} a month, Business is GHS 249 a month and Scale is GHS 399 a month. Billing is in cedis.`;
 
 const dwumaGuideLinks = {
   shop: { href: "/guides/dwumapos-for-ghana-shops", label: "DwumaPOS for Ghana shops" },
@@ -141,7 +141,7 @@ function dwumaVerticalPlansIntro(vertical: string): string {
 }
 
 const dwumaVerticalPlanBullets = [
-  "Starter, GHS 149 a month: 1 branch, unlimited products, 3 staff logins, an online shop on yourshop.dwumapos.com, pickup and delivery.",
+  `Starter, GHS ${DWUMAPOS_STARTER_MONTHLY_GHS} a month: 1 branch, unlimited products, 3 staff logins, an online shop on yourshop.dwumapos.com, pickup and delivery.`,
   "Business, GHS 249 a month (recommended): up to 3 branches, your own domain such as yourshop.com, stock transfers between branches, promotions, gift cards, loyalty and digital products.",
   "Scale, GHS 399 a month: up to 10 branches, payroll with SSNIT and PAYE, setup help, and offline sales kept for about 7 days.",
 ] as const;
@@ -157,9 +157,9 @@ const dwumaPlanTable: IntentTable = {
   rows: [
     [
       "Starter",
-      "149",
+      String(DWUMAPOS_STARTER_MONTHLY_GHS),
       "1 branch, unlimited products, 3 staff logins",
-      "Online shop on yourshop.dwumapos.com, pickup and delivery, delivery tools, 34 themes, POS Desktop keeps sales for about 3 days",
+      "Online shop on yourshop.dwumapos.com, pickup and delivery, Marketplace, 18 shop themes, POS Desktop keeps sales for about 3 days",
     ],
     [
       "Business (recommended)",
@@ -1164,7 +1164,7 @@ const coreIntentPages: readonly IntentPage[] = [
               caption: "DwumaPOS 12-month prepaid pricing",
               columns: ["Plan", "Monthly price", "12 months prepaid", "Works out to", "Then"],
               rows: [
-                ["Starter", "GHS 149", "GHS 1,428", "GHS 119/month", "GHS 149/month"],
+                ["Starter", `GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}`, "GHS 756", "GHS 63/month", `GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month`],
                 ["Business", "GHS 249", "GHS 1,788", "GHS 149/month", "GHS 249/month"],
                 ["Scale", "GHS 399", "GHS 3,348", "GHS 279/month", "GHS 399/month"],
               ],
@@ -1211,7 +1211,7 @@ const coreIntentPages: readonly IntentPage[] = [
       {
         question: "How much is DwumaPOS?",
         answer:
-          "Setting up is free, and every plan has a 30-day free trial. After that, Starter is GHS 149 a month, Business is GHS 249 a month and Scale is GHS 399 a month. You can pay monthly, or prepay 12 months: Starter GHS 1,428, Business GHS 1,788, Scale GHS 3,348. See the full grid at dwumapos.com/pricing, or call 054 308 0918.",
+          `Setting up is free, and every plan has a 30-day free trial. After that, Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS} a month, Business is GHS 249 a month and Scale is GHS 399 a month. You can pay monthly, or prepay 12 months: Starter GHS 756, Business GHS 1,788, Scale GHS 3,348. See the full grid at dwumapos.com/pricing, or call 054 308 0918.`,
       },
       {
         question: "What happens when my free trial ends?",
@@ -1397,7 +1397,7 @@ const coreIntentPages: readonly IntentPage[] = [
       {
         question: "How much is the restaurant POS?",
         answer:
-          "The plans are the same as for other shops. Setting up is free, and every plan has a 30-day free trial that begins when you sign up. Then Starter is GHS 149 a month, Business is GHS 249 a month and Scale is GHS 399 a month. See dwumapos.com/pricing for prepaid amounts.",
+          `The plans are the same as for other shops. Setting up is free, and every plan has a 30-day free trial that begins when you sign up. Then Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS} a month, Business is GHS 249 a month and Scale is GHS 399 a month. See dwumapos.com/pricing for prepaid amounts.`,
       },
       {
         question: "Who do I call about the POS?",
@@ -1550,7 +1550,7 @@ const coreIntentPages: readonly IntentPage[] = [
       {
         question: "How much is the pharmacy POS?",
         answer:
-          "The plans are the same as for other shops. Setting up is free, and every plan has a 30-day free trial that begins when you sign up. Then Starter is GHS 149 a month, Business is GHS 249 a month and Scale is GHS 399 a month. See dwumapos.com/pricing for prepaid amounts.",
+          `The plans are the same as for other shops. Setting up is free, and every plan has a 30-day free trial that begins when you sign up. Then Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS} a month, Business is GHS 249 a month and Scale is GHS 399 a month. See dwumapos.com/pricing for prepaid amounts.`,
       },
       {
         question: "Who do I call about the POS?",

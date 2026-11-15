@@ -5,8 +5,11 @@ import {
   DWUMAPOS_RELATIONSHIP_LINE,
   DWUMAPOS_SIGNUP_URL,
   DWUMAPOS_SITE_URL,
+  DWUMAPOS_STARTER_MONTHLY_GHS,
   OCEANCYBER_CUSTOM_SITE_PITCH,
 } from "@/lib/marketing/company-identity";
+
+const dwumaStarterPriceLine = `Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month (1 branch, 3 staff logins). Business is GHS 249/month (up to 3 branches, 10 logins). Scale is GHS 399/month (up to 10 branches, 25 logins).`;
 
 const canonicalShop = DWUMAPOS_SITE_URL;
 const canonicalRestaurant = `${DWUMAPOS_SITE_URL}/solutions/restaurant-pos-ghana`;
@@ -26,9 +29,9 @@ export const dwumaPosOceanIntentGuides: readonly IntentPage[] = [
     title: "DwumaPOS for Ghana shops",
     metaTitle: "DwumaPOS for Ghana shops — summary | OceanCyber",
     description:
-      "OceanCyber’s flagship POS for Ghana shops: one stock list for in your shop, online shop, and delivery. Plans from GHS 149/month with a 30-day trial.",
+      `OceanCyber’s flagship POS for Ghana shops: one stock list for in your shop, online shop, and delivery. Plans from GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month with a 30-day trial.`,
     openGraphLocale: "en_GH",
-    dateModified: "2026-11-01",
+    dateModified: "2026-11-15",
     canonicalExternal: canonicalShop,
     eyebrow: "Flagship product",
     image: "/images/articles/dwumapos-shop-ghana.png",
@@ -37,7 +40,7 @@ export const dwumaPosOceanIntentGuides: readonly IntentPage[] = [
       "DwumaPOS is POS software made by OceanCyber for Ghana shops that sell from live stock — not brochure-only websites. When WhatsApp and the POS disagree on stock, you oversell. DwumaPOS keeps the same products in your shop and on your online shop.",
     introParagraphs: [
       `${DWUMAPOS_RELATIONSHIP_LINE} ${OCEANCYBER_CUSTOM_SITE_PITCH}`,
-      `Starter is GHS 149/month (1 branch, 3 staff logins). Business is GHS 249/month (up to 3 branches, 10 logins). Scale is GHS 399/month (up to 10 branches, 25 logins). Every plan includes a 30-day free trial and an online shop. Connect your own Paystack or Hubtel account — customer MoMo and card payments go to you; DwumaPOS never holds buyer money.`,
+      `${dwumaStarterPriceLine} Every plan includes a 30-day free trial and an online shop. Connect your own Paystack or Hubtel account — customer MoMo and card payments go to you; DwumaPOS never holds buyer money.`,
     ],
     sections: [
       {
@@ -64,7 +67,7 @@ export const dwumaPosOceanIntentGuides: readonly IntentPage[] = [
       {
         question: "How much does DwumaPOS cost?",
         answer:
-          "After a 30-day free trial, Starter is GHS 149/month, Business GHS 249/month, and Scale GHS 399/month. See the live grid at dwumapos.com/pricing.",
+          `After a 30-day free trial, Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month, Business GHS 249/month, and Scale GHS 399/month. See the live grid at dwumapos.com/pricing.`,
       },
       {
         question: "Where do customer MoMo payments go?",
@@ -97,7 +100,7 @@ export const dwumaPosOceanIntentGuides: readonly IntentPage[] = [
     description:
       "DwumaPOS for chop bars, cafés, and takeaway in Ghana: kitchen orders, one stock list, online pickup and delivery. Summary with link to dwumapos.com.",
     openGraphLocale: "en_GH",
-    dateModified: "2026-11-01",
+    dateModified: "2026-11-15",
     canonicalExternal: canonicalRestaurant,
     eyebrow: "Flagship product",
     image: "/images/articles/dwumapos-restaurant-ghana.png",
@@ -153,7 +156,7 @@ export const dwumaPosOceanIntentGuides: readonly IntentPage[] = [
     description:
       "DwumaPOS for pharmacies and chemical shops in Ghana: batch and expiry on one stock list. Summary with link to dwumapos.com and online medicine compliance note.",
     openGraphLocale: "en_GH",
-    dateModified: "2026-11-01",
+    dateModified: "2026-11-15",
     canonicalExternal: canonicalPharmacy,
     eyebrow: "Flagship product",
     image: "/images/articles/dwumapos-pharmacy-pos-ghana.png",

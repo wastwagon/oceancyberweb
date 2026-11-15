@@ -1,6 +1,6 @@
 # OceanCyber marketing audit (P1)
 
-Last updated: 2026-11-01. Repo: `oceancyberweb-main`. Live checks: run after deploy against https://oceancyber.net.
+Last updated: 2026-11-15. Repo: `oceancyberweb-main`. Live checks: run after deploy against https://oceancyber.net. DwumaPOS Starter SEO anchor: GHS 79/mo (`DWUMAPOS_STARTER_MONTHLY_GHS`).
 
 ## JSON-LD inventory
 

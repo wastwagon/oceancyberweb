@@ -51,6 +51,9 @@ const companyIdentity = readFileSync(resolve(root, "lib/marketing/company-identi
 if (!companyIdentity.includes("built by OceanCyber.")) {
   failures.push("company-identity.ts: missing DWUMAPOS_SEO_LINK_SENTENCE_SUFFIX");
 }
+if (!companyIdentity.includes("DWUMAPOS_STARTER_MONTHLY_GHS = 79")) {
+  failures.push("company-identity.ts: DWUMAPOS_STARTER_MONTHLY_GHS must be 79");
+}
 
 const flagshipSection = readFileSync(
   resolve(root, "components/startup-agency/sections/SaDwumaPosFlagshipSection.tsx"),
@@ -198,6 +201,15 @@ if (!dwumaOceanGuides.includes("canonicalExternal:")) {
 }
 if (!dwumaOceanGuides.includes("30-day free trial")) {
   failures.push("dwumapos-ocean-guides.ts: trial copy missing");
+}
+if (!dwumaOceanGuides.includes("DWUMAPOS_STARTER_MONTHLY_GHS")) {
+  failures.push("dwumapos-ocean-guides.ts: must use DWUMAPOS_STARTER_MONTHLY_GHS for Starter price");
+} else if (dwumaOceanGuides.includes("GHS 149/month") || dwumaOceanGuides.includes("from GHS 149")) {
+  failures.push("dwumapos-ocean-guides.ts: stale Starter GHS 149");
+}
+const productJsonLd = readFileSync(resolve(root, "components/seo/DwumaPosProductJsonLd.tsx"), "utf8");
+if (productJsonLd.includes('"149"') || productJsonLd.includes("GHS 149")) {
+  failures.push("DwumaPosProductJsonLd.tsx: Starter offer must not use 149");
 }
 const stackGuides = readFileSync(resolve(root, "lib/seo/stack-and-payments-guides.ts"), "utf8");
 if (!stackGuides.includes("nextjs-website-development-ghana")) {

@@ -21,6 +21,9 @@ export const DWUMAPOS_SIGNUP_URL = "https://app.dwumapos.com/signup";
 
 export const DWUMAPOS_PRICING_URL = "https://www.dwumapos.com/pricing";
 
+/** Starter list price (GHS/mo after trial) — keep in sync with dwumapos.com/pricing. */
+export const DWUMAPOS_STARTER_MONTHLY_GHS = 79;
+
 export const DWUMAPOS_AI_URL = "https://www.dwumapos.com/ai";
 
 export const DWUMAPOS_ONE_LINE_PITCH =
