@@ -7,10 +7,12 @@ import {
 } from "@/lib/marketing/company-identity";
 
 const POS_REPLY =
-  "DwumaPOS is our flagship POS for Ghana shops — one stock list for in your shop, online shop, and delivery. " +
-  `Start a 30-day trial at ${DWUMAPOS_SIGNUP_URL} or read a short summary at /guides/dwumapos-for-ghana-shops. ` +
+  "DwumaPOS is website, POS, Marketplace, and shop delivery for Ghana shops, on one stock list. " +
+  "Starter is GHS 79/month. Business is GHS 249/month. " +
+  "Get started with 30 days on your own shop. Those 30 days start on Business. Then subscribe on Starter or stay on Business. " +
+  `Signup is ${DWUMAPOS_SIGNUP_URL}. The label is Get started. Read /guides/dwumapos-for-ghana-shops. ` +
   `Full product details live on ${DWUMAPOS_SITE_URL}. ` +
-  "For a custom website or ecommerce build with Paystack or MoMo, say “ecommerce” or open /services/ecommerce.";
+  "OceanCyber builds custom websites as separate work.";
 
 function isPosPlanningIntent(t: string): boolean {
   if (/\b(dwuma|dwumapos)\b/.test(t)) return true;
@@ -59,7 +61,7 @@ export function getLocalChatReply(userText: string): string {
   ) {
     return (
       `${AGENCY_WHAT_WE_ARE} in Accra (${AGENCY_IDENTITY_GHANA}). ` +
-      "We design in Figma and build websites and mobile apps with our own team — see /about or /services."
+      "We are not a studio. We design in Figma and build websites and mobile apps with our own Accra team — see /about or /services."
     );
   }
 

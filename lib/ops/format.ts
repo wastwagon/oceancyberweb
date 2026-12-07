@@ -15,7 +15,7 @@ export function sourceLabel(source: string | null | undefined): string {
   if (source === "chat") return "Chat";
   if (source === "intake_wizard") return "Interactive intake";
   if (source === "proposal_request") return "Proposal request";
-  if (source === "help_center_feedback") return "Help center feedback";
+  if (source === "help_center_feedback") return "Help centre feedback";
   if (source === "namecheap_unified_checkout") return "Namecheap unified checkout";
   if (source === "website_to_app_quote") return "Website-to-Mobile App Conversion Quote";
   if (source === "security_assessment") return "Security self-assessment";

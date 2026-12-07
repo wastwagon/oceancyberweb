@@ -1,5 +1,8 @@
 import { insightCoverPath } from "@/lib/insights/covers";
-import { DWUMAPOS_STARTER_MONTHLY_GHS } from "@/lib/marketing/company-identity";
+import {
+  DWUMAPOS_PRODUCT_SENTENCE,
+  DWUMAPOS_TRIAL_SENTENCES,
+} from "@/lib/marketing/company-identity";
 
 export type InsightLink = {
   href: string;
@@ -167,12 +170,12 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "ecommerce-growth-ghana",
-    title: "Preparing for Ghana's US$1 Billion E‑commerce Boom in 2025",
+    title: "Preparing for Ghana's US$1 Billion E-commerce Boom in 2025",
     excerpt:
       "What merchants and marketplaces should invest in now—logistics, payments, and ops systems—to capture Ghana's accelerating online retail growth.",
     paragraphs: [
-      "Ghana's e-commerce trajectory is less about storefront aesthetics and more about fulfillment truth: accurate delivery windows, returns policies customers trust, and payment options that match how people actually pay on mobile.",
-      "Operators preparing for the next growth wave should prioritize inventory visibility, carrier integrations with realistic SLA messaging, and checkout flows that surface fees before confirmation. Campaign traffic amplifies weak ops faster than it fixes them.",
+      "Ghana's e-commerce trajectory is less about storefront aesthetics and more about whether delivery windows, returns, and mobile payments match how people in Ghana actually buy.",
+      "Operators preparing for the next growth wave should prioritise inventory visibility, carrier integrations with realistic SLA messaging, and checkout flows that surface fees before confirmation. Campaign traffic amplifies weak ops faster than it fixes them.",
       "Platform choices should support scale without re-platforming every year — catalogue tooling, promo engines, and reporting that finance and marketing both trust. Teams that build operational muscle early compound gains when demand spikes.",
     ],
     image: insightCoverPath("ecommerce-growth-ghana"),
@@ -201,18 +204,18 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "pos-vs-ecommerce-ghana-2026",
-    title: "In-store POS vs an ecommerce website in Ghana",
+    title: "POS in the shop vs a website in Ghana",
     excerpt:
-      "Counter sales, branches, and MoMo at the till are not the same problem as a Paystack checkout online — here is how to choose and where OceanCyber fits.",
+      "Counter sales, branches, and MoMo on the POS are not the same problem as a Paystack checkout online — here is how to choose and where OceanCyber fits.",
     paragraphs: [
-      "Retail teams in Ghana often ask for “a system to sell” when they mean two different things: staff ringing up walk-in customers at a branch, or customers paying on a website or app. Mixing the two in one brief leads to wrong budgets and the wrong vendor.",
-      "OceanCyber designs and builds marketing sites and ecommerce stores — catalogue, checkout, Paystack and Mobile Money, delivery notes — from GHS 6,000 upward. That is custom or platform-led web commerce, not counter POS software.",
-      "In-store POS — live stock, branches, kitchen or pharmacy workflows — is DwumaPOS, our flagship product on dwumapos.com. OceanCyber builds custom websites and ecommerce stores separately when you need a bespoke build rather than shop-scale POS software.",
+      "Retail teams in Ghana often ask for “a system to sell” when they mean two different things: staff selling to walk-in customers at a branch, or customers paying on a website or app. Mixing the two in one brief leads to wrong budgets and the wrong vendor.",
+      "OceanCyber designs and builds marketing sites and ecommerce stores — product list, checkout, Paystack and Mobile Money, delivery notes — from GHS 6,000, GHS 14,500, and GHS 30,000. That is a custom website, not DwumaPOS.",
+      `${DWUMAPOS_PRODUCT_SENTENCE} OceanCyber custom websites stay a separate offer.`,
     ],
     sections: [
       {
         heading: "Choose ecommerce when",
-        paragraphs: ["OceanCyber can scope and build the storefront and checkout."],
+        paragraphs: ["OceanCyber can scope and build the website and checkout."],
         bullets: [
           "Customers discover products online and pay before pickup or delivery.",
           "You need SEO, campaigns, and a branded domain.",
@@ -226,11 +229,11 @@ export const insightPosts: InsightPost[] = [
       {
         heading: "Read POS guides when",
         paragraphs: [
-          `Use DwumaPOS (from GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month with a 30-day trial) or our short summary guides — then open dwumapos.com for full pricing and setup.`,
+          `${DWUMAPOS_PRODUCT_SENTENCE} Starter is GHS 79/month. Business is GHS 249/month. ${DWUMAPOS_TRIAL_SENTENCES}`,
         ],
         bullets: [
           "Staff sell at a physical counter or multiple branches.",
-          "You need inventory, receipts, and branch reporting at the till.",
+          "You need stock, receipts, and branch reporting on the POS.",
           "You want DwumaPOS plan comparisons in Ghana cedis.",
         ],
         links: [
@@ -241,7 +244,7 @@ export const insightPosts: InsightPost[] = [
       },
     ],
     related: [
-      { href: "/help-center", label: "Help center — POS vs ecommerce article" },
+      { href: "/help-center", label: "Help centre — POS vs e-commerce article" },
       { href: "/guides/accept-mobile-money-paystack", label: "Mobile Money and Paystack" },
     ],
     image: insightCoverPath("pos-vs-ecommerce-ghana-2026"),
@@ -249,7 +252,7 @@ export const insightPosts: InsightPost[] = [
     date: "October 28, 2026",
     readTime: "4 min read",
     authorName: DEFAULT_INSIGHT_AUTHOR,
-    lastReviewed: "2026-11-15",
+    lastReviewed: "2026-12-07",
   },
   {
     slug: "google-maps-web-design-ghana-2026",
@@ -274,7 +277,7 @@ export const insightPosts: InsightPost[] = [
         paragraphs: ["Use Company facts for paste-ready GBP description, services, and Q&A."],
         links: [
           { href: "/facts", label: "Company facts & Maps kit" },
-          { href: "/help-center", label: "Help center" },
+          { href: "/help-center", label: "Help centre" },
         ],
       },
     ],

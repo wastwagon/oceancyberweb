@@ -221,7 +221,7 @@ export const mainHeaderDropdownContent: Record<
         link: "/tools/proposal",
       },
       {
-        heading: "Help center",
+        heading: "Help centre",
         description: "Answers to common questions about onboarding and delivery.",
         link: "/help-center",
       },

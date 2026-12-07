@@ -113,7 +113,7 @@ export const industryCatalog: IndustryCatalogEntry[] = [
     shortTitle: "Logistics",
     description:
       "Fleet, warehouse, and last-mile platforms that improve visibility from depot to doorstep.",
-    navDescription: "Tracking, dispatch, and fulfillment software for movers of goods.",
+    navDescription: "Tracking, dispatch, and fulfilment software for movers of goods.",
     image: "/images/industries/logistics.png",
     services: [
       "Fleet & dispatch systems",

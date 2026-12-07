@@ -14,7 +14,7 @@ export const deliveryPhases: readonly DeliveryPhase[] = [
     step: 1,
     title: "Scope in cedis",
     body: "You share pages, payments, and your launch date. We match Startup, Professional, or Enterprise and list what is not included before you sign.",
-    bullets: ["Written GHS quote", "Domain and hosting separate", "Milestone plan in Ghana cedis"],
+    bullets: ["Written GHS quote", "Domain and hosting priced separately", "Milestone plan in Ghana cedis"],
   },
   {
     step: 2,
@@ -32,6 +32,6 @@ export const deliveryPhases: readonly DeliveryPhase[] = [
     step: 4,
     title: "Test and launch",
     body: "We test on real Android and iOS devices, fix launch blockers, and hand over access plus the support window in your package.",
-    bullets: ["Device QA", "Search basics checked", "30–180 days support by tier"],
+    bullets: ["Tested on real phones", "Page titles set for Google", "Support for 30, 90, or 180 days, by package"],
   },
 ];

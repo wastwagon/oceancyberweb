@@ -28,7 +28,7 @@ export function LegalPublisherNotice() {
       </p>
       <p className="mt-3">{DWUMAPOS_RELATIONSHIP_LINE}</p>
       <p className="mt-3">
-        Subscription terms for DwumaPOS (POS software for Ghana) are on{" "}
+        Subscription terms for DwumaPOS are on{" "}
         <Link
           href={`${DWUMAPOS_SITE_URL}/terms`}
           className="sa-text-link"

@@ -6,7 +6,7 @@ export const metadata: Metadata = withCanonical(
   {
     title: "Web, mobile, and cybersecurity services in Accra, Ghana",
     description:
-      "Web, mobile, ecommerce, UI/UX, cybersecurity, and hosting from OceanCyber in Accra — fixed GHS packages from GHS 6,000. Accra and Ghana local guides linked on the hub.",
+      "Web, mobile, e-commerce, UI/UX, security consulting, and hosting from OceanCyber in Accra — fixed GHS packages from GHS 6,000. Accra and Ghana local guides linked on the hub.",
   },
   "/services",
 );

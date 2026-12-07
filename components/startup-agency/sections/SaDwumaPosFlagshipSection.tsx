@@ -6,20 +6,30 @@ import Link from "next/link";
 import { SaSectionHeader } from "@/components/startup-agency/SaSectionHeader";
 import { DwumaPosSeoLinkSentence } from "@/components/marketing/DwumaPosSeoLinkSentence";
 import {
-  DWUMAPOS_ONE_LINE_PITCH,
+  DWUMAPOS_ENTERPRISE_URL,
+  DWUMAPOS_PAYMENTS_LINE,
   DWUMAPOS_PRICING_URL,
   DWUMAPOS_RELATIONSHIP_LINE,
   DWUMAPOS_SIGNUP_URL,
   DWUMAPOS_SITE_URL,
   DWUMAPOS_STARTER_MONTHLY_GHS,
+  DWUMAPOS_TRIAL_SENTENCES,
+  DWUMAPOS_YEARLY_LINE,
   OCEANCYBER_CUSTOM_SITE_PITCH,
 } from "@/lib/marketing/company-identity";
 import { fadeUpProps, revealViewport, staggerDelay } from "@/lib/scroll-reveal";
 
 const plans = [
-  { name: "Starter", price: `GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/mo`, detail: "1 branch · 3 staff logins" },
-  { name: "Business", price: "GHS 249/mo", detail: "Up to 3 branches · 10 logins" },
-  { name: "Scale", price: "GHS 399/mo", detail: "Up to 10 branches · 25 logins" },
+  {
+    name: "Starter",
+    price: `GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month`,
+    detail: "1 branch · 3 staff. Offline on POS Desktop for up to 3 days. Unlimited products.",
+  },
+  {
+    name: "Business",
+    price: "GHS 249/month",
+    detail: "Up to 3 branches · 10 staff. Offline on POS Desktop for up to 7 days. Unlimited products.",
+  },
 ] as const;
 
 export function SaDwumaPosFlagshipSection() {
@@ -35,7 +45,6 @@ export function SaDwumaPosFlagshipSection() {
           <SaSectionHeader
             eyebrow="Flagship product"
             title="DwumaPOS for shops that sell"
-            subtitle={DWUMAPOS_ONE_LINE_PITCH}
           />
         </motion.div>
 
@@ -56,7 +65,7 @@ export function SaDwumaPosFlagshipSection() {
           {DWUMAPOS_RELATIONSHIP_LINE} {OCEANCYBER_CUSTOM_SITE_PITCH}
         </motion.p>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
           {plans.map((plan, index) => (
             <motion.div
               key={plan.name}
@@ -86,7 +95,7 @@ export function SaDwumaPosFlagshipSection() {
             rel="noopener noreferrer"
           >
             <Store className="h-4 w-4" aria-hidden />
-            Start 30-day free trial
+            Get started
           </Link>
           <Link
             href={DWUMAPOS_SITE_URL}
@@ -106,6 +115,17 @@ export function SaDwumaPosFlagshipSection() {
             Full pricing
           </Link>
         </motion.div>
+
+        <p className="mx-auto mt-4 max-w-xl text-center text-sm text-sa-muted/80">
+          {DWUMAPOS_TRIAL_SENTENCES}
+        </p>
+        <p className="mx-auto mt-3 max-w-xl text-center text-xs text-sa-muted/70">
+          More than 3 branches is Enterprise.{" "}
+          <Link href={DWUMAPOS_ENTERPRISE_URL} className="sa-text-link" target="_blank" rel="noopener noreferrer">
+            Ask DwumaPOS
+          </Link>
+          . {DWUMAPOS_YEARLY_LINE} {DWUMAPOS_PAYMENTS_LINE}
+        </p>
 
         <p className="mx-auto mt-8 max-w-xl text-center text-xs text-sa-muted/60">
           Need a short summary on OceanCyber?{" "}

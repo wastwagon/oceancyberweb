@@ -16,7 +16,7 @@ const content: ServicePageContent = {
   heroSuffix: "",
   heroHighlightTone: "white",
   heroDescription:
-    "Online stores for Accra retailers and Ghana-wide sellers — catalogue, checkout, Paystack and Mobile Money, from GHS 6,000.",
+    "Online stores for Accra retailers and Ghana-wide sellers — catalogue, checkout, Paystack and Mobile Money, from GHS 6,000. For a shop that sells in the shop and on a website from one stock list, use DwumaPOS (Starter GHS 79/month, Business GHS 249/month) at https://www.dwumapos.com/pricing. OceanCyber still builds custom websites when the shop wants a bespoke site.",
   heroCtaLabel: serviceHeroCta.label,
   heroCtaHref: serviceHeroCta.href,
   showAtAGlance: true,

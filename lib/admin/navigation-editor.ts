@@ -242,7 +242,7 @@ export function buildMenuPreset(kind: string): AdminNavMenu {
           },
           {
             ...createEmptyNavItem(30),
-            heading: "Help center",
+            heading: "Help centre",
             href: "/help-center",
             description: "Answers to common questions about onboarding and delivery.",
           },

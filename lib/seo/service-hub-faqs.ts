@@ -49,7 +49,7 @@ export const serviceHubFaqs: Record<string, readonly ServiceFaqJsonLdItem[]> = {
   "/services/ecommerce": [
     {
       q: "Can customers pay with Mobile Money?",
-      a: "Yes. Stores include Paystack and MoMo checkout with webhook reconciliation on Professional packages and above.",
+      a: "Yes. Stores include Paystack and MoMo. On Professional and above, payments are matched to your sales records.",
     },
     {
       q: "Starting price for an online store?",
@@ -60,12 +60,12 @@ export const serviceHubFaqs: Record<string, readonly ServiceFaqJsonLdItem[]> = {
   ],
   "/services/cybersecurity": [
     {
-      q: "What do security assessments cover?",
-      a: "Focused reviews of sites, apps, and hosting for misconfiguration, weak auth, and exposed admin — with a prioritised fix list.",
+      q: "What do security reviews cover?",
+      a: "We look at sites, apps, and hosting for common problems: wrong settings, weak passwords, and admin pages left open. You get a fix list in order of importance.",
     },
     {
       q: "Are you a licensed cybersecurity or managed security services provider?",
-      a: "No. We provide security consulting — assessments, hardening, and remediation sprints. We do not sell regulated monitoring or managed SOC services.",
+      a: "No. We review and fix. We do not watch your systems 24 hours a day, and we are not a managed security company.",
     },
     depositFaq,
   ],

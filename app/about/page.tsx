@@ -266,7 +266,7 @@ export default function AboutPage() {
                       "Named client sites in portfolio",
                       "One office, in Accra",
                       `Team of ${googleBusinessProfile.teamSize}`,
-                      "12 industry verticals served",
+                      "12 industries",
                     ].map((line) => (
                       <li
                         key={line}

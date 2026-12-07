@@ -224,13 +224,13 @@ export class ContactService {
       query: dto.query || null,
     };
 
-    const message = `Help center feedback: article=${dto.articleId} helpful=${
+    const message = `Help centre feedback: article=${dto.articleId} helpful=${
       dto.helpful ? "yes" : "no"
     } issue=${dto.issue || "-"} query=${dto.query || "-"}`;
 
     await this.prisma.contact.create({
       data: {
-        name: "Help center visitor",
+        name: "Help centre visitor",
         email: "help-center-feedback@oceancyber.local",
         phone: null,
         message,

@@ -7,11 +7,14 @@ import { DwumaPosSeoLinkSentence } from "@/components/marketing/DwumaPosSeoLinkS
 import { SaPageAmbient } from "@/components/startup-agency/SaPageAmbient";
 import { SaSectionHeader } from "@/components/startup-agency/SaSectionHeader";
 import {
-  DWUMAPOS_ONE_LINE_PITCH,
+  DWUMAPOS_ENTERPRISE_URL,
+  DWUMAPOS_PAYMENTS_LINE,
   DWUMAPOS_PRICING_URL,
   DWUMAPOS_RELATIONSHIP_LINE,
   DWUMAPOS_SIGNUP_URL,
   DWUMAPOS_STARTER_MONTHLY_GHS,
+  DWUMAPOS_TRIAL_SENTENCES,
+  DWUMAPOS_YEARLY_LINE,
   OCEANCYBER_CUSTOM_SITE_PITCH,
 } from "@/lib/marketing/company-identity";
 import { getPageHeroMotionVariants } from "@/lib/page-hero-motion";
@@ -42,9 +45,16 @@ const products = [
 ] as const;
 
 const dwumaPlans = [
-  { name: "Starter", price: `GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/mo`, branches: "1 branch · 3 logins" },
-  { name: "Business", price: "GHS 249/mo", branches: "Up to 3 branches · 10 logins" },
-  { name: "Scale", price: "GHS 399/mo", branches: "Up to 10 branches · 25 logins" },
+  {
+    name: "Starter",
+    price: `GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month`,
+    branches: "1 branch · 3 staff. Offline on POS Desktop for up to 3 days. Unlimited products.",
+  },
+  {
+    name: "Business",
+    price: "GHS 249/month",
+    branches: "Up to 3 branches · 10 staff. Offline on POS Desktop for up to 7 days. Unlimited products.",
+  },
 ] as const;
 
 export function ProductsHubPage() {
@@ -84,8 +94,8 @@ export function ProductsHubPage() {
           <motion.div {...fadeUpProps}>
             <SaSectionHeader
               eyebrow="Flagship product"
-              title="DwumaPOS (POS software for Ghana)"
-              subtitle={DWUMAPOS_ONE_LINE_PITCH}
+              title="DwumaPOS for Ghana shops"
+              subtitle={DWUMAPOS_YEARLY_LINE}
             />
           </motion.div>
           <motion.p
@@ -96,7 +106,7 @@ export function ProductsHubPage() {
           >
             {DWUMAPOS_RELATIONSHIP_LINE} {OCEANCYBER_CUSTOM_SITE_PITCH}
           </motion.p>
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
             {dwumaPlans.map((plan, index) => (
               <motion.div
                 key={plan.name}
@@ -113,8 +123,11 @@ export function ProductsHubPage() {
             ))}
           </div>
           <p className="mx-auto mt-6 max-w-xl text-center text-xs text-sa-muted/70">
-            30-day free trial on Starter, Business, or Scale. Customer MoMo and card payments go to
-            the Paystack or Hubtel account you connect — DwumaPOS never holds buyer money.
+            More than 3 branches is Enterprise.{" "}
+            <Link href={DWUMAPOS_ENTERPRISE_URL} className="sa-text-link" target="_blank" rel="noopener noreferrer">
+              Ask DwumaPOS
+            </Link>
+            . {DWUMAPOS_PAYMENTS_LINE}
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link
@@ -124,7 +137,7 @@ export function ProductsHubPage() {
               rel="noopener noreferrer"
             >
               <Store className="h-4 w-4" aria-hidden />
-              Start free trial
+              Get started
             </Link>
             <Link
               href={DWUMAPOS_PRICING_URL}
@@ -142,6 +155,9 @@ export function ProductsHubPage() {
               Short summary guide
             </Link>
           </div>
+          <p className="mx-auto mt-4 max-w-xl text-center text-sm text-sa-muted/80">
+            {DWUMAPOS_TRIAL_SENTENCES}
+          </p>
         </div>
       </section>
 

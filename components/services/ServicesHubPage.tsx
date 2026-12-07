@@ -43,12 +43,12 @@ const services: ServiceCard[] = [
   {
     title: "UI/UX & Brand Design",
     description:
-      "Research, wireframes, and Figma files your team can build from — packages from GHS 3,500.",
+      "We learn how customers use the product, sketch the pages, and hand over Figma files a developer can build from — from GHS 3,500.",
     image: serviceImages.uiUxBrand,
     services: [
-      "Brand identity and visual language",
-      "UX research and journey mapping",
-      "Figma prototypes and design systems",
+      "Logo, colours, and type",
+      "How customers move through the product",
+      "Clickable Figma pages and a shared set of buttons and layouts",
     ],
     href: "/services/ui-ux-design",
   },
@@ -82,9 +82,9 @@ const services: ServiceCard[] = [
       "Turn an existing website into an App Store and Play Store release — scoped quote with clear milestones.",
     image: serviceImages.mobileApps,
     services: [
-      "Website architecture audit",
-      "Mobile UX conversion plan",
-      "Scoped quote with milestones",
+      "A review of the current website",
+      "A plan for the phone app",
+      "A written quote with milestones",
     ],
     href: "/services/website-to-mobile-app",
   },
@@ -96,19 +96,19 @@ const services: ServiceCard[] = [
     services: [
       "Catalogue and checkout",
       "Paystack and MoMo",
-      "Inventory-ready ops",
+      "Stock and orders your team can run",
     ],
     href: "/services/ecommerce",
   },
   {
-    title: "Security consulting",
+    title: "Security Consulting",
     description:
-      "Consultation from GHS 4,500 — assessments and hardening, not managed security services or 24/7 monitoring.",
+      "From GHS 4,500 — we review the site or app and fix the weak spots. Not a 24/7 monitoring service.",
     image: serviceImages.cyberSecurity,
     services: [
-      "Security assessments",
-      "Hardening and remediation",
-      "Incident readiness",
+      "Security reviews",
+      "Fixes for the problems we find",
+      "A plan if something goes wrong",
     ],
     href: "/services/cybersecurity",
   },
@@ -254,8 +254,8 @@ export function ServicesHubPage() {
             Technologies and payments
           </h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-sa-muted/80">
-            Stack and MoMo guides for custom OceanCyber builds — distinct from DwumaPOS shop
-            checkout on dwumapos.com.
+            Stack and MoMo guides for custom OceanCyber websites. DwumaPOS shops connect
+            Paystack or Hubtel inside DwumaPOS.
           </p>
           <ul className="mt-6 columns-1 gap-x-8 text-sm sm:columns-2">
             {stackAndPaymentsGuideLinks.map((item) => (

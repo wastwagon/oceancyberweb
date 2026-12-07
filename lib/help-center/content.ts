@@ -125,11 +125,11 @@ export const defaultHelpArticles: HelpArticle[] = [
   },
   {
     id: "pos-vs-ecommerce",
-    title: "In-store POS vs ecommerce website",
+    title: "POS in the shop vs a website",
     category: "websites",
     audience: "everyone",
     body:
-      "OceanCyber builds marketing sites and ecommerce stores (Paystack, Mobile Money, catalogue checkout). DwumaPOS is our flagship POS — one stock list for in your shop, online shop, and delivery on dwumapos.com. Pick ecommerce for a custom web build; use DwumaPOS when you sell from live stock and MoMo at shop scale.",
+      "OceanCyber builds custom websites (Paystack, Mobile Money, and checkout) from GHS 6,000. DwumaPOS is website, POS, Marketplace, and shop delivery for Ghana shops, on one stock list. Starter is GHS 79/month. Business is GHS 249/month. Get started with 30 days on your own shop. Those 30 days start on Business. Then subscribe on Starter or stay on Business.",
     actions: [
       { label: "E-commerce service", href: "/services/ecommerce" },
       { label: "DwumaPOS for shops", href: "/guides/dwumapos-for-ghana-shops" },

@@ -52,7 +52,7 @@ export const LEAD_SOURCE_OPTIONS = [
   { value: "proposal_request", label: "Proposal request" },
   { value: "project_calculator", label: "Project calculator" },
   { value: "chat", label: "Chat" },
-  { value: "help_center_feedback", label: "Help center feedback" },
+  { value: "help_center_feedback", label: "Help centre feedback" },
   { value: "website_to_app_quote", label: "Website-to-app quote" },
   { value: "security_assessment", label: "Security self-assessment" },
   { value: "newsletter_signup", label: "Newsletter signup" },

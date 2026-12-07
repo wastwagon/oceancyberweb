@@ -140,7 +140,7 @@ export function geoMarketFaqs(
     return [
       {
         question: `Best web designers in ${place}?`,
-        answer: `UI/UX and web design for Ghana brands — wireframes, visuals, then our developers build it in the same office. ${reviews}.`,
+        answer: `UI/UX and web design for Ghana brands — page layouts, then visuals, then our developers build it in the same office. ${reviews}.`,
       },
     ];
   }

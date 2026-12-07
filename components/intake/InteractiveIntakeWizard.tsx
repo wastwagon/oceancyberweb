@@ -20,13 +20,13 @@ const SERVICE_OPTIONS = [
   "Website build",
   "Mobile app",
   "E-commerce store",
-  "In-store POS (planning only)",
+  "POS in the shop (planning only)",
   "Security consulting",
   "Ongoing support",
   "Local growth (Google Business Profile, SEO)",
 ] as const;
 
-const POS_PLANNING_OPTION = "In-store POS (planning only)" as const;
+const POS_PLANNING_OPTION = "POS in the shop (planning only)" as const;
 
 const BUDGET_OPTIONS = [
   "Under GHS 10,000",
@@ -268,9 +268,10 @@ export function InteractiveIntakeWizard({ initialTopic }: InteractiveIntakeWizar
               <aside className="rounded-sa-lg border border-sa-border bg-sa-surface/60 p-4 text-sm leading-relaxed text-sa-muted">
                 <p className="font-medium text-white">DwumaPOS vs custom OceanCyber builds</p>
                 <p className="mt-2">
-                  DwumaPOS is our flagship POS for Ghana shops — one stock list for in your shop,
-                  online shop, and delivery. For a custom website or ecommerce store with MoMo, keep
-                  E-commerce store selected.
+                  DwumaPOS is website, POS, Marketplace, and shop delivery for Ghana shops, on one
+                  stock list. Starter is GHS 79/month. Business is GHS 249/month. Get started with 30
+                  days on your own shop. Those 30 days start on Business. Then subscribe on Starter
+                  or stay on Business. For a custom website, keep E-commerce store selected.
                 </p>
                 <ul className="mt-3 space-y-1.5">
                   <li>

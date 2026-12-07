@@ -86,7 +86,7 @@ export const servicesCapabilityMenuItems: readonly ServicesGeoNavItem[] = [
   },
   {
     heading: "Security consulting",
-    description: "Assessments and hardening from GHS 4,500.",
+    description: "Reviews and fixes from GHS 4,500.",
     link: "/services/cybersecurity",
   },
 ];

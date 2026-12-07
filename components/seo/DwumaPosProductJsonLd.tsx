@@ -3,6 +3,7 @@ import {
   DWUMAPOS_ONE_LINE_PITCH,
   DWUMAPOS_SITE_URL,
   DWUMAPOS_STARTER_MONTHLY_GHS,
+  DWUMAPOS_TRIAL_SENTENCES,
   LEGAL_COMPANY_NAME,
 } from "@/lib/marketing/company-identity";
 
@@ -26,7 +27,7 @@ export function DwumaPosProductJsonLd() {
       "@type": "Offer",
       priceCurrency: "GHS",
       price: String(DWUMAPOS_STARTER_MONTHLY_GHS),
-      description: `Starter plan from GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month after 30-day trial — see dwumapos.com/pricing`,
+      description: `Starter GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month. Business GHS 249/month. ${DWUMAPOS_TRIAL_SENTENCES}`,
       url: `${DWUMAPOS_SITE_URL}/pricing`,
     },
     publisher: {

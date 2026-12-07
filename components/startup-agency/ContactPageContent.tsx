@@ -37,7 +37,7 @@ const SERVICE_OPTIONS = [
   { value: "ecommerce", label: "E-commerce store" },
   { value: "cybersecurity", label: "Security consulting" },
   { value: "hosting", label: "Hosting / domains" },
-  { value: "dwumapos", label: "DwumaPOS (POS software)" },
+  { value: "dwumapos", label: "DwumaPOS (website, POS, and shop delivery)" },
   { value: "other", label: "Other" },
 ] as const;
 

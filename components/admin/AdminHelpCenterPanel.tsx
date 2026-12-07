@@ -60,7 +60,7 @@ export function AdminHelpCenterPanel({
             <BookOpen size={16} />
           </div>
           <div>
-            <h2 className="font-heading text-xl font-bold text-white">Help center feedback</h2>
+            <h2 className="font-heading text-xl font-bold text-white">Help centre feedback</h2>
             <p className="mt-1 text-[11px] font-medium text-sa-muted/60">
               {active?.totalFeedback ?? 0} responses in this window
             </p>

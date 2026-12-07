@@ -208,7 +208,7 @@ export const geoServiceTopics: readonly GeoServiceTopic[] = [
     accraFocus:
       "UI/UX and brand design for Accra teams — Figma screens and the build from the same office.",
     ghanaFocus:
-      "Product and brand design for Ghana startups and SMEs. Research, wireframes, and design systems that Accra engineers can build without rework.",
+      "Product and brand design for Ghana startups and SMEs. Research, page layouts, and a shared set of colours and buttons that our Accra engineers can build without starting over.",
     deliverables: [
       "Brand UX packages from GHS 3,500",
       "Figma prototypes your team can click before build",

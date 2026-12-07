@@ -65,7 +65,7 @@ export const logisticsIndustryContent: IndustryPageContent = {
       result: "Improved pick accuracy and stock reconciliation.",
     },
     {
-      title: "Marketplace fulfillment",
+      title: "Marketplace fulfilment",
       client: "E-commerce enabler",
       result: "Unified tracking across multiple last-mile partners.",
     },
@@ -232,7 +232,7 @@ export const mediaEntertainmentIndustryContent: IndustryPageContent = {
   heroSuffix: " & entertainment",
   heroHighlightTone: "white",
   heroDescription:
-    "Streaming, publishing, and fan engagement products for creators, studios, and broadcasters building African audiences.",
+    "Streaming, publishing, and fan products for creators, production companies, and broadcasters building African audiences.",
   pills: ["Streaming", "Content platforms", "Subscriptions"],
   solutionsEyebrow: "Solutions",
   solutionsTitle: "Audience-first products",
@@ -240,8 +240,8 @@ export const mediaEntertainmentIndustryContent: IndustryPageContent = {
     "Monetization, discovery, and delivery tuned for mobile-heavy consumption.",
   services: [
     {
-      title: "Streaming & OTT platforms",
-      description: "Catalog, playback, and adaptive streaming with subscriber management.",
+      title: "Streaming and video platforms",
+      description: "A video library, playback, and subscriber accounts.",
     },
     {
       title: "Content management",

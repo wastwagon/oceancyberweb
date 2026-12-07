@@ -77,7 +77,7 @@ const content: IndustryPageContent = {
     },
     {
       title: "Client portal rollout",
-      client: "Litigation boutique",
+      client: "Litigation firm",
       result: "Reduced email volume and improved document turnaround.",
     },
     {

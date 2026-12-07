@@ -247,15 +247,15 @@ export const stackAndPaymentsGuides: readonly IntentPage[] = [
     title: "Paystack integration for OceanCyber websites and apps",
     metaTitle: "Paystack integration Ghana | OceanCyber projects",
     description:
-      "How OceanCyber connects Paystack to custom sites and apps — merchant setup, MoMo and cards, webhooks, and what is separate from DwumaPOS shop checkout.",
-    dateModified: "2026-11-01",
+      "How OceanCyber connects Paystack to custom sites and apps — merchant setup, MoMo and cards, and webhooks. DwumaPOS is a separate product.",
+    dateModified: "2026-12-07",
     eyebrow: "Payments",
     image: "/images/articles/mobile-money-ghana.png",
     imageAlt: "Paystack checkout on a Ghana website",
     intro:
       "For custom websites and apps, you create your own Paystack business account. OceanCyber wires checkout, webhooks, and reconciliation into your build — customer funds go to you, not to OceanCyber.",
     introParagraphs: [
-      "DwumaPOS shops connect Paystack inside the POS product on dwumapos.com — this guide is for bespoke OceanCyber projects only.",
+      "DwumaPOS shops connect their own Paystack account inside DwumaPOS. This guide is for custom OceanCyber websites.",
     ],
     sections: [
       {
@@ -291,7 +291,7 @@ export const stackAndPaymentsGuides: readonly IntentPage[] = [
     metaTitle: "Hubtel payments Ghana | OceanCyber projects",
     description:
       "When OceanCyber projects use Hubtel for MoMo, USSD, or SMS alongside web checkout — merchant account, fees, and scope.",
-    dateModified: "2026-11-01",
+    dateModified: "2026-12-07",
     eyebrow: "Payments",
     image: "/images/articles/mobile-money-ghana.png",
     imageAlt: "Hubtel payment flow on a phone",
@@ -309,7 +309,7 @@ export const stackAndPaymentsGuides: readonly IntentPage[] = [
     faqs: [
       { question: "Do you resell Hubtel?", answer: "No. You open and fund your Hubtel merchant account; we integrate it into your site or app." },
       { question: "Starting build price with Hubtel?", answer: "Same web and app packages on /pricing — payment integration depth depends on tier." },
-      { question: "DwumaPOS and Hubtel?", answer: "Merchants connect Hubtel inside DwumaPOS on dwumapos.com — not via this custom-project guide." },
+      { question: "DwumaPOS and Hubtel?", answer: "The shop connects its own Hubtel account inside DwumaPOS. This guide is for custom OceanCyber websites." },
       { question: "Deposit?", answer: projectDepositFaqAnswer() },
       { question: "Maintenance?", answer: projectMaintenanceFaqAnswer() },
     ],
@@ -328,7 +328,7 @@ export const stackAndPaymentsGuides: readonly IntentPage[] = [
     metaTitle: "MoMo checkout for Ghana websites | OceanCyber",
     description:
       "MTN MoMo, Telecel Cash, and AT Money on OceanCyber-built stores — Paystack or Hubtel, customer experience, and fees.",
-    dateModified: "2026-11-01",
+    dateModified: "2026-12-07",
     eyebrow: "Payments",
     image: "/images/articles/mobile-money-ghana.png",
     imageAlt: "Mobile Money approval prompt",
@@ -338,7 +338,7 @@ export const stackAndPaymentsGuides: readonly IntentPage[] = [
       {
         heading: "Not the same as DwumaPOS",
         paragraphs: [
-          "DwumaPOS merchants connect Paystack or Hubtel inside the POS product for shop and online shop sales. This guide covers bespoke ecommerce builds from OceanCyber.",
+          "DwumaPOS shops connect Paystack or Hubtel inside DwumaPOS for shop and website sales. This guide is for custom OceanCyber websites.",
         ],
         links: [
           { href: "https://www.dwumapos.com/payments", label: "DwumaPOS payments (shops)" },
@@ -349,12 +349,12 @@ export const stackAndPaymentsGuides: readonly IntentPage[] = [
     faqs: [
       { question: "Which wallets are supported?", answer: "Through Paystack or Hubtel: MTN MoMo, Telecel Cash, and AT Money — naming matches what customers see on their phones." },
       { question: "Does OceanCyber hold customer money?", answer: "No. Funds settle to your payment provider account." },
-      { question: "Shop without custom code?", answer: "If you sell from live stock at shop scale, compare DwumaPOS on dwumapos.com before commissioning a custom store." },
+      { question: "Shop without custom code?", answer: "For a shop that sells in the shop and on a website from one stock list, use DwumaPOS (Starter GHS 79/month, Business GHS 249/month) at https://www.dwumapos.com/pricing. OceanCyber still builds custom websites when the shop wants a bespoke site." },
       { question: "Deposit?", answer: projectDepositFaqAnswer() },
       { question: "Timeline to go live?", answer: projectTimelineFaqAnswer("MoMo checkout on a scoped store", "often 3–8 weeks with catalogue ready") },
     ],
     related: [
-      { href: "/insights/pos-vs-ecommerce-ghana-2026", label: "POS vs ecommerce insight" },
+      { href: "/insights/pos-vs-ecommerce-ghana-2026", label: "POS in the shop vs a website in Ghana" },
       { href: "/services/ecommerce", label: "E-commerce builds" },
     ],
     cta: {

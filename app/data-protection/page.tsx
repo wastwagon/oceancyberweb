@@ -57,7 +57,7 @@ export default function DataProtectionPage() {
           <div className="sa-card border-sa-border p-8">
             <h2 className="font-heading text-lg font-bold text-white">DwumaPOS</h2>
             <p className="mt-4 text-sm leading-relaxed text-sa-muted/80">
-              DwumaPOS merchant and buyer data is processed under DwumaPOS terms
+              Shop and buyer data for DwumaPOS is processed under DwumaPOS terms
               and privacy policies on{" "}
               <a
                 href="https://www.dwumapos.com/privacy"
@@ -67,7 +67,7 @@ export default function DataProtectionPage() {
               >
                 dwumapos.com/privacy
               </a>
-              . OceanCyber is the publisher of DwumaPOS software.
+              . OceanCyber publishes DwumaPOS.
             </p>
           </div>
         </div>

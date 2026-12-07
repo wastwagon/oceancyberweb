@@ -172,7 +172,7 @@ const DEFAULT_CONFIG = {
         },
         {
           heading: "Security consulting",
-          description: "Assessments and hardening from GHS 4,500.",
+          description: "Reviews and fixes from GHS 4,500.",
           link: "/services/cybersecurity",
         },
         {
@@ -276,7 +276,7 @@ const DEFAULT_CONFIG = {
         {
           heading: "Logistics & Supply Chain",
           description:
-            "Tracking, dispatch, and fulfillment software for movers of goods.",
+            "Tracking, dispatch, and fulfilment software for movers of goods.",
           link: "/industries/logistics",
         },
         {
@@ -402,7 +402,7 @@ const DEFAULT_CONFIG = {
           link: "/tools/proposal",
         },
         {
-          heading: "Help center",
+          heading: "Help centre",
           description:
             "Answers to common questions about onboarding and delivery.",
           link: "/help-center",

@@ -123,7 +123,7 @@ export function HelpCenterPageClient({ articles }: HelpCenterPageClientProps) {
               Support
             </span>
             <h1 className="sa-title-lg mx-auto max-w-4xl text-balance">
-              Help center &
+              Help centre &
               <span className="text-sa-primary"> guided support</span>
             </h1>
             <p className="sa-lead mx-auto mt-3">

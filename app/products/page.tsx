@@ -22,7 +22,7 @@ export async function generateMetadata(): Promise<Metadata> {
         card: "summary_large_image",
         title: "Products · OceanCyber",
         description:
-          "Domains, SSL, hosting in GHS. DwumaPOS for Ghana shops on dwumapos.com.",
+          `Domains, SSL, and hosting in GHS. ${DWUMAPOS_SEO_LINK_PLAIN}`,
       },
     },
     "/products",

@@ -81,7 +81,7 @@ export function HelpCenterManager() {
       });
       const data = (await res.json().catch(() => ({}))) as { error?: string };
       if (!res.ok) throw new Error(data.error ?? "Save failed");
-      setToast("Help center saved. Changes are live on the Help center.");
+      setToast("Help centre saved. Changes are live on the Help centre.");
       await load();
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "Save failed");
@@ -94,7 +94,7 @@ export function HelpCenterManager() {
     <section className="rounded-2xl border border-sa-border bg-sa-surface p-6">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h2 className="text-lg font-bold text-white">Help center articles</h2>
+          <h2 className="text-lg font-bold text-white">Help centre articles</h2>
           <p className="mt-1 text-sm text-sa-muted/80">
             Powers <code className="rounded bg-sa-bg px-1">/help-center</code> knowledge base search results.
           </p>

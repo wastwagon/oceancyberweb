@@ -10,7 +10,7 @@ export const AGENCY_IDENTITY_ACCRA = "Accra website and mobile app development a
 export const AGENCY_IDENTITY_GHANA = `${AGENCY_IDENTITY_ACCRA}, Ghana`;
 
 export const AGENCY_NOT_A_STUDIO_NOTE =
-  "One Accra team for design, build, hosting, and security — not a separate designer abroad and developer elsewhere.";
+  "We are an Accra agency, not a studio. One team here designs, builds, hosts, and handles security — not a designer abroad and a developer somewhere else.";
 
 /** Maps/local-search hook — use in `<title>`, meta, JSON-LD, and geo pages — not the visible homepage H1. */
 export const MAPS_SEO_HOME_TITLE_SUFFIX = "Best web design company in Accra, Ghana";
@@ -33,7 +33,7 @@ export function buildSiteMetaDescription(ctx: SiteMetaContext): string {
   return (
     `${AGENCY_IDENTITY_GHANA}. ${ctx.reviewsOnly}. ` +
     `Websites from GHS 6,000, mobile apps from GHS 12,000, cybersecurity from GHS 4,500. ` +
-    `${ctx.teamSize} people at ${ctx.street}. Custom sites and apps; DwumaPOS is our POS for Ghana shops.`
+    `${ctx.teamSize} people at ${ctx.street}. Custom sites and apps. DwumaPOS is website, POS, Marketplace, and shop delivery for Ghana shops, on one stock list.`
   );
 }
 

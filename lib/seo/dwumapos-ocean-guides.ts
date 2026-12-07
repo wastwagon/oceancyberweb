@@ -1,15 +1,31 @@
 import type { IntentPage } from "@/lib/seo/intent-pages";
 import {
   DWUMAPOS_AI_URL,
+  DWUMAPOS_ENTERPRISE_URL,
+  DWUMAPOS_PAYMENTS_LINE,
   DWUMAPOS_PRICING_URL,
+  DWUMAPOS_PRODUCT_SENTENCE,
   DWUMAPOS_RELATIONSHIP_LINE,
   DWUMAPOS_SIGNUP_URL,
   DWUMAPOS_SITE_URL,
   DWUMAPOS_STARTER_MONTHLY_GHS,
+  DWUMAPOS_TRIAL_SENTENCES,
+  DWUMAPOS_YEARLY_LINE,
   OCEANCYBER_CUSTOM_SITE_PITCH,
 } from "@/lib/marketing/company-identity";
 
-const dwumaStarterPriceLine = `Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month (1 branch, 3 staff logins). Business is GHS 249/month (up to 3 branches, 10 logins). Scale is GHS 399/month (up to 10 branches, 25 logins).`;
+const GUIDE_DATE = "2026-12-07";
+
+const planFacts = `Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month. 1 branch. 3 staff. Offline on POS Desktop for up to 3 days. Business is GHS 249/month. Up to 3 branches. 10 staff. Offline on POS Desktop for up to 7 days. Unlimited products on both. More than 3 branches is Enterprise: ${DWUMAPOS_ENTERPRISE_URL}. ${DWUMAPOS_YEARLY_LINE}`;
+
+const paymentsParagraph =
+  "The shop connects its own Paystack or Hubtel account. Customer MoMo and card go to that account. DwumaPOS never holds buyer money. The DwumaPOS fee is the software plan only. Paystack and Hubtel charge their own fee on each transaction. A shop that wants its bank connected asks DwumaPOS and shares the connection guide from the bank.";
+
+const offlineParagraph =
+  "POS Desktop runs on Windows or Mac. When the internet is down, staff take cash, or MoMo after the customer has paid and staff have confirmed it on their phone. Live MoMo and card need internet. Sales sync when the internet is back.";
+
+const deliveryParagraph =
+  "The shop chooses collect at the shop, its own rider, a Dwuma rider, or a courier (Terminal Africa in Ghana). Cash on delivery works only with the shop’s own rider. For a Dwuma rider, the customer pays by MoMo or card before the rider collects the order. Pickup and shop delivery are included. There is no separate delivery-app software fee. Courier charges show at checkout. The shop collects that money and pays its riders or the courier.";
 
 const canonicalShop = DWUMAPOS_SITE_URL;
 const canonicalRestaurant = `${DWUMAPOS_SITE_URL}/solutions/restaurant-pos-ghana`;
@@ -29,31 +45,43 @@ export const dwumaPosOceanIntentGuides: readonly IntentPage[] = [
     title: "DwumaPOS for Ghana shops",
     metaTitle: "DwumaPOS for Ghana shops — summary | OceanCyber",
     description:
-      `OceanCyber’s flagship POS for Ghana shops: one stock list for in your shop, online shop, and delivery. Plans from GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month with a 30-day trial.`,
+      "Website, POS, Marketplace, and shop delivery on one stock list. Starter GHS 79/month. Business GHS 249/month. Get started with 30 days on your own shop. Those 30 days start on Business.",
     openGraphLocale: "en_GH",
-    dateModified: "2026-11-15",
+    dateModified: GUIDE_DATE,
     canonicalExternal: canonicalShop,
     eyebrow: "Flagship product",
     image: "/images/articles/dwumapos-shop-ghana.png",
     imageAlt: "POS and phone in a Ghana shop",
-    intro:
-      "DwumaPOS is POS software made by OceanCyber for Ghana shops that sell from live stock — not brochure-only websites. When WhatsApp and the POS disagree on stock, you oversell. DwumaPOS keeps the same products in your shop and on your online shop.",
+    intro: `${DWUMAPOS_PRODUCT_SENTENCE} When WhatsApp and the POS disagree on stock, you oversell. DwumaPOS keeps the same products in the shop and on the website.`,
     introParagraphs: [
       `${DWUMAPOS_RELATIONSHIP_LINE} ${OCEANCYBER_CUSTOM_SITE_PITCH}`,
-      `${dwumaStarterPriceLine} Every plan includes a 30-day free trial and an online shop. Connect your own Paystack or Hubtel account — customer MoMo and card payments go to you; DwumaPOS never holds buyer money.`,
+      `${DWUMAPOS_TRIAL_SENTENCES} Every plan includes the website. ${planFacts} ${DWUMAPOS_PAYMENTS_LINE}`,
     ],
     sections: [
       {
-        heading: "Read the full guide on DwumaPOS",
-        paragraphs: [
-          "This page is a short summary. Pricing tables, payments, delivery, POS Desktop offline windows, and shop-type setups are maintained on dwumapos.com.",
-        ],
+        heading: "Payments",
+        paragraphs: [paymentsParagraph],
         links: [
-          { href: `${DWUMAPOS_SITE_URL}/platform`, label: "What DwumaPOS includes" },
+          { href: `${DWUMAPOS_SITE_URL}/payments`, label: "Payments and a bank connection" },
           { href: DWUMAPOS_PRICING_URL, label: "Pricing in GHS" },
-          { href: DWUMAPOS_AI_URL, label: "Product facts for buyers and agents" },
-          { href: `${DWUMAPOS_SITE_URL}/payments`, label: "Payments and direct bank integration" },
-          { href: `${DWUMAPOS_SITE_URL}/compare/best-pos-software-ghana`, label: "Compare POS options in Ghana" },
+        ],
+        linksInline: true,
+      },
+      {
+        heading: "When the internet is down",
+        paragraphs: [offlineParagraph],
+        links: [
+          { href: `${DWUMAPOS_SITE_URL}/desktop`, label: "POS Desktop" },
+        ],
+        linksInline: true,
+      },
+      {
+        heading: "Shop delivery",
+        paragraphs: [deliveryParagraph],
+        links: [
+          { href: `${DWUMAPOS_SITE_URL}/solutions/delivery-drivers-ghana`, label: "Collect at the shop and riders" },
+          { href: DWUMAPOS_AI_URL, label: "Product facts" },
+          { href: DWUMAPOS_SIGNUP_URL, label: "Get started" },
         ],
         linksInline: true,
       },
@@ -62,34 +90,32 @@ export const dwumaPosOceanIntentGuides: readonly IntentPage[] = [
       {
         question: "Is DwumaPOS the same as a custom website from OceanCyber?",
         answer:
-          "No. DwumaPOS is subscription POS software with an online shop on one stock list. OceanCyber builds custom portfolios, corporate sites, and apps as separate projects.",
+          "No. DwumaPOS is subscription software with a website, POS, Marketplace, and shop delivery on one stock list. OceanCyber builds custom websites, apps, and security projects as separate work.",
       },
       {
         question: "How much does DwumaPOS cost?",
-        answer:
-          `After a 30-day free trial, Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month, Business GHS 249/month, and Scale GHS 399/month. See the live grid at dwumapos.com/pricing.`,
+        answer: `${planFacts} ${DWUMAPOS_TRIAL_SENTENCES}`,
       },
       {
         question: "Where do customer MoMo payments go?",
         answer:
-          "To the Paystack or Hubtel account you connect. DwumaPOS bills the software plan only. Paystack and Hubtel charge their own transaction fees.",
+          "To the Paystack or Hubtel account you connect. DwumaPOS bills the software plan only. Paystack and Hubtel charge their own fee on each transaction.",
       },
       {
-        question: "What if I need more than 10 branches?",
-        answer:
-          "Scale covers up to 10 branches. For more, request an Enterprise quote at dwumapos.com/contact?intent=enterprise.",
+        question: "What if I need more than 3 branches?",
+        answer: `More than 3 branches is Enterprise: ${DWUMAPOS_ENTERPRISE_URL}`,
       },
     ],
     related: [
-      { href: "/services/ecommerce", label: "Custom ecommerce builds (OceanCyber)" },
+      { href: "/services/ecommerce", label: "Custom websites (OceanCyber)" },
       { href: "/guides/dwumapos-restaurant-pos-ghana", label: "Restaurant summary" },
       { href: "/guides/dwumapos-pharmacy-pos-ghana", label: "Pharmacy summary" },
     ],
     cta: {
-      title: "Start free on DwumaPOS",
-      body: "30-day trial on Starter, Business, or Scale — subscribe in Billing before it ends.",
+      title: "Get started on DwumaPOS",
+      body: DWUMAPOS_TRIAL_SENTENCES,
       href: DWUMAPOS_SIGNUP_URL,
-      label: "Start free trial",
+      label: "Get started",
     },
   },
   {
@@ -98,43 +124,43 @@ export const dwumaPosOceanIntentGuides: readonly IntentPage[] = [
     title: "Restaurant POS on DwumaPOS",
     metaTitle: "Restaurant POS on DwumaPOS — summary | OceanCyber",
     description:
-      "DwumaPOS for chop bars, cafés, and takeaway in Ghana: kitchen orders, one stock list, online pickup and delivery. Summary with link to dwumapos.com.",
+      "DwumaPOS for chop bars, cafés, and takeaway in Ghana: kitchen tickets, one stock list, collect at the shop, and shop delivery. Summary with a link to dwumapos.com.",
     openGraphLocale: "en_GH",
-    dateModified: "2026-11-15",
+    dateModified: GUIDE_DATE,
     canonicalExternal: canonicalRestaurant,
     eyebrow: "Flagship product",
     image: "/images/articles/dwumapos-restaurant-ghana.png",
     imageAlt: "Restaurant POS and kitchen service in Ghana",
     intro:
-      "Restaurants on DwumaPOS run floor service, kitchen order slips, and takeaway from one product list — the same dishes on the POS and the online shop, so a sold-out item does not stay for sale on WhatsApp.",
+      "Restaurants on DwumaPOS run floor service, kitchen tickets, and takeaway from one product list — the same dishes on the POS and the website, so a sold-out item does not stay for sale on WhatsApp.",
     introParagraphs: [
       DWUMAPOS_RELATIONSHIP_LINE,
-      OCEANCYBER_CUSTOM_SITE_PITCH,
+      `${DWUMAPOS_PRODUCT_SENTENCE} ${OCEANCYBER_CUSTOM_SITE_PITCH}`,
     ],
     sections: [
       {
         heading: "Full restaurant setup on DwumaPOS",
         paragraphs: [
-          "Table naming, kitchen tickets, split bills, and rider delivery are documented on the DwumaPOS restaurant solution page — not duplicated here.",
+          "Table names, kitchen tickets, and shop delivery are documented on the DwumaPOS restaurant page.",
+          deliveryParagraph,
         ],
         links: [
           { href: canonicalRestaurant, label: "Restaurant POS Ghana" },
-          { href: DWUMAPOS_PRICING_URL, label: "Plans and trial" },
-          { href: DWUMAPOS_SIGNUP_URL, label: "Start free" },
+          { href: DWUMAPOS_PRICING_URL, label: "Pricing" },
+          { href: DWUMAPOS_SIGNUP_URL, label: "Get started" },
         ],
         linksInline: true,
       },
     ],
     faqs: [
       {
-        question: "Are restaurant plans different from retail?",
+        question: "Are restaurant plans different from other shops?",
         answer:
-          "Pricing is the same Starter, Business, and Scale grid. The shop type changes tools on the POS and the online shop theme.",
+          `Pricing is the same Starter and Business plans. Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month. Business is GHS 249/month. The shop type changes the POS tools and the website theme.`,
       },
       {
-        question: "Can customers order pickup or delivery?",
-        answer:
-          "Yes. Pickup and delivery tools are on every plan. Delivery fees follow your rules and are paid with the order.",
+        question: "Can customers collect at the shop or get shop delivery?",
+        answer: deliveryParagraph,
       },
     ],
     related: [
@@ -142,10 +168,10 @@ export const dwumaPosOceanIntentGuides: readonly IntentPage[] = [
       { href: "/services/web-development", label: "Custom restaurant websites" },
     ],
     cta: {
-      title: "Try DwumaPOS for your kitchen",
-      body: "Same 30-day trial and GHS plans as other shop types.",
+      title: "Get started on DwumaPOS",
+      body: DWUMAPOS_TRIAL_SENTENCES,
       href: DWUMAPOS_SIGNUP_URL,
-      label: "Start free trial",
+      label: "Get started",
     },
   },
   {
@@ -154,29 +180,30 @@ export const dwumaPosOceanIntentGuides: readonly IntentPage[] = [
     title: "Pharmacy POS on DwumaPOS",
     metaTitle: "Pharmacy POS on DwumaPOS — summary | OceanCyber",
     description:
-      "DwumaPOS for pharmacies and chemical shops in Ghana: batch and expiry on one stock list. Summary with link to dwumapos.com and online medicine compliance note.",
+      "DwumaPOS for pharmacies and chemical shops in Ghana: batch and expiry on one stock list, shared with the website. Summary with a link to dwumapos.com and the Pharmacy Council note.",
     openGraphLocale: "en_GH",
-    dateModified: "2026-11-15",
+    dateModified: GUIDE_DATE,
     canonicalExternal: canonicalPharmacy,
     eyebrow: "Flagship product",
     image: "/images/articles/dwumapos-pharmacy-pos-ghana.png",
     imageAlt: "Pharmacy POS in Ghana",
     intro:
-      "Pharmacies use DwumaPOS for batch and expiry tracking on the same stock list as the online shop. Prescription and OTC rules stay on the DwumaPOS pharmacy solution page.",
+      "Pharmacies use DwumaPOS for batch and expiry tracking on the same stock list as the website. Prescription rules stay on the DwumaPOS pharmacy page.",
     introParagraphs: [
       DWUMAPOS_RELATIONSHIP_LINE,
-      "Selling medicines online in Ghana may require Pharmacy Council approval under ePharmacy — see https://www.pharmacycouncilgh.org/ before you list medicines on an online shop.",
+      "Selling medicines online in Ghana may require Pharmacy Council approval under ePharmacy — see https://www.pharmacycouncilgh.org/ before you list medicines on the website.",
     ],
     sections: [
       {
         heading: "Full pharmacy guide on DwumaPOS",
         paragraphs: [
-          "Batch lists, GRA e-VAT context, and pharmacy workflows are maintained on dwumapos.com. OceanCyber builds separate healthcare software on request.",
+          "Batch lists and pharmacy workflows are maintained on dwumapos.com. OceanCyber builds separate healthcare software on request.",
+          `${DWUMAPOS_TRIAL_SENTENCES} Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month. Business is GHS 249/month.`,
         ],
         links: [
           { href: canonicalPharmacy, label: "Pharmacy POS Ghana" },
           { href: DWUMAPOS_PRICING_URL, label: "Pricing" },
-          { href: `${DWUMAPOS_SITE_URL}/resources/pharmacy-batch-expiry-basics`, label: "Batch and expiry basics" },
+          { href: "https://www.pharmacycouncilgh.org/", label: "Pharmacy Council Ghana" },
         ],
         linksInline: true,
       },
@@ -198,19 +225,21 @@ export const dwumaPosOceanIntentGuides: readonly IntentPage[] = [
       { href: "/guides/dwumapos-for-ghana-shops", label: "Shop POS summary" },
     ],
     cta: {
-      title: "Start on DwumaPOS",
-      body: "30-day trial; same GHS plans as other shop types.",
+      title: "Get started on DwumaPOS",
+      body: `${DWUMAPOS_TRIAL_SENTENCES} Starter is GHS ${DWUMAPOS_STARTER_MONTHLY_GHS}/month. Business is GHS 249/month.`,
       href: DWUMAPOS_SIGNUP_URL,
-      label: "Start free trial",
+      label: "Get started",
     },
   },
 ];
 
 export function replaceDwumaPosOceanGuides(pages: readonly IntentPage[]): IntentPage[] {
   const shortBySlug = new Map(dwumaPosOceanIntentGuides.map((p) => [p.slug, p]));
-  return pages.map((page) => {
+  const replaced = pages.map((page) => {
     if (page.kind !== "guide") return page;
-    const replacement = shortBySlug.get(page.slug);
-    return replacement ?? page;
+    return shortBySlug.get(page.slug) ?? page;
   });
+  const present = new Set(replaced.map((page) => page.slug));
+  const missing = dwumaPosOceanIntentGuides.filter((page) => !present.has(page.slug));
+  return [...replaced, ...missing];
 }

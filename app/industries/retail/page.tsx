@@ -14,17 +14,17 @@ const content: IndustryPageContent = {
   heroSuffix: "",
   heroHighlightTone: "white",
   heroDescription:
-    "Omnichannel commerce, POS, and analytics, unifying stores, warehouses, and digital channels for measurable growth.",
+    "Retail systems for stores, warehouses, and digital channels. For a shop that sells in the shop and on a website from one stock list, use DwumaPOS (Starter GHS 79/month, Business GHS 249/month) at https://www.dwumapos.com/pricing. OceanCyber still builds custom websites when the shop wants a bespoke site.",
   pills: ["E-commerce", "Customer experience", "Retail innovation"],
   solutionsEyebrow: "Solutions",
   solutionsTitle: "Commerce & operations",
   solutionsSubtitle:
-    "From storefront to fulfillment: performance, payments, and insight in one coherent stack.",
+    "From the shop floor to delivery: speed, payments, and reports in one place.",
   services: [
     {
       title: "E-commerce solutions",
       description:
-        "Catalog, checkout, and merchandising tuned for conversion and speed.",
+        "Catalogue, checkout, and product pages built so more visitors buy.",
     },
     {
       title: "Retail technology",
@@ -44,7 +44,7 @@ const content: IndustryPageContent = {
     {
       title: "Payment processing",
       description:
-        "Secure, multi-rail checkout with reconciliation built in.",
+        "MoMo, card, and cash recorded on the same sale.",
     },
     {
       title: "Analytics & insights",

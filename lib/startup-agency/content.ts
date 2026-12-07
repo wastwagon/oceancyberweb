@@ -33,7 +33,7 @@ export const heroServiceSlides = [
   {
     title: "Security Consulting",
     href: "/services/cybersecurity",
-    imageAlt: "Security consulting — assessments and hardening by OceanCyber",
+    imageAlt: "Security consulting — reviews and fixes by OceanCyber",
     image: serviceImages.cyberSecurity,
   },
   {
@@ -198,7 +198,7 @@ export const serviceCards = [
     image: serviceImages.webDevelopment,
   },
   {
-    title: "UI/UX & Brand",
+    title: "UI/UX & Brand Design",
     desc: "Interfaces your customers can use on a phone, with Figma files your developers can build from.",
     href: "/services/ui-ux-design",
     image: serviceImages.uiUxBrand,
@@ -216,14 +216,14 @@ export const serviceCards = [
     image: serviceImages.mobileApps,
   },
   {
-    title: "E‑commerce",
-    desc: "Storefronts that handle real volume — catalogue, checkout, MoMo, and ops tooling that holds up.",
+    title: "E-commerce",
+    desc: "Online shops for real orders — catalogue, checkout, MoMo, and a screen your team uses to manage sales.",
     href: "/services/ecommerce",
     image: serviceImages.ecommerce,
   },
   {
     title: "Security Consulting",
-    desc: "Consultation from GHS 4,500 — assessments and hardening, not managed security services or 24/7 monitoring.",
+    desc: "From GHS 4,500 — we review the site or app and fix the weak spots. Not a 24/7 monitoring service.",
     href: "/services/cybersecurity",
     image: serviceImages.cyberSecurity,
   },
@@ -297,7 +297,7 @@ export const faqItems = buildHomeFaqItems(fallbackPlaceStats());
 
 export const blogTeasers = [
   {
-    title: "In-store POS vs an ecommerce website in Ghana",
+    title: "POS in the shop vs a website in Ghana",
     date: "October 2026",
     href: "/insights/pos-vs-ecommerce-ghana-2026",
     image: siteImagePaths.insights["pos-vs-ecommerce-ghana-2026"],

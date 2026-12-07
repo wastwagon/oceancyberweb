@@ -80,7 +80,7 @@ export function buildHomeFaqItems(stats: GooglePlaceStats): HomeFaqItem[] {
   return [
     {
       q: "Where is OceanCyber based?",
-      a: `Accra — ${googleBusinessProfile.address.street}. A team of ${googleBusinessProfile.teamSize}, founded in ${googleBusinessProfile.foundedYear}. ${reviewsOnly} We also publish Accra and Ghana web design guides under Services.`,
+      a: `Accra — ${googleBusinessProfile.address.street}. A team of ${googleBusinessProfile.teamSize}, founded in ${googleBusinessProfile.foundedYear}. ${reviewsOnly}. We also publish Accra and Ghana web design guides under Services.`,
     },
     {
       q: "How do we start a project?",
@@ -88,7 +88,7 @@ export function buildHomeFaqItems(stats: GooglePlaceStats): HomeFaqItem[] {
     },
     {
       q: "What services do you offer?",
-      a: "UI/UX, websites, mobile apps, e-commerce, cybersecurity, and hosting — all from the Accra office. See Services for details.",
+      a: "UI/UX, websites, mobile apps, e-commerce, security consulting, and hosting — all from the Accra office. See Services for details.",
     },
     {
       q: "Do you offer maintenance?",

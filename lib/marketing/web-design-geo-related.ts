@@ -5,7 +5,7 @@ export const webDesignGeoRelatedReading: RelatedReadingLink[] = [
   { href: "/compare/wix-vs-custom-website-ghana", label: "Wix or a custom website" },
   { href: "/compare/agency-vs-freelancer-vs-in-house-ghana", label: "Agency, freelancer, or in-house hire" },
   { href: "/services/ecommerce", label: "E-commerce development (OceanCyber)" },
-  { href: "/guides/dwumapos-for-ghana-shops", label: "In-store POS planning (DwumaPOS guide)" },
+  { href: "/guides/dwumapos-for-ghana-shops", label: "POS in the shop (DwumaPOS guide)" },
   { href: "/insights/pos-vs-ecommerce-ghana-2026", label: "POS vs ecommerce website in Ghana" },
   { href: "/pricing", label: "Package pricing" },
 ];

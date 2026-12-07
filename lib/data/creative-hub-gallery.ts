@@ -61,7 +61,7 @@ export const creativeHubGallery: CreativeHubItem[] = [
   },
   {
     id: "ui-ux-services",
-    title: "UI/UX & Brand",
+    title: "UI/UX & Brand Design",
     category: "Service Visual",
     image: siteImagePaths.services.uiUxBrand,
     imageAlt: "UI/UX and brand design service visual",
