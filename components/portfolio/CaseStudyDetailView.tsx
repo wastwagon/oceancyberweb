@@ -327,6 +327,7 @@ export function CaseStudyDetailView({
                   >
                     <div className="relative aspect-[16/10] w-full">
                       <Image
+                        loading="eager"
                         src={item.image}
                         alt={item.title}
                         fill

@@ -37,7 +37,7 @@ const teamMembers: AboutTeamMember[] = [
     name: googleBusinessProfile.founderName,
     role: googleBusinessProfile.founderRole,
     initials: "GA",
-    bio: "Leads client work, delivery standards, and the Accra team that designs, builds, and secures products for Ghana businesses.",
+    bio: "Leads client work, delivery standards, and the team that designs, builds, and secures products for Ghana businesses.",
     expertise: [
       "Client delivery",
       "Web and mobile",
@@ -258,7 +258,7 @@ export default function AboutPage() {
                   </h3>
                   <p className="text-sm leading-relaxed text-sa-muted/80 md:text-base">
                     We help Ghana businesses go online properly — websites, apps,
-                    shops, and security — with fixed GHS packages and a team you
+                    shops, and security — with published GHS pricing and a team you
                     can meet in person.
                   </p>
                   <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -319,6 +319,7 @@ export default function AboutPage() {
                 <div className="relative h-44 w-full shrink-0 overflow-hidden md:h-auto md:w-[42%] md:min-h-[260px]">
                   {member.image ? (
                     <Image
+                      loading="eager"
                       src={member.image}
                       alt={`${member.name}, ${member.role}`}
                       fill

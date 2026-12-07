@@ -134,6 +134,7 @@ function GridProjectCard({
     <>
       <div className="relative aspect-[16/10] min-h-[10.5rem] w-full overflow-hidden rounded-t-3xl md:min-h-[12rem] border-b border-sa-border">
         <Image
+          loading="eager"
           src={project.image}
           alt={project.title}
           fill
@@ -268,6 +269,7 @@ function HomeVerticalImageSlide({
         <div className="rounded-3xl border border-sa-border bg-sa-surface p-2 sm:p-3 transition-colors hover:border-sa-primary/50">
           <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-sa-bg border border-sa-border">
             <Image
+              loading="eager"
               src={project.image}
               alt=""
               fill

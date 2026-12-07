@@ -12,26 +12,26 @@ export type DeliveryPhase = {
 export const deliveryPhases: readonly DeliveryPhase[] = [
   {
     step: 1,
-    title: "Scope in cedis",
-    body: "You share pages, payments, and your launch date. We match Startup, Professional, or Enterprise and list what is not included before you sign.",
-    bullets: ["Written GHS quote", "Domain and hosting priced separately", "Milestone plan in Ghana cedis"],
+    title: "Agree the scope",
+    body: "You share pages, payments, and your launch date. We confirm what is included — and what is not — before you sign.",
+    bullets: ["Written quote in Ghana cedis", "Domain and hosting listed separately", "Clear payment stages"],
   },
   {
     step: 2,
-    title: "Mobile-first design",
-    body: "When design is in scope, we prototype in Figma for phone-sized screens first — so Accra and nationwide users are not an afterthought.",
-    bullets: ["Brand and UX", "Clickable review links", "Build-ready Figma files"],
+    title: "Design for the phone first",
+    body: "When design is in scope, we start with phone screens so the site works for customers on mobile data.",
+    bullets: ["Brand and page layouts", "Clickable previews to review", "Approved designs before build"],
   },
   {
     step: 3,
-    title: "Build and integrate",
-    body: "We deliver in phases with staging URLs you can share on WhatsApp. Paystack, MoMo, CRM, and hosting connect in the same Accra team.",
-    bullets: ["Milestone demos", "Paystack / MoMo when needed", "Staging before DNS cutover"],
+    title: "Build and connect payments",
+    body: "We build in stages with preview links you can share. Paystack, Mobile Money, and hosting go in during the same project.",
+    bullets: ["Stage demos you can open", "Paystack / MoMo when needed", "Preview before go-live"],
   },
   {
     step: 4,
     title: "Test and launch",
-    body: "We test on real Android and iOS devices, fix launch blockers, and hand over access plus the support window in your package.",
-    bullets: ["Tested on real phones", "Page titles set for Google", "Support for 30, 90, or 180 days, by package"],
+    body: "We test on real phones, fix launch blockers, and hand over access with the support window in your package.",
+    bullets: ["Tested on real phones", "Search titles and descriptions set", "Support window included"],
   },
 ];

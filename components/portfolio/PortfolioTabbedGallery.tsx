@@ -89,7 +89,7 @@ export function PortfolioTabbedGallery({
 
         <p className="text-center text-sm text-sa-muted/75">
           {activeTab === "live"
-            ? "Production websites you can open right now — screenshots captured from each live URL."
+            ? "Live client websites you can open now — screenshots taken from each public URL."
             : CONCEPT_PORTFOLIO_TAB_LEAD}
         </p>
       </div>
@@ -100,7 +100,9 @@ export function PortfolioTabbedGallery({
         aria-labelledby={`portfolio-tab-${activeTab}`}
       >
         {activeTab === "live" ? (
-          <ClientWorkGrid items={featuredClientWork} />
+          <ClientWorkGrid
+            items={variant === "section" ? featuredClientWork.slice(0, 3) : featuredClientWork}
+          />
         ) : (
           <CreativeHubGallery items={creativeHubGallery} />
         )}

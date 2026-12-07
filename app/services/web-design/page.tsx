@@ -15,20 +15,19 @@ const content: ServicePageContent = {
   heroSuffix: " for Ghana businesses",
   heroHighlightTone: "gradient",
   heroDescription:
-    "Company websites, landing pages, and online stores — mobile-first layouts, clear messaging, and builds that load fast on Ghana networks. Packages from GHS 6,000 with published timelines.",
+    "Company sites and landing pages with a clear phone layout and message. Packages from GHS 6,000. You approve the pages, then we build the site.",
   heroCtaLabel: serviceHeroCta.label,
   heroCtaHref: serviceHeroCta.href,
   hireGeoHref: "/services/web-design-in-ghana",
   hireGeoLabel: "Web design in Ghana →",
   heroImage: serviceImages.webDevelopment,
-  pills: ["Mobile-first", "SEO-ready", "Paystack / MoMo"],
-  showAtAGlance: true,
+  pills: ["Phone layout", "Clear message", "You approve first"],
   showOwnership: true,
   serviceHubPath: "/services/web-design",
   focusEyebrow: "What we design",
-  focusTitle: "Sites that look credible and convert on a phone",
+  focusTitle: "Sites that read clearly on a phone",
   focusSubtitle:
-    "Structure, visuals, and content hierarchy before development — so your Accra or nationwide audience understands you in seconds.",
+    "Page structure and visuals come first, so a visitor understands you quickly.",
   focusAreas: [
     {
       title: "Company and marketing sites",
@@ -43,22 +42,22 @@ const content: ServicePageContent = {
     {
       title: "Online store UX",
       description:
-        "Catalog, cart, and checkout flows with MoMo-friendly error handling.",
+        "Products, cart, and checkout, with a clear message if Mobile Money does not go through.",
     },
     {
       title: "Design + build",
       description:
-        "One team takes Figma to production — designer and developer sit in the same Accra office.",
+        "One team takes the approved pages through to the live site.",
     },
   ],
   stackEyebrow: "How we work",
   stackTitle: "From brief to launch",
   stackSubtitle:
-    "Fixed packages with optional add-ons — see our pricing page and website cost in Ghana guide.",
+    "Optional add-ons are listed on our pricing page and the website cost in Ghana guide.",
   stack: [
     { title: "Discovery", description: "Pages, goals, and whether you take payment online." },
     { title: "UX & UI", description: "Wireframes or full custom UI depending on package." },
-    { title: "Content", description: "You supply copy or we scope writing as an add-on." },
+    { title: "Content", description: "You supply the words, or we quote the writing as an add-on." },
     { title: "Build", description: "Responsive Next.js delivery with SEO metadata." },
     { title: "Payments", description: "Paystack or Mobile Money when the brief requires checkout." },
     { title: "Launch", description: "Staging review, DNS, and post-launch support window." },

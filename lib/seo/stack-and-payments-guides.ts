@@ -7,7 +7,7 @@ import {
 import type { IntentPage } from "@/lib/seo/intent-pages";
 
 const oceanCyberBuilds =
-  "OceanCyber scopes custom websites and apps in Accra — fixed GHS packages on /pricing, code and domain handover after full payment unless your agreement says otherwise.";
+  "OceanCyber scopes custom websites and apps in Accra. See /pricing for package totals. Code and domain handover after full payment unless your agreement says otherwise.";
 
 /** Framework and payment integration guides (OceanCyber delivery — not DwumaPOS merchant self-serve). */
 export const stackAndPaymentsGuides: readonly IntentPage[] = [
@@ -85,7 +85,7 @@ export const stackAndPaymentsGuides: readonly IntentPage[] = [
     title: "React Native mobile apps in Ghana",
     metaTitle: "React Native apps in Ghana | OceanCyber",
     description:
-      "When React Native fits iOS and Android delivery from one Accra team — offline-aware flows, MoMo, and store submission from GHS 12,000 per platform.",
+      "When React Native fits iOS and Android — offline-aware flows, MoMo, and store submission from GHS 12,000 per platform.",
     dateModified: "2026-11-01",
     eyebrow: "Technology",
     image: "/images/articles/mobile-money-ghana.png",
@@ -97,7 +97,7 @@ export const stackAndPaymentsGuides: readonly IntentPage[] = [
       {
         heading: "When we recommend React Native",
         paragraphs: [
-          "Catalogue apps, field tools, membership apps, and checkout-light experiences where device APIs matter but ultra-native UI is not the top priority.",
+          "Product browsing apps, field tools, membership apps, and checkout-light experiences where device APIs matter but ultra-native UI is not the top priority.",
         ],
         links: [
           { href: "/services/mobile-apps", label: "Mobile app services" },
@@ -279,7 +279,7 @@ export const stackAndPaymentsGuides: readonly IntentPage[] = [
     related: [{ href: "/services/ecommerce", label: "E-commerce service" }],
     cta: {
       title: "Add Paystack to your brief",
-      body: "Catalogue size, refunds, and webhook targets.",
+      body: "How many products you sell, refunds, and webhook targets.",
       href: SITE_CTA.getStarted.href,
       label: SITE_CTA.getStarted.label,
     },
@@ -351,7 +351,7 @@ export const stackAndPaymentsGuides: readonly IntentPage[] = [
       { question: "Does OceanCyber hold customer money?", answer: "No. Funds settle to your payment provider account." },
       { question: "Shop without custom code?", answer: "For a shop that sells in the shop and on a website from one stock list, use DwumaPOS (Starter GHS 79/month, Business GHS 249/month) at https://www.dwumapos.com/pricing. OceanCyber still builds custom websites when the shop wants a bespoke site." },
       { question: "Deposit?", answer: projectDepositFaqAnswer() },
-      { question: "Timeline to go live?", answer: projectTimelineFaqAnswer("MoMo checkout on a scoped store", "often 3–8 weeks with catalogue ready") },
+      { question: "Timeline to go live?", answer: projectTimelineFaqAnswer("MoMo checkout on a scoped store", "often 3–8 weeks with products ready") },
     ],
     related: [
       { href: "/insights/pos-vs-ecommerce-ghana-2026", label: "POS in the shop vs a website in Ghana" },

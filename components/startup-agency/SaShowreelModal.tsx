@@ -135,7 +135,9 @@ export function SaShowreelModal({ open, onClose }: SaShowreelModalProps) {
                           fill
                           className="object-cover"
                           sizes="100vw"
-                          priority={i === 0}
+                          {...(i === 0
+                            ? { priority: true as const }
+                            : { loading: "eager" as const })}
                         />
                       </div>
                     ))}

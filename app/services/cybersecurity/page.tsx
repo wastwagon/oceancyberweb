@@ -20,7 +20,6 @@ const content: ServicePageContent = {
   heroHighlightTone: "white",
   heroDescription: `${cybersecurityPublicScopeLine()} From GHS 4,500.`,
   regulatoryNote: cybersecurityDisclosureShort(),
-  showAtAGlance: true,
   showOwnership: true,
   serviceHubPath: "/services/cybersecurity",
   heroCtaLabel: serviceHeroCta.label,
@@ -85,7 +84,7 @@ const content: ServicePageContent = {
     },
     {
       title: "Optional fix sprint",
-      description: "Same Accra engineers can implement the priority items.",
+      description: "The same engineers can implement the priority items.",
     },
   ],
   outcomesEyebrow: "Outcomes",
@@ -94,12 +93,12 @@ const content: ServicePageContent = {
   outcomes: [
     {
       title: "Pre-launch hardening",
-      client: "New product sites",
+      client: "New website and app launches",
       result: "Fewer surprises when traffic and payments go live.",
     },
     {
       title: "SME cleanup",
-      client: "Growing Accra firms",
+      client: "Growing Ghana firms",
       result: "Shared passwords retired; backups actually restore.",
     },
     {

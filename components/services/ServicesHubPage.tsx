@@ -31,35 +31,35 @@ const services: ServiceCard[] = [
   {
     title: "Web Design",
     description:
-      "Company sites and landing pages from GHS 6,000 — mobile-first UX, SEO, and MoMo-ready stores when you sell online.",
+      "Landing pages and company sites. You review the phone layout before we build.",
     image: siteImagePaths.work.brandSystem,
     services: [
-      "Marketing and company websites",
-      "Landing pages and campaigns",
-      "Design + build in one Accra team",
+      "Company and campaign pages",
+      "Landing pages",
+      "A layout you can review before we build",
     ],
     href: "/services/web-design",
   },
   {
     title: "UI/UX & Brand Design",
     description:
-      "We learn how customers use the product, sketch the pages, and hand over Figma files a developer can build from — from GHS 3,500.",
+      "Interface layouts and brand systems for phone and desktop. You approve interactive prototypes before development starts.",
     image: serviceImages.uiUxBrand,
     services: [
       "Logo, colours, and type",
-      "How customers move through the product",
-      "Clickable Figma pages and a shared set of buttons and layouts",
+      "How customers move through the website or app",
+      "Clickable prototypes and a shared set of buttons and layouts",
     ],
     href: "/services/ui-ux-design",
   },
   {
     title: "Web Development",
     description:
-      "Company sites and web apps from GHS 6,000 — built for Ghana mobile networks, SEO, and Paystack or MoMo when you sell online.",
+      "Company websites and web apps built for speed, search, and Ghana mobile networks — with Paystack or MoMo when you sell online.",
     image: serviceImages.webDevelopment,
     services: [
       "Marketing and company sites",
-      "Product dashboards and workflows",
+      "Dashboards and workflows",
       "CMS and payment integrations",
     ],
     href: "/services/web-development",
@@ -67,10 +67,10 @@ const services: ServiceCard[] = [
   {
     title: "Mobile Apps",
     description:
-      "iOS and Android from GHS 12,000 per platform — offline-aware flows and store submission help from Accra.",
+      "iOS and Android apps with offline-aware flows, store submission, and MoMo or Paystack when customers pay on the phone.",
     image: serviceImages.mobileApps,
     services: [
-      "iOS and Android delivery",
+      "iOS and Android apps",
       "MoMo and Paystack when needed",
       "Store-ready releases",
     ],
@@ -91,10 +91,10 @@ const services: ServiceCard[] = [
   {
     title: "E-commerce",
     description:
-      "Online stores from GHS 6,000 with catalogue, checkout, and Mobile Money — for Accra retailers and Ghana-wide sellers.",
+      "Online stores with products, cart, and checkout. Buyers pay with Paystack or Mobile Money; your team manages orders from one screen.",
     image: serviceImages.ecommerce,
     services: [
-      "Catalogue and checkout",
+      "Products and checkout",
       "Paystack and MoMo",
       "Stock and orders your team can run",
     ],
@@ -103,7 +103,7 @@ const services: ServiceCard[] = [
   {
     title: "Security Consulting",
     description:
-      "From GHS 4,500 — we review the site or app and fix the weak spots. Not a 24/7 monitoring service.",
+      "We review your site or app, list the weak spots by risk, and fix the ones you approve. Not 24/7 monitoring.",
     image: serviceImages.cyberSecurity,
     services: [
       "Security reviews",
@@ -115,12 +115,12 @@ const services: ServiceCard[] = [
   {
     title: "Cloud Hosting",
     description:
-      "cPanel hosting with SSL and backups — billed in GHS with Paystack, supported from Accra.",
+      "cPanel hosting, VPS, and dedicated servers — with SSL, backups, and DNS in one place.",
     image: serviceImages.cloudHosting,
     services: [
       "Managed cPanel accounts",
-      "SSL and backup routines",
-      "Paystack billing in GHS",
+      "VPS and dedicated servers",
+      "SSL, backups, and DNS",
     ],
     href: "/hosting",
   },
@@ -148,6 +148,7 @@ function ServiceGridCard({
       >
         <div className="relative aspect-[16/10] w-full overflow-hidden rounded-t-xl">
           <Image
+            loading="eager"
             src={service.image}
             alt={service.title}
             fill
@@ -214,14 +215,12 @@ export function ServicesHubPage() {
               className="sa-title-lg mx-auto max-w-4xl text-balance"
             >
               Web, apps, shops, and security
-              <span className="text-sa-primary"> from one Accra office</span>
             </motion.h1>
             <motion.p
               variants={heroMotion.item}
               className="sa-lead mx-auto mt-3"
             >
-              Fixed GHS packages, clear milestones, and the same team you can meet at
-              47 Nii Kwashiefio Avenue.
+              Design, build, hosting, and security in one team — with clear milestones.
             </motion.p>
             <motion.div
               variants={heroMotion.item}

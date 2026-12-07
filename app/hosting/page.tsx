@@ -35,7 +35,7 @@ export default function HostingPage({
             <span className="text-sa-primary"> from GHS 69/mo</span>
           </h1>
           <p className="sa-lead mx-auto mt-3">
-            cPanel hosting with SSL, backups, and Accra support. WHM isolation,
+            cPanel hosting with SSL and backups. WHM isolation,
             LiteSpeed performance, and Paystack billing in Ghana cedis.
           </p>
           <div className="mt-8">
@@ -143,6 +143,7 @@ export default function HostingPage({
             <div className="sa-card overflow-hidden !rounded-3xl">
               <div className="relative aspect-square md:aspect-video lg:aspect-square">
                 <Image
+                  loading="eager"
                   src="/images/hero-services/oceancyber-accra-cloud-hosting-services-ghana.webp"
                   alt="OceanCyber cloud hosting infrastructure"
                   fill

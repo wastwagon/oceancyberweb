@@ -129,7 +129,7 @@ export const defaultHelpArticles: HelpArticle[] = [
     category: "websites",
     audience: "everyone",
     body:
-      "OceanCyber builds custom websites (Paystack, Mobile Money, and checkout) from GHS 6,000. DwumaPOS is website, POS, Marketplace, and shop delivery for Ghana shops, on one stock list. Starter is GHS 79/month. Business is GHS 249/month. Get started with 30 days on your own shop. Those 30 days start on Business. Then subscribe on Starter or stay on Business.",
+      "OceanCyber builds custom websites (Paystack, Mobile Money, and checkout) from GHS 6,000. DwumaPOS gives Ghana shops a website, POS, Marketplace, and shop delivery on one stock list. Starter is GHS 79/month. Business is GHS 249/month. Get started with 30 days on your own shop. Those 30 days start on Business. Then subscribe on Starter or stay on Business.",
     actions: [
       { label: "E-commerce service", href: "/services/ecommerce" },
       { label: "DwumaPOS for shops", href: "/guides/dwumapos-for-ghana-shops" },

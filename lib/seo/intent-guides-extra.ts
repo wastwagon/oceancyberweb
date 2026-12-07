@@ -13,12 +13,12 @@ export const extraIntentGuidePages: readonly IntentPage[] = [
     image: "/images/articles/mobile-money-ghana.png",
     imageAlt: "Mobile app wireframes and cedis on a desk in Accra",
     intro:
-      "A single native platform (iOS or Android) starts at GHS 12,000. Pairing a Professional web package with one mobile platform starts at GHS 26,500. Enterprise scopes cross-platform or multi-role apps from GHS 30,000. These are build prices — App Store fees, hosting, and Paystack are separate.",
+      "A single native platform (iOS or Android) starts at GHS 12,000. Pairing a Professional website with one mobile platform starts at GHS 26,500. Cross-platform or multi-role apps are quoted after discovery — they are not included in the Enterprise web package (from GHS 30,000). These are build prices; App Store fees, hosting, and Paystack are separate.",
     sections: [
       {
         heading: "Published starting points",
         paragraphs: [
-          "OceanCyber lists the same numbers on our pricing page and mobile apps service page. We confirm features in discovery before locking milestones.",
+          "OceanCyber lists the same numbers on our pricing page and mobile apps service page. We confirm features in discovery before locking milestones. Enterprise web pricing does not include a mobile app.",
         ],
         table: {
           caption: "Indicative mobile app tiers (GHS)",
@@ -26,7 +26,7 @@ export const extraIntentGuidePages: readonly IntentPage[] = [
           rows: [
             ["One platform (iOS or Android)", "12,000", "8–14 weeks depending on features"],
             ["Professional web + one mobile platform", "26,500", "10–16 weeks"],
-            ["Enterprise (native or cross-platform in scope)", "30,000", "Scoped in statement of work"],
+            ["Cross-platform or multi-role app", "Quoted", "Scoped in statement of work"],
             ["Website-to-app conversion", "8,000", "4–8 weeks after audit"],
           ],
         },
@@ -154,7 +154,7 @@ export const extraIntentGuidePages: readonly IntentPage[] = [
     ],
     cta: {
       title: "Tell us which gateway you prefer",
-      body: "Share your catalogue, wallets, and whether finance needs a daily export.",
+      body: "Share your product list, wallets, and whether finance needs a daily export.",
       href: SITE_CTA.getStarted.href,
       label: SITE_CTA.getStarted.label,
     },

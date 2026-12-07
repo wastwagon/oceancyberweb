@@ -1,5 +1,7 @@
 import { SITE_CTA } from "@/lib/marketing/site-cta";
 import {
+  buildFooterCompanyColumnLinks,
+  buildFooterServiceColumnLinks,
   buildFooterServiceLinks,
   buildStartupPagesMenu,
 } from "@/lib/navigation/pages-footer-nav";
@@ -110,7 +112,7 @@ export const mainHeaderDropdownContent: Record<
   services: {
     title: "Our Services",
     description:
-      "Web design, development, apps, and security for Ghana businesses — one Accra team.",
+      "Web design, development, apps, and security for Ghana businesses. Packages from GHS 6,000.",
     items: buildServicesDropdownItems(),
   },
   products: {
@@ -129,7 +131,7 @@ export const mainHeaderDropdownContent: Record<
       },
       {
         heading: "Web hosting",
-        description: "cPanel hosting from GHS 69/mo with Accra support.",
+        description: "cPanel hosting from GHS 69/mo. Pay in GHS.",
         link: "/hosting",
       },
     ],
@@ -175,7 +177,7 @@ export const mainHeaderDropdownContent: Record<
       },
       {
         heading: "Design process",
-        description: "Research, Figma screens, and build-ready design files.",
+        description: "Research, prototypes, and build-ready design files.",
         link: "/how-we-work#design",
       },
       {
@@ -207,7 +209,7 @@ export const mainHeaderDropdownContent: Record<
       },
       {
         heading: SITE_CTA.comparePackages.label,
-        description: "Compare packages and indicative investment ranges in GHS.",
+        description: "Compare packages and starting prices in GHS.",
         link: SITE_CTA.comparePackages.href,
       },
       {
@@ -248,7 +250,7 @@ export const mainHeaderDropdownContent: Record<
       },
       {
         heading: "Web hosting",
-        description: "cPanel hosting from GHS 69/mo with Accra support.",
+        description: "cPanel hosting from GHS 69/mo. Pay in GHS.",
         link: "/hosting",
       },
       {
@@ -279,13 +281,23 @@ export const mainHeaderDropdownContent: Record<
       },
       {
         heading: "Pricing",
-        description: "Transparent tiers and indicative investment ranges in GHS.",
+        description: "Transparent tiers and starting prices in GHS.",
         link: "/pricing",
       },
       {
         heading: "Reviews",
         description: "Verified Google ratings and client feedback.",
         link: "/reviews",
+      },
+      {
+        heading: "Portfolio",
+        description: "Selected websites and platforms for clients across Ghana.",
+        link: "/portfolio",
+      },
+      {
+        heading: "Contact",
+        description: "Accra office, phone, and email when you want to talk first.",
+        link: "/contact",
       },
       {
         heading: "Company facts",
@@ -310,8 +322,12 @@ export const footerCompanyLinks = [
   { label: "Contact", href: "/contact" },
 ] as const;
 
-/** Footer services column — capabilities + local guides (no “Best …” keyword labels). */
+/** Full services list — sitemap / CMS; footer UI uses column subsets below. */
 export const footerServiceLinks = buildFooterServiceLinks();
+
+/** Curated footer columns (match header intent, no arbitrary slice). */
+export const footerCompanyColumnLinks = buildFooterCompanyColumnLinks();
+export const footerServiceColumnLinks = buildFooterServiceColumnLinks();
 
 export type NavigationConfig = {
   startupPrimaryNav: StartupNavLink[];

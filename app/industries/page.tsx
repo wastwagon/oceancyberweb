@@ -59,6 +59,7 @@ function IndustryGridCard({
     <>
       <div className="relative aspect-[16/10] w-full overflow-hidden rounded-t-xl bg-black/50">
         <Image
+          loading="eager"
           src={industry.image}
           alt=""
           fill
@@ -142,8 +143,8 @@ export default function IndustriesPage() {
               variants={heroMotion.item}
               className="sa-lead mx-auto mt-3"
             >
-              Regulation, customer journeys, and operational reality — built into
-              every architecture and release plan from our Accra team.
+              Regulation, customer journeys, and how the work actually runs, built into
+              the plan for each sector.
             </motion.p>
             <motion.p variants={heroMotion.item} className="mt-6 text-sm text-sa-muted/80">
               Don&apos;t see your sector?{" "}

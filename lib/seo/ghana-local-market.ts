@@ -104,7 +104,7 @@ export function geoMarketFaqs(
         {
           question: "Best web developers in Ghana — agency or freelancer?",
           answer:
-            "For a full company website or store with MoMo or Paystack, a fixed-price Accra team usually beats a lone freelancer on timeline and launch support. We publish cedis packages before build starts.",
+            "For a full company website or store with MoMo or Paystack, a fixed-price team usually beats a lone freelancer on timeline and launch support. We publish cedis packages before the build starts.",
         },
         {
           question: "Do you build SEO-friendly websites like Accra SEO agencies?",
@@ -121,7 +121,7 @@ export function geoMarketFaqs(
       {
         question: "Website development companies in Accra — what do you deliver?",
         answer:
-          "Marketing sites, company portals, and ecommerce with Paystack or Mobile Money when needed — design and build from one Accra office.",
+          "Marketing sites, company portals, and ecommerce with Paystack or Mobile Money when needed. Design and build stay on one project.",
       },
     ];
   }
@@ -131,7 +131,7 @@ export function geoMarketFaqs(
       {
         question: `Best online store website developers in ${place}?`,
         answer:
-          "Ecommerce builds with catalogue, checkout, and Ghana payments — scoped from discovery with GHS milestones. ThinQ Shopping is a published reference.",
+          "Ecommerce builds with products, checkout, and Ghana payments — scoped from discovery with GHS milestones. ThinQ Shopping is a published reference.",
       },
     ];
   }
@@ -140,7 +140,7 @@ export function geoMarketFaqs(
     return [
       {
         question: `Best web designers in ${place}?`,
-        answer: `UI/UX and web design for Ghana brands — page layouts, then visuals, then our developers build it in the same office. ${reviews}.`,
+        answer: `UI/UX and web design for Ghana brands — page layouts, then visuals, then we build the site. ${reviews}.`,
       },
     ];
   }

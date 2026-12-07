@@ -451,6 +451,7 @@ export function SeoIntentPageView({ page }: { page: IntentPage }) {
                       return exampleImage ? (
                         <div className="relative aspect-[16/10] w-full border-b border-sa-border">
                           <Image
+                            loading="eager"
                             src={exampleImage}
                             alt={section.example.link.label}
                             fill

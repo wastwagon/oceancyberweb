@@ -32,7 +32,7 @@ const cities = [
   "Cape Coast",
   "Tamale",
   "Sunyani",
-  "Nationwide remote",
+  "Remote teams",
 ];
 
 export default async function WebDesignGhanaPage() {
@@ -53,16 +53,11 @@ export default async function WebDesignGhanaPage() {
       {
         "@type": "Service",
         name: "Best web design company in Ghana",
-        serviceType: [
-          "Web design company",
-          "Website design company",
-          "Website development",
-          "Website developers",
-        ],
+        serviceType: ["Web design company", "Website design company", "Landing pages"],
         url: pageUrl,
         areaServed: { "@type": "Country", name: "Ghana" },
         description:
-          "Best web design company in Ghana. Company websites, online stores, and web apps delivered from OceanCyber in Accra.",
+          "Best web design company in Ghana. Company sites and landing pages, designed and built by OceanCyber in Accra.",
       },
       {
         "@type": "FAQPage",
@@ -83,9 +78,9 @@ export default async function WebDesignGhanaPage() {
       h1="Best web design company in Ghana"
       intro={
         <p>
-          Websites for Ghana businesses nationwide — designed and built from Accra for Kumasi, Tema,
-          Takoradi, Tamale, and remote teams. Same GHS packages as Accra clients, one phone number,
-          and screen-share discovery when you cannot visit. Prefer local meetings? See{" "}
+          Websites for businesses across Ghana, designed and built in Accra for teams in Kumasi, Tema,
+          Takoradi, Tamale, and elsewhere. The same GHS packages as Accra clients, one phone number,
+          and a screen-share call when you cannot visit. Prefer to meet in person? See{" "}
           <Link href="/services/web-design-in-accra" className="sa-text-link font-medium">
             web design in Accra
           </Link>

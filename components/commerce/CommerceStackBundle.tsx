@@ -101,7 +101,7 @@ export function CommerceStackBundle({ current, className }: Props) {
         </li>
         <li className="flex gap-2">
           <Check className="mt-0.5 h-4 w-4 shrink-0 text-sa-primary" aria-hidden />
-          Accra support for DNS, install, and renewals.
+          Help with DNS, install, and renewals.
         </li>
         <li className="flex gap-2">
           <Check className="mt-0.5 h-4 w-4 shrink-0 text-sa-primary" aria-hidden />

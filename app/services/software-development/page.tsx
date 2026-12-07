@@ -16,10 +16,9 @@ const content: ServicePageContent = {
   heroSuffix: "",
   heroHighlightTone: "white",
   heroDescription:
-    "Custom software for operations in Accra and across Ghana — staff logins, workflows, finance reconciliation, and MoMo-aware integrations. Packages from GHS 14,500 at 47 Nii Kwashiefio Avenue.",
+    "Custom software for Ghana operations — staff logins, workflows, finance reconciliation, and MoMo-aware integrations.",
   heroCtaLabel: serviceHeroCta.label,
   heroCtaHref: serviceHeroCta.href,
-  showAtAGlance: true,
   showOwnership: true,
   serviceHubPath: "/services/software-development",
   hireGeoHref: "/services/software-development-in-accra",
@@ -59,7 +58,7 @@ const content: ServicePageContent = {
     {
       title: "Handover and hosting",
       description:
-        "Runbooks, SSL, and hosting plan included in the project plan — Accra support after launch.",
+        "Runbooks, SSL, and a hosting plan included in the project, with support after launch.",
     },
   ],
   stackEyebrow: "Stack",
@@ -72,7 +71,7 @@ const content: ServicePageContent = {
     { title: "Node.js", description: "APIs, workers, and integration glue." },
     { title: "PostgreSQL", description: "Relational data with audit-friendly schemas." },
     { title: "Paystack / MoMo", description: "Ghana payment rails with reconciliation hooks." },
-    { title: "WHM / cPanel", description: "Hosting and SSL under one Accra support channel." },
+    { title: "WHM / cPanel", description: "Hosting and SSL on the same project." },
   ],
   deliverEyebrow: "Deliverables",
   deliverTitle: "What ships with the build",
@@ -107,7 +106,7 @@ const content: ServicePageContent = {
   outcomesEyebrow: "Outcomes",
   outcomesTitle: "Representative engagements",
   outcomesSubtitle:
-    "Illustrative results from Accra-built platforms — scope and baselines differ.",
+    "Illustrative results from platforms we have shipped — scope and baselines differ.",
   outcomes: [
     {
       title: "Legal matter workspace",

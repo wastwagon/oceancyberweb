@@ -33,7 +33,7 @@ export const servicesLocalGuideMenuItems: readonly ServicesGeoNavItem[] = [
   },
   {
     heading: "Web design in Ghana",
-    description: "Same Accra team for teams outside Greater Accra.",
+    description: "Same packages for teams outside Greater Accra.",
     link: "/services/web-design-in-ghana",
   },
   {
@@ -43,7 +43,7 @@ export const servicesLocalGuideMenuItems: readonly ServicesGeoNavItem[] = [
   },
   {
     heading: "Web development in Ghana",
-    description: "Nationwide delivery from one engineering office.",
+    description: "Websites and web apps for teams outside Greater Accra.",
     link: "/services/web-development-in-ghana",
   },
 ];
@@ -56,7 +56,7 @@ export const servicesCapabilityMenuItems: readonly ServicesGeoNavItem[] = [
   },
   {
     heading: "UI/UX & brand design",
-    description: "Figma screens and brand work from GHS 3,500.",
+    description: "Brand systems and clickable prototypes from GHS 3,500.",
     link: "/services/ui-ux-design",
   },
   {
@@ -81,7 +81,7 @@ export const servicesCapabilityMenuItems: readonly ServicesGeoNavItem[] = [
   },
   {
     heading: "E-commerce",
-    description: "Online stores with catalogue, checkout, and MoMo.",
+    description: "Online stores with products, checkout, and MoMo.",
     link: "/services/ecommerce",
   },
   {
@@ -112,8 +112,8 @@ export function buildServicesDropdownItems(): ServicesGeoNavItem[] {
     },
     ...servicesLocalGuideMenuItems,
     {
-      heading: "More local guides",
-      description: "Apps, ecommerce, UI/UX, and security — Accra and Ghana pages on the hub.",
+      heading: "Accra & Ghana guides",
+      description: "Apps, ecommerce, UI/UX, and security — all local pages on the services hub.",
       link: "/services#local-guides",
     },
   ];

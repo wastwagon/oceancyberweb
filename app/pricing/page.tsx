@@ -3,7 +3,6 @@ import Link from "next/link";
 import { Check } from "lucide-react";
 import { getGooglePlaceStats } from "@/lib/google-places-stats";
 import { withCanonical } from "@/lib/seo/canonical";
-import { googleBusinessProfile } from "@/lib/startup-agency/google-business";
 import { buildTrustBlurb } from "@/lib/trust/review-trust";
 import { PricingComparisonTable } from "@/components/startup-agency/PricingComparisonTable";
 import { PricingPageJsonLd } from "@/components/seo/PricingPageJsonLd";
@@ -18,7 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return withCanonical(
     {
       title: "Web and mobile pricing in Ghana",
-      description: `Starting prices in Ghana cedis for web, mobile, and cybersecurity work. Compare Startup, Professional, and Enterprise. ${googleBusinessProfile.teamSize} people in Accra. ${reviewsOnly}.`,
+      description: `Starting prices in Ghana cedis for web, mobile, and cybersecurity work. Compare Startup, Professional, and Enterprise. ${reviewsOnly}.`,
       keywords: [
         "web development pricing Ghana",
         "mobile app development cost Accra",
@@ -41,7 +40,7 @@ export default function PricingPage() {
           <p className="sa-eyebrow">Pricing</p>
           <h1 className="sa-title-lg mt-4">Web and mobile packages for teams in Ghana</h1>
           <p className="sa-subtitle mx-auto">
-            Starting prices are in Ghana cedis. We confirm scope in discovery, then deliver on fixed-price milestones in writing.
+            Starting prices are in Ghana cedis. After we review your brief, we confirm a fixed quote with stage payments in writing.
           </p>
           <div className="mx-auto mt-8 flex w-full max-w-sm flex-col gap-3 sm:max-w-none sm:flex-row sm:justify-center">
             <Link href={SITE_CTA.estimateInCedis.href} className="sa-btn-outline w-full sm:w-auto">

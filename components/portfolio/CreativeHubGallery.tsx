@@ -43,6 +43,7 @@ export function CreativeHubGallery({ items }: CreativeHubGalleryProps) {
             className="sa-pressable group relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/10 bg-sa-surface text-left transition hover:border-sa-primary/40"
           >
             <Image
+              loading="eager"
               src={item.image}
               alt={item.imageAlt}
               fill

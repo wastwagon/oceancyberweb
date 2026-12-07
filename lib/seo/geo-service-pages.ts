@@ -4,7 +4,6 @@ import { withCanonical } from "@/lib/seo/canonical";
 import { buildGeoFaqs, buildGeoIntro } from "@/lib/seo/geo-page-copy";
 import { geoMarketFaqs } from "@/lib/seo/ghana-local-market";
 import { serviceImages } from "@/lib/startup-agency/service-images";
-import { googleBusinessProfile } from "@/lib/startup-agency/google-business";
 import { fallbackPlaceStats, formatReviewsTrustLine } from "@/lib/trust/review-trust";
 
 export type GeoCity = "accra" | "ghana";
@@ -38,8 +37,6 @@ export type GeoServiceTopic = {
   secondaryQueries: string[];
 };
 
-const p = googleBusinessProfile;
-
 function formatGhs(amount: number): string {
   return `GHS ${amount.toLocaleString("en-GH")}`;
 }
@@ -58,9 +55,9 @@ export const geoServiceTopics: readonly GeoServiceTopic[] = [
       "Web applications",
     ],
     accraFocus:
-      "Company websites and web apps for Accra teams that want design and build in one office visit at 47 Nii Kwashiefio Avenue — SEO, speed, and Paystack or MoMo when checkout is required.",
+      "Company websites and web apps — SEO, speed, and Paystack or MoMo when checkout is required. Meet us at 47 Nii Kwashiefio Avenue.",
     ghanaFocus:
-      "Website and web app builds for teams across Ghana. The Accra office runs discovery; delivery covers Kumasi, Tema, Takoradi, and remote clients with the same GHS packages.",
+      "Website and web app builds for teams across Ghana. Discovery can be remote. Delivery covers Kumasi, Tema, Takoradi, and remote clients with the same GHS packages.",
     deliverables: [
       "Marketing sites and company portals from five pages up",
       "Paystack or Mobile Money checkout when the brief needs it",
@@ -69,7 +66,7 @@ export const geoServiceTopics: readonly GeoServiceTopic[] = [
     whyUs: [
       "Published Accra client sites you can open from our portfolio",
       "Fixed-price packages in cedis — Startup from GHS 6,000",
-      "One Accra team for design, engineering, and launch — not a freelancer marketplace",
+      "Design, engineering, and launch on one contract — not a freelancer marketplace",
     ],
     proofKeys: ["fitch-advisory", "fitch-attorneys"],
     secondaryQueries: [
@@ -103,7 +100,7 @@ export const geoServiceTopics: readonly GeoServiceTopic[] = [
     ],
     whyUs: [
       "Professional package floor at GHS 14,500 with milestone billing",
-      "Same Accra engineers who shipped ThinQ Shopping and client portals you can open",
+      "The engineers who shipped ThinQ Shopping and client portals you can open",
       "Ghana Data Protection and security review options on Enterprise scopes",
     ],
     proofKeys: ["fitch-advisory", "fitch-attorneys", "thinq-shopping"],
@@ -122,9 +119,9 @@ export const geoServiceTopics: readonly GeoServiceTopic[] = [
     priceBandNote: "From GHS 12,000 per platform; cross-platform MVPs scoped after discovery",
     serviceTypes: ["Mobile apps", "iOS", "Android", "Mobile application development"],
     accraFocus:
-      "iOS and Android apps for Accra product teams — offline-aware flows, push, and store release from the Accra office.",
+      "iOS and Android apps — offline-aware flows, push, and store release.",
     ghanaFocus:
-      "Mobile apps for Ghana users on mid-range Android and variable data. Accra engineering, store submission help, and MoMo or Paystack when payments matter.",
+      "Mobile apps for Ghana users on mid-range Android and variable data. Store submission help, and MoMo or Paystack when payments matter.",
     deliverables: [
       "Native or cross-platform path chosen against your audience and budget",
       "API design so the app shares login and data with your website",
@@ -133,7 +130,7 @@ export const geoServiceTopics: readonly GeoServiceTopic[] = [
     whyUs: [
       "Starting from GHS 12,000 per platform — published upfront like Accra rivals",
       "Built for Ghana phones and networks, not demo-day Wi-Fi only",
-      `${p.teamSize}-person Accra team with live commerce apps in portfolio`,
+      "Live commerce apps in the portfolio",
     ],
     proofKeys: ["thinq-shopping"],
     secondaryQueries: [
@@ -150,18 +147,18 @@ export const geoServiceTopics: readonly GeoServiceTopic[] = [
     startingPriceGhs: 6000,
     serviceTypes: ["E-commerce", "Online stores", "Checkout"],
     accraFocus:
-      "Online stores for Accra retailers: catalogue, Paystack and Mobile Money checkout, and delivery rules that match Greater Accra logistics.",
+      "Online stores for Accra retailers: product list, Paystack and Mobile Money checkout, and delivery rules that match Greater Accra logistics.",
     ghanaFocus:
-      "Ecommerce builds for Ghana shops selling nationwide. MoMo and cards, order desk workflows, and hosting sized for a real catalogue — not a template demo.",
+      "Ecommerce builds for Ghana shops selling nationwide. MoMo and cards, order desk workflows, and hosting sized for a real product list — not a template demo.",
     deliverables: [
-      "Product catalogue, cart, and checkout with Paystack or MoMo",
+      "Product list, cart, and checkout with Paystack or MoMo",
       "Order notifications your team can run from phone or desk",
       "SEO for category and product pages where the platform allows it",
     ],
     whyUs: [
       "Stores from GHS 6,000 with clear upgrade path to Professional at GHS 14,500",
       "ThinQ Shopping-style mobile conversion proof in the portfolio",
-      "Local Accra support when checkout or delivery rules break",
+      "Help when checkout or delivery rules break",
     ],
     proofKeys: ["thinq-shopping"],
     secondaryQueries: [
@@ -204,18 +201,18 @@ export const geoServiceTopics: readonly GeoServiceTopic[] = [
     serviceHref: "/services/ui-ux-design",
     image: serviceImages.uiUxBrand,
     startingPriceGhs: 3500,
-    serviceTypes: ["UI/UX design", "Brand design", "Figma prototypes"],
+    serviceTypes: ["UI/UX design", "Brand design", "Interactive prototypes"],
     accraFocus:
-      "UI/UX and brand design for Accra teams — Figma screens and the build from the same office.",
+      "UI/UX and brand design — clickable prototypes, then a build when you want both.",
     ghanaFocus:
-      "Product and brand design for Ghana startups and SMEs. Research, page layouts, and a shared set of colours and buttons that our Accra engineers can build without starting over.",
+      "Interface and brand design for Ghana startups and SMEs. Research, page layouts, and a shared set of colours and buttons that engineers can build without starting over.",
     deliverables: [
       "Brand UX packages from GHS 3,500",
-      "Figma prototypes your team can click before build",
-      "Design and build in one delivery thread",
+      "Clickable prototypes your team can review before build",
+      "Design and build with one team",
     ],
     whyUs: [
-      "Design and build under one Accra contract when you want both",
+      "Design and build on one contract when you want both",
       "Portfolio brands and portals you can open live",
       "No gap between mockups and code sent to another country",
     ],

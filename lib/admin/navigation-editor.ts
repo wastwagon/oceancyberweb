@@ -219,7 +219,7 @@ export function buildMenuPreset(kind: string): AdminNavMenu {
             ...createEmptyNavItem(10),
             heading: "Case studies",
             href: "/portfolio",
-            description: "Delivery outcomes across sectors, from the Accra office.",
+            description: "Delivery outcomes across sectors.",
           },
         ],
       };
@@ -238,7 +238,7 @@ export function buildMenuPreset(kind: string): AdminNavMenu {
             ...createEmptyNavItem(20),
             heading: "Pricing",
             href: "/pricing",
-            description: "Compare packages and indicative investment ranges in GHS.",
+            description: "Compare packages and starting prices in GHS.",
           },
           {
             ...createEmptyNavItem(30),
@@ -269,7 +269,7 @@ export function buildMenuPreset(kind: string): AdminNavMenu {
             ...createEmptyNavItem(20),
             heading: "Pricing",
             href: "/pricing",
-            description: "Transparent tiers and indicative investment ranges in GHS.",
+            description: "Transparent tiers and starting prices in GHS.",
           },
         ],
       };

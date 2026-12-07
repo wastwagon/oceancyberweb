@@ -168,9 +168,7 @@ export function GeoServicePageView({ page }: Props) {
 
           <section className="mt-12">
             <h2 className="font-heading text-2xl font-semibold text-white md:text-3xl">
-              {page.city === "accra"
-                ? "Why Accra teams pick OceanCyber"
-                : "Why Ghana teams pick OceanCyber"}
+              Why clients pick OceanCyber
             </h2>
             <ul className="mt-6 space-y-3 text-base leading-relaxed text-sa-muted/85">
               {page.whyUs.map((item) => (
@@ -192,8 +190,7 @@ export function GeoServicePageView({ page }: Props) {
                   <li className="flex gap-3">
                     <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sa-primary" aria-hidden />
                     <span>
-                      Office at {p.address.street}, Accra — meet the team before you buy. Founded{" "}
-                      {p.foundedYear}, {p.teamSize}-person delivery team.
+                      Office at {p.address.street}, Accra — meet the people who will do the work before you buy.
                     </span>
                   </li>
                   <li className="flex gap-3">
@@ -213,8 +210,8 @@ export function GeoServicePageView({ page }: Props) {
                   <li className="flex gap-3">
                     <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sa-primary" aria-hidden />
                     <span>
-                      Greater Accra clients (Airport Residential, East Legon, Tema, Spintex corridor)
-                      work with the same Accra engineers — no outsourced “local” front desk.
+                      Clients in Airport Residential, East Legon, Tema, and the Spintex corridor
+                      meet the people who do the work. The project is not handed to a separate desk.
                     </span>
                   </li>
                 </ul>
@@ -222,11 +219,11 @@ export function GeoServicePageView({ page }: Props) {
             ) : (
               <>
                 <h2 className="font-heading text-2xl font-semibold text-white md:text-3xl">
-                  Delivered from Accra across Ghana
+                  Same packages across Ghana
                 </h2>
                 <p className="mt-6 text-base leading-relaxed text-sa-muted/85">
-                  Discovery and engineering run from {p.address.street}, Accra. Kumasi, Takoradi,
-                  Tamale, and remote Ghana teams get the same GHS packages and Accra support channel.
+                  Discovery can be remote, or at {p.address.street}, Accra. Kumasi, Takoradi,
+                  Tamale, and remote teams get the same GHS packages.
                 </p>
               </>
             )}

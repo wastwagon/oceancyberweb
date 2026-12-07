@@ -6,6 +6,7 @@ import "./globals.css";
 import { StartupAgencyNavbar } from "@/components/startup-agency/StartupAgencyNavbar";
 import { StartupAgencyFooter } from "@/components/startup-agency/StartupAgencyFooter";
 import { ConditionalChrome } from "@/components/layout/ConditionalChrome";
+import { EagerPageImages } from "@/components/startup-agency/EagerPageImages";
 import { ScrollToTop } from "@/components/ui/ScrollToTop";
 import { OrganizationJsonLd } from "@/components/seo/OrganizationJsonLd";
 import { DwumaPosProductJsonLd } from "@/components/seo/DwumaPosProductJsonLd";
@@ -137,6 +138,7 @@ export default function RootLayout({
         />
       </head>
       <body className="sa-shell min-h-screen font-sans antialiased" style={{ backgroundColor: "#000000", color: "#e9e9e9" }}>
+        <EagerPageImages />
         <GoogleAnalytics />
         <AppProviders>
           <Suspense fallback={null}>

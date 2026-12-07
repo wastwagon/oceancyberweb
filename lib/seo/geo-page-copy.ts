@@ -18,7 +18,7 @@ export function buildGeoIntro(
   const office =
     city === "accra"
       ? `Office at ${googleBusinessProfile.address.street}, Accra.`
-      : "Accra office, nationwide delivery.";
+      : "We work with teams across Ghana.";
   return `${focus} Packages from ${priceLabel}. ${office} ${reviews}.`;
 }
 
@@ -52,8 +52,7 @@ export function buildGeoFaqs(
       },
       {
         question: "Do you only work with Greater Accra businesses?",
-        answer:
-          "No. Accra is our only office, but we deliver nationwide. See our best web design company in Ghana page if your team is outside Greater Accra.",
+        answer: `No. Accra is our only office, and we work with teams across Ghana. If you are outside Greater Accra, see our ${topic.label} page for Ghana.`,
       },
     ];
   }
@@ -65,7 +64,7 @@ export function buildGeoFaqs(
     },
     {
       question: "Can a team outside Accra work with OceanCyber?",
-      answer: `Yes. Discovery can be remote or at ${googleBusinessProfile.address.street}, Accra. Delivery and support use the same Accra engineering channel.`,
+      answer: `Yes. Discovery can be remote, or at ${googleBusinessProfile.address.street}, Accra. Delivery and support stay with the same project team.`,
     },
     {
       question: `What does OceanCyber deliver for ${topic.label} projects?`,

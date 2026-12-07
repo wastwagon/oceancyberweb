@@ -19,7 +19,7 @@ type Props = {
 
 export function SaTrustSection({ signals = trustSignals }: Props) {
   return (
-    <section className="border-b border-sa-border bg-sa-surface/20 py-12 md:py-16">
+    <section className="sa-section border-b border-sa-border bg-sa-surface/20">
       <div className="sa-container">
         <div className="grid gap-6 md:grid-cols-3">
           {signals.map((signal, i) => {

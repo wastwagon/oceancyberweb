@@ -15,20 +15,19 @@ const content: ServicePageContent = {
   heroSuffix: "",
   heroHighlightTone: "white",
   heroDescription:
-    "Interfaces and brand systems for Ghana teams — researched with real users, prototyped in Figma, and handed to engineering without guesswork. From GHS 3,500.",
+    "Interfaces and brand systems for Ghana teams — researched with real users, shown as clickable prototypes, and handed to engineering without guesswork.",
   heroCtaLabel: serviceHeroCta.label,
   heroCtaHref: serviceHeroCta.href,
-  showAtAGlance: true,
   showOwnership: true,
   serviceHubPath: "/services/ui-ux-design",
   hireGeoHref: "/services/ui-ux-design-in-accra",
   hireGeoLabel: "UI/UX design in Accra →",
   heroImage: serviceImages.uiUxBrand,
-  pills: ["Figma", "Brand", "Prototypes"],
+  pills: ["Brand", "Prototypes", "Systems"],
   focusEyebrow: "What we design",
   focusTitle: "Screens your customers can finish on a phone",
   focusSubtitle:
-    "Clear hierarchy, readable type, and flows that match how users in Accra and across Ghana actually behave.",
+    "Clear hierarchy, readable type, and flows that match how people in Ghana actually use a website or app.",
   focusAreas: [
     {
       title: "Brand and visual language",
@@ -41,7 +40,7 @@ const content: ServicePageContent = {
         "Short interviews and task tests so we fix confusion before build spend.",
     },
     {
-      title: "Figma prototypes",
+      title: "Interactive prototypes",
       description:
         "Clickable journeys your team can review on a phone before coding starts.",
     },
@@ -54,9 +53,9 @@ const content: ServicePageContent = {
   stackEyebrow: "Tools we use",
   stackTitle: "Handoff engineers can build from",
   stackSubtitle:
-    "Figma files with specs — not mood boards that die in a PDF.",
+    "Build-ready design files with specs — not mood boards that die in a PDF.",
   stack: [
-    { title: "Figma", description: "Source of truth for screens and components." },
+    { title: "Design files", description: "Source of truth for screens and components." },
     { title: "Prototypes", description: "Click-through flows for review meetings." },
     { title: "Design tokens", description: "Colour, type, and spacing that map to code." },
     { title: "Content notes", description: "Real Ghana English microcopy, not lorem." },
@@ -68,7 +67,7 @@ const content: ServicePageContent = {
   deliverSubtitle: "Assets marketing and engineering can both own.",
   deliverables: [
     {
-      title: "Figma source",
+      title: "Design source",
       description: "Organised pages, components, and prototype links.",
     },
     {
@@ -81,22 +80,22 @@ const content: ServicePageContent = {
     },
     {
       title: "Optional build bundle",
-      description: "Same Accra team can implement the designs in Next.js.",
+      description: "We can build the designs in Next.js when you want both.",
     },
   ],
   outcomesEyebrow: "Outcomes",
   outcomesTitle: "Design that ships",
-  outcomesSubtitle: "Illustrative — every product starts with different constraints.",
+  outcomesSubtitle: "Illustrative — every website or app starts with different constraints.",
   outcomes: [
     {
-      title: "Product UI systems",
-      client: "SaaS and portals",
+      title: "App and portal UI systems",
+      client: "Subscription tools and portals",
       result: "Consistent screens before engineering scales the backlog.",
     },
     {
       title: "Brand refresh",
       client: "Professional firms",
-      result: "Clearer trust signals for Accra clients.",
+      result: "Clearer trust signals for Ghana clients.",
     },
     {
       title: "Store UX",
@@ -106,7 +105,7 @@ const content: ServicePageContent = {
   ],
   ctaTitle: "Need design before you build?",
   ctaDescription:
-    "Tell us whether you need brand, product UI, or both — we will recommend a package from GHS 3,500.",
+    "Tell us whether you need brand, interface design, or both — we will recommend a package from GHS 3,500.",
   pricing: servicePricingHints.uiUx,
 };
 

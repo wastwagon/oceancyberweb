@@ -516,7 +516,7 @@ export class BillingService {
   }
 
   /**
-   * Paystack checkout for a catalog plan (hosting/domain) — on webhook success, creates the linked `UserRenewal`.
+   * Paystack checkout for a listed plan (hosting/domain) — on webhook success, creates the linked `UserRenewal`.
    */
   async initializeProductCheckout(
     user: SafeUser,

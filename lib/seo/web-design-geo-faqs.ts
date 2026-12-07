@@ -13,21 +13,21 @@ export function webDesignGhanaFaqs(stats: GooglePlaceStats) {
     {
       question: "Do you serve all of Ghana?",
       answer:
-        "Yes. We design and build from Accra for Kumasi, Tema, Takoradi, Cape Coast, Tamale, and remote teams. Screen-share discovery works when travel is not practical.",
+        "Yes. We design and build in Accra for teams in Kumasi, Tema, Takoradi, Cape Coast, Tamale, and elsewhere. A screen-share call works when travel is not practical.",
     },
     {
-      question: "Are you web designers or website developers?",
+      question: "What does a web design company in Ghana deliver?",
       answer:
-        "Both — a web design company and website development team in one Accra office. We shape structure and visuals, then build the working site with speed and search setup.",
+        "Page structure, visuals, and a phone layout for a company site or a landing page. You approve the pages, then we build the site. For a web app, see web development in Ghana.",
     },
     {
       question: "Best website design company in Ghana — why OceanCyber?",
-      answer: `We publish GHS packages, live client sites, and ${reviews}. One team for design, development, MoMo or Paystack stores, and hosting when you need it.`,
+      answer: `We publish our GHS packages and live client sites. ${reviews}. One team handles design, the build, online stores with MoMo or Paystack, and hosting when you need it.`,
     },
     {
       question: "Do you build online store websites in Ghana?",
       answer:
-        "Yes — ecommerce and catalogue sites with Ghana checkout. Same Accra team that ships marketing sites; see our ecommerce service and ThinQ Shopping in the portfolio.",
+        "Yes. Online stores and product sites, with checkout for buyers in Ghana. See our ecommerce service, and ThinQ Shopping in the portfolio.",
     },
     {
       question: "Where is your office?",
@@ -36,12 +36,12 @@ export function webDesignGhanaFaqs(stats: GooglePlaceStats) {
     {
       question: "What kinds of websites do you design and build?",
       answer:
-        "Company and marketing sites, online stores, and web applications. Mobile apps, hosting, and domains are available when the project needs them.",
+        "Company sites, landing pages, and online stores. Mobile apps, hosting, and domains are available when the project needs them.",
     },
     {
       question: "How do we start?",
       answer:
-        "Use Get started with your pages, budget, and timeline. We match you to a package and send a written quote before build work begins.",
+        "Choose Get started and send your pages, budget, and timeline. We match you to a package and send a written quote before we start the build.",
     },
   ];
 }
@@ -59,9 +59,9 @@ export function webDesignAccraFaqs(stats: GooglePlaceStats) {
       answer: `We are website designers and developers at ${googleBusinessProfile.address.street} with published GHS packages and live client sites. ${reviews}.`,
     },
     {
-      question: "Website development companies in Accra — do you only design?",
+      question: "Do you only hand over a design file?",
       answer:
-        "No — we design and build: company sites, online stores, and web apps with Paystack or MoMo when you need checkout.",
+        "No. We design the pages, then build the site. For a web app, see web development in Accra.",
     },
     {
       question: "Where can we meet in Accra?",

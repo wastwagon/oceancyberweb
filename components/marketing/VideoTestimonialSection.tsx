@@ -71,6 +71,7 @@ export function VideoTestimonialSection({ variant = "home" }: VideoTestimonialSe
                 <>
                   {t.posterImage ? (
                     <Image
+                      loading="eager"
                       src={t.posterImage}
                       alt={`${t.client} platform preview`}
                       fill

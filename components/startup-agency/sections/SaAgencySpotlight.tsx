@@ -1,10 +1,5 @@
-import Image from "next/image";
-import Link from "next/link";
-import { ArrowRight, MapPin } from "lucide-react";
 import { SaWhenVisibleImage } from "@/components/startup-agency/SaWhenVisibleImage";
-import { SITE_CTA } from "@/lib/marketing/site-cta";
 import { agencyPillars } from "@/lib/startup-agency/content";
-import { googleBusinessProfile } from "@/lib/startup-agency/google-business";
 import { serviceImages } from "@/lib/startup-agency/service-images";
 
 const craftShots = [
@@ -26,8 +21,6 @@ const craftShots = [
 ] as const;
 
 export function SaAgencySpotlight() {
-  const address = `${googleBusinessProfile.address.street}, ${googleBusinessProfile.address.locality}`;
-
   return (
     <div className="relative">
       <div
@@ -36,16 +29,6 @@ export function SaAgencySpotlight() {
       />
 
       <div className="relative overflow-hidden rounded-3xl border border-sa-border bg-gradient-to-br from-sa-surface/80 to-sa-bg/40 p-5 md:p-6">
-        <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-          <p className="inline-flex items-center gap-2 rounded-full border border-sa-border bg-sa-bg/60 px-3 py-1.5 text-xs font-semibold uppercase tracking-wide text-sa-muted">
-            <MapPin className="h-3.5 w-3.5 text-sa-primary" aria-hidden />
-            {address}
-          </p>
-          <p className="text-xs font-medium text-sa-muted">
-            Team of {googleBusinessProfile.teamSize} · Est. {googleBusinessProfile.foundedYear}
-          </p>
-        </div>
-
         <div className="grid grid-cols-2 gap-2 md:gap-3">
           {craftShots.map((shot, index) => (
             <div
@@ -83,35 +66,6 @@ export function SaAgencySpotlight() {
             </li>
           ))}
         </ul>
-
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-          <Link
-            href="/team"
-            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-sa-border bg-sa-bg/50 px-5 text-sm font-semibold text-white transition hover:border-sa-primary/50 hover:text-sa-primary"
-          >
-            Meet the team
-            <ArrowRight className="h-4 w-4" aria-hidden />
-          </Link>
-          <Link
-            href={SITE_CTA.selectedWork.href}
-            className="inline-flex min-h-11 items-center justify-center gap-2 text-sm font-medium text-sa-primary underline underline-offset-4 hover:text-white"
-          >
-            {SITE_CTA.selectedWork.label}
-          </Link>
-        </div>
-      </div>
-
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -bottom-6 -left-6 hidden h-24 w-24 overflow-hidden rounded-2xl border border-sa-border opacity-40 lg:block"
-      >
-        <Image
-          src={serviceImages.cyberSecurity}
-          alt=""
-          width={96}
-          height={96}
-          className="h-full w-full object-cover"
-        />
       </div>
     </div>
   );

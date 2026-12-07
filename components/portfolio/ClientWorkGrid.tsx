@@ -13,7 +13,7 @@ type ClientWorkGridProps = {
 export function ClientWorkGrid({ items, className = "" }: ClientWorkGridProps) {
   return (
     <div
-      className={`grid grid-cols-1 gap-5 sm:grid-cols-2 lg:gap-8 ${className}`}
+      className={`grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8 ${className}`}
     >
       {items.map((item) => (
         <article
@@ -23,11 +23,12 @@ export function ClientWorkGrid({ items, className = "" }: ClientWorkGridProps) {
           <Link href={`/portfolio/${item.slug}`} className="block">
             <div className="relative aspect-[16/10] overflow-hidden">
               <Image
+                loading="eager"
                 src={item.image}
                 alt={item.title}
                 fill
                 className="object-cover transition duration-500 group-hover:scale-[1.03]"
-                sizes="(max-width: 768px) 100vw, 50vw"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-sa-surface via-transparent to-transparent" />
               <span className="sa-chip absolute left-4 top-4">

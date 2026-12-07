@@ -2,10 +2,10 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Instagram, Linkedin, Twitter, Facebook, ArrowRight } from "lucide-react";
+import { ArrowUpRight, Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
 import {
-  footerCompanyLinks,
-  footerServiceLinks,
+  footerCompanyColumnLinks,
+  footerServiceColumnLinks,
 } from "@/lib/navigation/menu";
 import {
   industryFooterLinks,
@@ -13,7 +13,16 @@ import {
 } from "@/lib/data/industries-catalog";
 import { footerTagline } from "@/lib/marketing/agency-positioning";
 import { DWUMAPOS_RELATIONSHIP_LINE } from "@/lib/marketing/company-identity";
+import { SITE_CTA, getStartedHref } from "@/lib/marketing/site-cta";
 import { googleBusinessProfile, socialProfiles } from "@/lib/startup-agency/google-business";
+
+/**
+ * Peer pattern (agency footers 2025–26):
+ * 1) Closing CTA band
+ * 2) Brand + lean sitemap columns (≈5–7 links each)
+ * 3) Slim legal / social utility row
+ * Dark surface, one accent, Accra contact always visible.
+ */
 
 const socialLinks = [
   { icon: Linkedin, href: socialProfiles.linkedin, label: "LinkedIn" },
@@ -25,70 +34,91 @@ const socialLinks = [
 export function StartupAgencyFooter() {
   return (
     <footer
-      className="bg-sa-bg py-12 pb-[var(--sa-mobile-footer-pad)] md:pb-12 lg:py-24"
+      className="w-full bg-sa-bg pb-[var(--sa-mobile-footer-pad)] md:pb-0"
       data-app-print-hide-chrome
     >
-      <div className="sa-container">
-        <div className="relative overflow-hidden rounded-3xl border border-sa-border bg-sa-surface p-6 sm:p-10 lg:p-16">
-          <div className="grid gap-10 lg:grid-cols-12 lg:items-start lg:gap-16">
-            <div className="lg:col-span-5">
-              <Link href="/" className="group inline-block">
-                <Image
-                  src="/images/oceancyber-logo.webp"
-                  alt="OceanCyber"
-                  width={200}
-                  height={60}
-                  className="h-10 w-auto object-contain brightness-0 invert transition-transform duration-300 group-hover:scale-[1.02]"
-                />
-              </Link>
-              <p className="mt-6 max-w-md text-base leading-relaxed text-white/75">
-                {footerTagline(
-                  googleBusinessProfile.teamSize,
-                  googleBusinessProfile.foundedYear,
-                )}
-              </p>
-              <p className="mt-3 max-w-md text-sm leading-relaxed text-white/60">
-                {DWUMAPOS_RELATIONSHIP_LINE}
-              </p>
+      {/* 1. Closing CTA — peer pattern: last conversion before sitemap */}
+      <div className="w-full border-t border-sa-border bg-sa-surface/40">
+        <div className="flex w-full flex-col gap-4 px-5 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-8 md:px-10 md:py-8 lg:px-12">
+          <div>
+            <p className="font-heading text-2xl font-bold tracking-tight text-white md:text-3xl">
+              Ready to build?
+            </p>
+            <p className="mt-1 text-sm text-white/60">
+              Websites, apps, and security from Accra — priced in Ghana cedis.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href={getStartedHref({ topic: "Project from footer CTA" })}
+              className="sa-btn-primary !min-h-11 !px-6 !py-2 text-sm"
+            >
+              {SITE_CTA.getStarted.label}
+            </Link>
+            <Link
+              href={SITE_CTA.talkToTeam.href}
+              className="sa-btn-outline !min-h-11 !px-6 !py-2 text-sm"
+            >
+              {SITE_CTA.talkToTeam.label}
+            </Link>
+          </div>
+        </div>
+      </div>
 
-              <ul className="sa-ios-group mt-8 divide-y divide-white/10">
-                <li>
-                  <a href="tel:+233242565695" className="sa-ios-row sa-pressable">
-                    <span>
-                      <span className="block text-xs text-white/55">Call</span>
-                      <span className="block text-[15px] text-white">+233 242 565 695</span>
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <a href="mailto:info@oceancyber.net" className="sa-ios-row sa-pressable">
-                    <span>
-                      <span className="block text-xs text-white/55">Email</span>
-                      <span className="block text-[15px] text-white">info@oceancyber.net</span>
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <span className="sa-ios-row">
-                    <span>
-                      <span className="block text-xs text-white/55">Office</span>
-                      <span className="block text-[15px] text-white">{googleBusinessProfile.address.street}, Accra</span>
-                    </span>
-                  </span>
-                </li>
-              </ul>
+      {/* 2. Brand + sitemap */}
+      <div className="w-full border-t border-sa-border">
+        <div className="grid w-full gap-8 px-5 py-8 sm:px-8 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1.6fr)] md:gap-12 md:px-10 md:py-9 lg:px-12">
+          <div>
+            <Link href="/" className="inline-block">
+              <Image
+                loading="eager"
+                src="/images/oceancyber-logo.webp"
+                alt="OceanCyber"
+                width={180}
+                height={48}
+                className="h-8 w-auto object-contain brightness-0 invert"
+              />
+            </Link>
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/65">
+              {footerTagline(
+                googleBusinessProfile.teamSize,
+                googleBusinessProfile.foundedYear,
+              )}
+            </p>
+            <p className="mt-2 max-w-xs text-xs leading-relaxed text-white/40">
+              {DWUMAPOS_RELATIONSHIP_LINE}
+            </p>
+
+            <div className="mt-5 space-y-1 text-sm">
+              <a
+                href="tel:+233242565695"
+                className="block font-medium text-white transition hover:text-sa-primary"
+              >
+                +233 242 565 695
+              </a>
+              <a
+                href="mailto:info@oceancyber.net"
+                className="block text-white/75 transition hover:text-sa-primary"
+              >
+                info@oceancyber.net
+              </a>
+              <p className="text-white/50">
+                {googleBusinessProfile.address.street}, Accra
+              </p>
             </div>
+          </div>
 
-            <div className="lg:col-span-2">
-              <span className="mb-4 block text-sm font-semibold text-sa-primary">
+          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
+            <div>
+              <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-sa-primary">
                 Company
-              </span>
-              <ul className="space-y-4">
-                {footerCompanyLinks.map((l) => (
+              </p>
+              <ul className="space-y-2.5">
+                {footerCompanyColumnLinks.map((l) => (
                   <li key={l.label}>
                     <Link
                       href={l.href}
-                      className="sa-ios-link text-base font-medium text-white transition-colors duration-300 hover:text-sa-primary active:text-sa-primary"
+                      className="text-sm text-white/70 transition hover:text-white"
                     >
                       {l.label}
                     </Link>
@@ -97,16 +127,16 @@ export function StartupAgencyFooter() {
               </ul>
             </div>
 
-            <div className="lg:col-span-3">
-              <span className="mb-4 block text-sm font-semibold text-sa-primary">
+            <div>
+              <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-sa-primary">
                 Services
-              </span>
-              <ul className="space-y-4">
-                {footerServiceLinks.map((l) => (
+              </p>
+              <ul className="space-y-2.5">
+                {footerServiceColumnLinks.map((l) => (
                   <li key={l.label}>
                     <Link
                       href={l.href}
-                      className="sa-ios-link text-base font-medium text-white transition-colors duration-300 hover:text-sa-primary active:text-sa-primary"
+                      className="text-sm text-white/70 transition hover:text-white"
                     >
                       {l.label}
                     </Link>
@@ -115,16 +145,16 @@ export function StartupAgencyFooter() {
               </ul>
             </div>
 
-            <div className="lg:col-span-2">
-              <span className="mb-4 block text-sm font-semibold text-sa-primary">
+            <div className="col-span-2 sm:col-span-1">
+              <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-sa-primary">
                 Industries
-              </span>
-              <ul className="space-y-4">
+              </p>
+              <ul className="space-y-2.5">
                 {industryFooterLinks.map((l) => (
                   <li key={l.label}>
                     <Link
                       href={l.href}
-                      className="sa-ios-link text-base font-medium text-white transition-colors duration-300 hover:text-sa-primary active:text-sa-primary"
+                      className="text-sm text-white/70 transition hover:text-white"
                     >
                       {l.label}
                     </Link>
@@ -133,52 +163,51 @@ export function StartupAgencyFooter() {
                 <li>
                   <Link
                     href={industryFooterViewAllLink.href}
-                    className="sa-ios-link inline-flex items-center gap-1.5 text-base font-medium text-sa-primary transition-colors duration-300 hover:text-white active:text-white"
+                    className="inline-flex items-center gap-1 text-sm text-sa-primary transition hover:text-white"
                   >
                     {industryFooterViewAllLink.label}
-                    <ArrowRight className="h-4 w-4" aria-hidden />
+                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
                   </Link>
                 </li>
               </ul>
             </div>
           </div>
+        </div>
+      </div>
 
-          <div className="mt-12 flex flex-col gap-6 border-t border-sa-border pt-8 lg:mt-16 lg:flex-row lg:items-center lg:justify-between">
-            <div className="space-y-1">
-              <p className="text-sm text-white/70">
-                © {new Date().getFullYear()} OceanCyber. Accra, Ghana.
-              </p>
-              <div className="flex flex-wrap gap-x-1 text-sm">
-                <Link href="/privacy" className="inline-flex min-h-11 items-center pr-4 text-white/70 hover:text-white">
-                  Privacy
-                </Link>
-                <Link href="/terms" className="inline-flex min-h-11 items-center pr-4 text-white/70 hover:text-white">
-                  Terms
-                </Link>
-                <Link href="/cookies" className="inline-flex min-h-11 items-center pr-4 text-white/70 hover:text-white">
-                  Cookies
-                </Link>
-              </div>
-            </div>
+      {/* 3. Utility bar — peer pattern: legal + social + copyright */}
+      <div className="w-full border-t border-sa-border">
+        <div className="flex w-full flex-col gap-4 px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-8 md:px-10 lg:px-12">
+          <p className="text-xs text-white/40">
+            © {new Date().getFullYear()} OceanCyber · Accra, Ghana
+          </p>
 
-            <div className="flex gap-4">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={social.label}
-                  className="sa-pressable flex h-11 w-11 items-center justify-center rounded-full border border-sa-border text-white transition hover:border-sa-primary hover:text-sa-primary"
-                >
-                  <social.icon className="h-5 w-5" aria-hidden />
-                </a>
-              ))}
-            </div>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <Link href="/privacy" className="text-xs text-white/40 transition hover:text-white">
+              Privacy
+            </Link>
+            <Link href="/terms" className="text-xs text-white/40 transition hover:text-white">
+              Terms
+            </Link>
+            <Link href="/cookies" className="text-xs text-white/40 transition hover:text-white">
+              Cookies
+            </Link>
           </div>
 
-          <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-sa-primary/5 blur-[100px]" />
-          <div className="pointer-events-none absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-sa-primary/5 blur-[100px]" />
+          <div className="flex gap-2">
+            {socialLinks.map((social) => (
+              <a
+                key={social.label}
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={social.label}
+                className="sa-pressable flex h-8 w-8 items-center justify-center rounded-full text-white/50 transition hover:text-sa-primary"
+              >
+                <social.icon className="h-3.5 w-3.5" aria-hidden />
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </footer>

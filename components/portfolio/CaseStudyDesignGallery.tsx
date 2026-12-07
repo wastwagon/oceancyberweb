@@ -34,6 +34,7 @@ export function CaseStudyDesignGallery({
           >
             <div className="relative aspect-[4/3] overflow-hidden border-b border-sa-border">
               <Image
+                loading="eager"
                 src={artifact.image}
                 alt={artifact.imageAlt}
                 fill

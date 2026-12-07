@@ -169,8 +169,7 @@ export function WebDesignGeoPageView({
           <div className="mt-16 sa-card p-8 md:p-10">
             <h2 className="font-heading text-xl font-bold text-white md:text-2xl">Plan the project</h2>
             <p className="mt-3 text-sm text-sa-muted/80">
-              Compare packages in cedis, read buyer guides, or start a brief — same Accra team for Ghana-wide
-              delivery.
+              Compare packages in cedis, or send your pages and a launch date.
             </p>
             <Link
               href={getStartedHref({ topic: ctaTopic })}

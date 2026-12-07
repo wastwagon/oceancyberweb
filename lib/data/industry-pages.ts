@@ -277,7 +277,7 @@ export const mediaEntertainmentIndustryContent: IndustryPageContent = {
   ],
   storiesEyebrow: "Outcomes",
   storiesTitle: "Representative engagements",
-  storiesSubtitle: "Catalog size and monetization model shape the roadmap.",
+  storiesSubtitle: "How many products you sell and how you make money shape the roadmap.",
   caseStudies: [
     {
       title: "Regional streaming launch",

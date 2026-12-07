@@ -48,12 +48,7 @@ export default async function WebDesignAccraPage() {
       {
         "@type": "Service",
         name: "Best web design company in Accra",
-        serviceType: [
-          "Web design company",
-          "Website design company",
-          "Website development",
-          "Website developers",
-        ],
+        serviceType: ["Web design company", "Website design company", "Landing pages"],
         url: pageUrl,
         areaServed: { "@type": "City", name: "Accra" },
         description: serviceDescription,
@@ -77,8 +72,7 @@ export default async function WebDesignAccraPage() {
       h1="Best web design company in Accra"
       intro={
         <p>
-          Company websites designed and built in one Accra office — structure, visuals, and
-          engineering together, so you are not bouncing between a designer and a separate developer.
+          Company websites and landing pages. You approve the pages, then we build the site.
           Packages from GHS 6,000. Meet us at 47 Nii Kwashiefio Avenue. Outside Greater Accra, see{" "}
           <Link href="/services/web-design-in-ghana" className="sa-text-link font-medium">
             web design in Ghana

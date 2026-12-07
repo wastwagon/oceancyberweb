@@ -9,8 +9,8 @@ export function SaFeaturedQuotesStrip({ cards }: SaFeaturedQuotesStripProps) {
   if (featured.length === 0) return null;
 
   return (
-    <div className="mt-10 hidden border-t border-sa-border/60 pt-10 md:mt-14 md:block md:pt-12">
-      <p className="mb-6 text-center text-sm font-medium text-sa-muted/70 md:mb-8">
+    <div className="mt-8 hidden border-t border-sa-border/60 pt-8 md:block">
+      <p className="mb-5 text-center text-sm font-medium text-sa-muted/70">
         Featured client quotes
       </p>
       <div className="grid gap-4 md:grid-cols-3 md:gap-6">

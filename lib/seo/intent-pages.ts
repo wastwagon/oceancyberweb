@@ -169,7 +169,7 @@ const coreIntentPages: readonly IntentPage[] = [
           columns: ["Line", "Inside GHS 6,000", "Quoted separately"],
           rows: [
             ["Pages", "Up to 5", "Page six onward"],
-            ["Design", "Brand styling on a proven layout", "Custom UI in Figma"],
+            ["Design", "Brand styling on a proven layout", "Custom UI with prototypes"],
             ["Payments", "One Paystack or Mobile Money flow", "Webhook reconciliation and a daily finance view"],
             ["Editing", "We place the copy you send", "A CMS so your team edits after launch"],
             ["Search", "Basic on-page titles and metadata", "An ongoing content programme"],
@@ -202,7 +202,7 @@ const coreIntentPages: readonly IntentPage[] = [
         bullets: [
           "Custom interface design, quoted from Professional at GHS 14,500",
           "Paystack and Mobile Money with receipts and reconciliation, also Professional",
-          "A catalogue, bookings, or a client portal",
+          "Products, bookings, or a client portal",
           "Copy, photography, and product data you still need to produce",
           "Each extra integration, from GHS 2,500 when it is scoped as an add-on",
           "A single mobile platform, from GHS 12,000",
@@ -425,7 +425,7 @@ const coreIntentPages: readonly IntentPage[] = [
     slug: "ecommerce-website-timeline-ghana",
     title: "How long does an ecommerce website take in Ghana?",
     description:
-      "Realistic ecommerce timelines in Accra and across Ghana: 6–10 weeks for a scoped store, 10–16 weeks or more when catalogue, payments, and operations are complex.",
+      "Realistic ecommerce timelines in Accra and across Ghana: 6–10 weeks for a scoped store, 10–16 weeks or more when the product list, payments, and operations are complex.",
     eyebrow: "Timeline guide",
     image: "/images/articles/ecommerce-timeline-ghana.png",
     imageAlt: "Blank timeline cards and a laptop on an Accra workshop table",
@@ -563,7 +563,7 @@ const coreIntentPages: readonly IntentPage[] = [
     slug: "shopify-woocommerce-custom-ghana",
     title: "Shopify vs WooCommerce vs a custom store in Ghana",
     description:
-      "Choose Shopify, WooCommerce, or a custom ecommerce build for a Ghana store that needs Mobile Money, cards, and a catalogue your team can run.",
+      "Choose Shopify, WooCommerce, or a custom ecommerce build for a Ghana store that needs Mobile Money, cards, and a product list your team can run.",
     dateModified: "2026-12-07",
     eyebrow: "Comparison",
     image: "/images/articles/shopify-woocommerce-custom.png",
@@ -577,7 +577,7 @@ const coreIntentPages: readonly IntentPage[] = [
         ["You own the storefront", "Shopify hosts it", "You host the WordPress site", "You own the code and the content"],
         ["Mobile Money", "Through a payments app such as Paystack", "Through a Paystack plugin on your server", "Checkout and webhooks built for your flow"],
         ["Monthly cost", "Plan plus apps", "Hosting from GHS 69, plus plugins", "Hosting, then changes scoped as work"],
-        ["Best for", "A standard catalogue and fast setup", "A WordPress team that will patch the site", "Custom ops, roles, or reconciliation"],
+        ["Best for", "A standard product list and fast setup", "A WordPress team that will patch the site", "Custom ops, roles, or reconciliation"],
         ["OceanCyber package", "We can integrate where it is the right core", "We can build and harden it", "Professional from GHS 14,500, Enterprise from GHS 30,000"],
       ],
     },
@@ -615,7 +615,7 @@ const coreIntentPages: readonly IntentPage[] = [
           "The software does not rank by itself. Clear product pages, a fast phone load, and a checkout that matches what people searched for do the work. A neglected plugin site and a neglected custom site both lose.",
       },
       {
-        question: "Can you migrate a Shopify catalogue later?",
+        question: "Can you migrate a Shopify product list later?",
         answer:
           "Yes. Product data, customers, and URLs should be mapped before the new store launches so existing links keep working.",
       },
@@ -894,7 +894,7 @@ const coreIntentPages: readonly IntentPage[] = [
     slug: "shopify-ghana",
     title: "Shopify alternatives for stores in Ghana",
     description:
-      "Shopify alternatives for Ghana stores: when to stay, what WooCommerce and a custom Paystack build cost, and how to move the catalogue without dropping URLs.",
+      "Shopify alternatives for Ghana stores: when to stay, what WooCommerce and a custom Paystack build cost, and how to move the product list without dropping URLs.",
     eyebrow: "Alternatives",
     image: "/images/articles/shopify-alternatives-ghana.png",
     imageAlt: "A Ghana shop packing table with garments, a box, and a tablet",
@@ -916,7 +916,7 @@ const coreIntentPages: readonly IntentPage[] = [
           caption: "Shopify alternatives for Ghana",
           columns: ["Alternative", "Choose it when", "Budget anchor"],
           rows: [
-            ["Stay on Shopify", "The catalogue and Paystack app already work", "Plan plus apps plus Paystack’s fee"],
+            ["Stay on Shopify", "The product list and Paystack app already work", "Plan plus apps plus Paystack’s fee"],
             ["WooCommerce", "You want WordPress and will patch it", "Grow hosting from GHS 129 a month, plus the build"],
             ["Custom store", "Roles, branches, or reconciliation do not fit the theme", "Professional from GHS 14,500, 6–10 weeks"],
           ],
@@ -942,13 +942,13 @@ const coreIntentPages: readonly IntentPage[] = [
         ],
       },
       {
-        heading: "How to move the catalogue",
+        heading: "How to move the products",
         paragraphs: [
           "People and Google should land on the product they already know. Export first. Launch second. Cancel Shopify last.",
         ],
         steps: [
           "Export products, customers, and the URLs that already rank or appear in ads.",
-          "Load the catalogue on a staging shop and check variants, prices, and photos.",
+          "Load the product list on a staging shop and check variants, prices, and photos.",
           "Map each old product URL to the new one, or redirect it.",
           "Run a live Mobile Money test and match it to the Paystack settlement.",
           "Point the domain, then watch orders for a week before you close the Shopify plan.",
@@ -959,12 +959,12 @@ const coreIntentPages: readonly IntentPage[] = [
       {
         question: "Can we keep our Shopify products and customers?",
         answer:
-          "Yes. Export the catalogue and customer records, then map the URLs that already rank before the new store goes live.",
+          "Yes. Export the product list and customer records, then map the URLs that already rank before the new store goes live.",
       },
       {
         question: "Which alternative is fastest?",
         answer:
-          "WooCommerce is usually faster when the catalogue is a standard list of products. A custom Professional store takes 6–10 weeks because checkout, webhooks, and the admin are built for your delivery rules.",
+          "WooCommerce is usually faster when the product list is a standard list of products. A custom Professional store takes 6–10 weeks because checkout, webhooks, and the admin are built for your delivery rules.",
       },
       {
         question: "Will a rebuild cost less than Shopify every month?",
@@ -1048,7 +1048,7 @@ const coreIntentPages: readonly IntentPage[] = [
           "Domain privacy is included as a required cart line at GHS 0 on standard registrations.",
       },
       {
-        question: "Can Accra support help with DNS?",
+        question: "Can you help with DNS?",
         answer:
           "Yes. After registration we help point DNS to OceanCyber hosting or your existing host.",
       },
@@ -1070,7 +1070,7 @@ const coreIntentPages: readonly IntentPage[] = [
     slug: "web-hosting-cost-in-ghana",
     title: "Web hosting cost in Ghana (GHS)",
     description:
-      "What web hosting costs in Ghana in 2026: Launch GHS 69/mo, Grow GHS 129/mo, Scale GHS 249/mo. First-year totals, SSL, and Accra support.",
+      "What web hosting costs in Ghana in 2026: Launch GHS 69/mo, Grow GHS 129/mo, Scale GHS 249/mo. First-year totals and SSL.",
     eyebrow: "Hosting guide",
     image: "/images/articles/website-cost-ghana.png",
     imageAlt: "Hosting plan notes and cedis beside a laptop in Accra",
@@ -1124,9 +1124,9 @@ const coreIntentPages: readonly IntentPage[] = [
           "Yes. Let’s Encrypt is free on Launch, Grow, and Scale. Buy PositiveSSL or EV only when you need a named commercial certificate.",
       },
       {
-        question: "Do you support from Accra?",
+        question: "Who helps after I buy?",
         answer:
-          "Yes. Provisioning and DNS help run from the Accra office at 47 Nii Kwashiefio Avenue.",
+          "We help with provisioning and DNS. You can also visit 47 Nii Kwashiefio Avenue.",
       },
       {
         question: "Can I move an existing site?",

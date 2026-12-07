@@ -16,9 +16,10 @@ export function MarketingArticleFigure({ src, alt }: { src: string; alt: string 
       <div className="relative aspect-[16/10] w-full bg-sa-surface/40">
         {external ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={src} alt={alt} className="h-full w-full object-cover" loading="lazy" />
+          <img src={src} alt={alt} className="h-full w-full object-cover" loading="eager" />
         ) : (
           <Image
+            loading="eager"
             src={src}
             alt={alt}
             fill

@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 type SaSectionHeaderProps = {
   eyebrow?: string;
   title: ReactNode;
-  subtitle?: string;
+  subtitle?: ReactNode;
   align?: "left" | "center";
   /** `page` for H1 heroes; `section` for H2 blocks; `display` for rare uppercase labels */
   size?: "section" | "page" | "display";

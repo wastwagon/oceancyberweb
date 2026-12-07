@@ -7,7 +7,7 @@ import {
 } from "@/lib/marketing/company-identity";
 
 const POS_REPLY =
-  "DwumaPOS is website, POS, Marketplace, and shop delivery for Ghana shops, on one stock list. " +
+  "DwumaPOS gives Ghana shops a website, POS, Marketplace, and shop delivery on one stock list. " +
   "Starter is GHS 79/month. Business is GHS 249/month. " +
   "Get started with 30 days on your own shop. Those 30 days start on Business. Then subscribe on Starter or stay on Business. " +
   `Signup is ${DWUMAPOS_SIGNUP_URL}. The label is Get started. Read /guides/dwumapos-for-ghana-shops. ` +
@@ -60,8 +60,8 @@ export function getLocalChatReply(userText: string): string {
     (/\bdesign\b/.test(t) && /\bstud[\s-]?io\b/.test(t))
   ) {
     return (
-      `${AGENCY_WHAT_WE_ARE} in Accra (${AGENCY_IDENTITY_GHANA}). ` +
-      "We are not a studio. We design in Figma and build websites and mobile apps with our own Accra team — see /about or /services."
+      `${AGENCY_WHAT_WE_ARE}. ` +
+      "We design interfaces and build websites and mobile apps. See /about or /services."
     );
   }
 
@@ -84,7 +84,7 @@ export function getLocalChatReply(userText: string): string {
 
   if (/\b(developer|developers|web design company|design company)\b/.test(t)) {
     return (
-      `We are a ${AGENCY_WHAT_WE_ARE.toLowerCase()} — design and engineering in one Accra team. ` +
+      `We design pages and build websites and apps. Packages from GHS 6,000. ` +
       "/services/web-design-in-ghana · /services/web-development-in-ghana"
     );
   }

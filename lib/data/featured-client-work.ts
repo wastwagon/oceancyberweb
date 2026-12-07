@@ -17,7 +17,7 @@ export const featuredClientWork: FeaturedClientWork[] = [
     title: "Fitch Advisory",
     category: "Advisory & Consultancy",
     summary:
-      "Institutional advisory platform for governments, corporates, and investors — services, insights, and sector practices.",
+      "Public website for an Accra advisory firm — services, insights, and sector pages clients can open today.",
     image: siteImagePaths.portfolioLive.fitchAdvisory,
     liveUrl: "https://www.fitchadvisory.com/",
   },
@@ -26,7 +26,7 @@ export const featuredClientWork: FeaturedClientWork[] = [
     title: "Fitch Attorneys",
     category: "Legal Services",
     summary:
-      "Full-service corporate law firm site covering practice areas, sectors, and international affiliations.",
+      "Corporate law firm site covering practice areas, sectors, and how clients get in touch.",
     image: siteImagePaths.portfolioLive.fitchAttorneys,
     liveUrl: "https://www.fitchattorneys.com/",
   },
@@ -35,7 +35,7 @@ export const featuredClientWork: FeaturedClientWork[] = [
     title: "Africa Governance Centre",
     category: "Governance & Policy",
     summary:
-      "Continental governance centre platform for programmes, research, events, and policy engagement.",
+      "Programmes, research, and events site for a continental governance centre.",
     image: siteImagePaths.portfolioLive.africaGovernanceCentre,
     liveUrl: "https://www.africagovernancecentre.org/",
   },
@@ -44,7 +44,7 @@ export const featuredClientWork: FeaturedClientWork[] = [
     title: "ThinQ Shopping",
     category: "E-Commerce & Services",
     summary:
-      "E-commerce and services app experience — product discovery, checkout flows, and mobile-first retail.",
+      "Mobile shopping app with product browsing and Paystack / Mobile Money checkout.",
     image: siteImagePaths.portfolioLive.thinqShopping,
     liveUrl: "https://thinqshopping.app/",
   },

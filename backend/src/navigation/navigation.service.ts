@@ -128,7 +128,7 @@ const DEFAULT_CONFIG = {
     services: {
       title: "Our Services",
       description:
-        "Web design, development, apps, and security for Ghana businesses — one Accra team.",
+        "Web design, development, apps, and security for Ghana businesses. Packages from GHS 6,000.",
       items: [
         {
           heading: "All services",
@@ -142,7 +142,7 @@ const DEFAULT_CONFIG = {
         },
         {
           heading: "UI/UX & brand design",
-          description: "Figma screens and brand work from GHS 3,500.",
+          description: "Brand systems and clickable prototypes from GHS 3,500.",
           link: "/services/ui-ux-design",
         },
         {
@@ -167,7 +167,7 @@ const DEFAULT_CONFIG = {
         },
         {
           heading: "E-commerce",
-          description: "Online stores with catalogue, checkout, and MoMo.",
+          description: "Online stores with products, checkout, and MoMo.",
           link: "/services/ecommerce",
         },
         {
@@ -192,7 +192,7 @@ const DEFAULT_CONFIG = {
         },
         {
           heading: "Web design in Ghana",
-          description: "Same Accra team for teams outside Greater Accra.",
+          description: "Same packages for teams outside Greater Accra.",
           link: "/services/web-design-in-ghana",
         },
         {
@@ -206,7 +206,7 @@ const DEFAULT_CONFIG = {
           link: "/services/web-development-in-ghana",
         },
         {
-          heading: "More local guides",
+          heading: "Accra & Ghana guides",
           description: "Apps, ecommerce, UI/UX, and security — Accra and Ghana pages on the hub.",
           link: "/services#local-guides",
         },
@@ -229,7 +229,7 @@ const DEFAULT_CONFIG = {
         },
         {
           heading: "Web hosting",
-          description: "cPanel hosting from GHS 69/mo with Accra support.",
+          description: "cPanel hosting from GHS 69/mo. Pay in GHS.",
           link: "/hosting",
         },
       ],
@@ -354,7 +354,7 @@ const DEFAULT_CONFIG = {
         {
           heading: "Design process",
           description:
-            "Research, Figma screens, and build-ready design files.",
+            "Research, prototypes, and build-ready design files.",
           link: "/how-we-work#design",
         },
         {
@@ -388,7 +388,7 @@ const DEFAULT_CONFIG = {
         {
           heading: "Pricing",
           description:
-            "Compare packages and indicative investment ranges in GHS.",
+            "Compare packages and starting prices in GHS.",
           link: "/pricing",
         },
         {
@@ -433,7 +433,7 @@ const DEFAULT_CONFIG = {
         },
         {
           heading: "Web hosting",
-          description: "cPanel hosting from GHS 69/mo with Accra support.",
+          description: "cPanel hosting from GHS 69/mo. Pay in GHS.",
           link: "/hosting",
         },
         {
@@ -466,7 +466,7 @@ const DEFAULT_CONFIG = {
         {
           heading: "Pricing",
           description:
-            "Transparent tiers and indicative investment ranges in GHS.",
+            "Transparent tiers and starting prices in GHS.",
           link: "/pricing",
         },
         {

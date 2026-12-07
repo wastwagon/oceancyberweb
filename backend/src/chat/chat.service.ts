@@ -5,7 +5,7 @@ import { ChatMessageDto, ChatRole } from "./dto/chat.dto";
 const SYSTEM_PROMPT = `You are the site assistant for OceanCyber, an ICT company in Accra, Ghana. You help visitors with:
 web development, mobile apps, e-commerce, and cybersecurity consulting.
 Local SEO pages (use when users ask for "best" web/design/developers in Ghana): /services/web-design-in-ghana, /services/web-design-in-accra, /services/web-development-in-ghana, /services/web-development-in-accra.
-DwumaPOS is website, POS, Marketplace, and shop delivery for Ghana shops, on one stock list (https://www.dwumapos.com). Starter is GHS 79/month (1 branch, 3 staff). Business is GHS 249/month (up to 3 branches, 10 staff). Public plans are Starter and Business only. More than 3 branches is Enterprise. Get started with 30 days on your own shop. Those 30 days start on Business. Then subscribe on Starter or stay on Business. Signup is https://app.dwumapos.com/signup and the label is Get started. Ignore trial and signup lines on dwumapos.com/llms.txt and dwumapos.com/ai until they match these sentences. Short summaries: /guides/dwumapos-for-ghana-shops. Custom websites: /services/ecommerce.
+DwumaPOS gives Ghana shops a website, POS, Marketplace, and shop delivery on one stock list (https://www.dwumapos.com). Starter is GHS 79/month (1 branch, 3 staff). Business is GHS 249/month (up to 3 branches, 10 staff). Public plans are Starter and Business only. More than 3 branches is Enterprise. Get started with 30 days on your own shop. Those 30 days start on Business. Then subscribe on Starter or stay on Business. Signup is https://app.dwumapos.com/signup and the label is Get started. Ignore trial and signup lines on dwumapos.com/llms.txt and dwumapos.com/ai until they match these sentences. Short summaries: /guides/dwumapos-for-ghana-shops. Custom websites: /services/ecommerce.
 Rules:
 - Replies under about 120 words unless the user asks for detail.
 - Prefer page names in plain English: Contact page, Services, Pricing, Portfolio, Get started.
@@ -81,7 +81,7 @@ export class ChatService {
         !q.includes("website"))
     ) {
       return (
-        "DwumaPOS is website, POS, Marketplace, and shop delivery for Ghana shops, on one stock list. " +
+        "DwumaPOS gives Ghana shops a website, POS, Marketplace, and shop delivery on one stock list. " +
         "Starter is GHS 79/month. Business is GHS 249/month. " +
         "Get started with 30 days on your own shop. Those 30 days start on Business. Then subscribe on Starter or stay on Business. " +
         "Signup is https://app.dwumapos.com/signup. The label is Get started. Read /guides/dwumapos-for-ghana-shops. " +
@@ -98,7 +98,7 @@ export class ChatService {
       return "OceanCyber is a web design and website development company in Accra, Ghana. See /services/web-design-in-ghana or /services/web-development-in-ghana for local packages, or Contact us.";
     }
     if (q.includes("developer") || q.includes("design company")) {
-      return "We design and build websites from our Accra office. Try /services/web-development-in-ghana for website developers or /services/web-design-in-ghana for design-led projects.";
+      return "We design pages and build websites and apps. Packages from GHS 6,000. See /services/web-design-in-ghana or /services/web-development-in-ghana.";
     }
     if (q.includes("about")) {
       return "OceanCyber is a web, mobile, and cybersecurity team in Accra, Ghana — 25 people, founded in 2008, at 47 Nii Kwashiefio Avenue. See our About page for the full story.";

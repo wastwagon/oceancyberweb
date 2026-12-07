@@ -21,14 +21,14 @@ export const teamMembers: TeamMember[] = [
     initials: "GA",
     role: googleBusinessProfile.founderRole,
     accent: "from-lime-300/30 to-emerald-500/20",
-    bio: "Leads client work and the Accra team that designs, builds, and secures products for Ghana businesses.",
+    bio: "Leads client work and the team that designs, builds, and secures products for Ghana businesses.",
   },
   {
     name: "Sarah Mensah",
     initials: "SM",
     role: "CTO & Lead Architect",
     accent: "from-cyan-300/30 to-blue-500/20",
-    bio: "Owns platform architecture, release quality, and the engineering standards the Accra team ships with.",
+    bio: "Owns platform architecture, release quality, and the engineering standards the team ships with.",
   },
   {
     name: "Kwame Asante",

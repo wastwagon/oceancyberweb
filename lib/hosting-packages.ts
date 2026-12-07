@@ -1,7 +1,7 @@
 /**
  * Marketing tiers for cPanel hosting provisioned from our Namecheap-linked
  * reseller + WHM stack. Prices are in Ghana cedis (GHS); the site can show
- * approximate conversions. Adjust numbers to match your Paystack catalog.
+ * approximate conversions. Adjust numbers to match your Paystack price list.
  */
 export type HostingPackage = {
   id: "launch" | "grow" | "scale";

@@ -11,7 +11,6 @@ import {
 import Link from "next/link";
 import { getIndustryBySlug } from "@/lib/data/industries-catalog";
 import { SITE_CTA, getStartedHref } from "@/lib/marketing/site-cta";
-import { googleBusinessProfile } from "@/lib/startup-agency/google-business";
 import { getPageHeroMotionVariants } from "@/lib/page-hero-motion";
 import { fadeUpProps, revealViewport, staggerDelay } from "@/lib/scroll-reveal";
 import { MarketingRelatedReading } from "@/components/marketing/MarketingRelatedReading";
@@ -131,12 +130,10 @@ export function IndustryPremiumPage({ content }: { content: IndustryPageContent 
       <section className="sa-section relative z-10 border-b border-sa-border">
         <div className="sa-container max-w-3xl text-center">
           <motion.div {...fadeUpProps}>
-            <p className="sa-eyebrow">Accra delivery</p>
-            <h2 className="sa-title mt-4">Built and supported in Accra</h2>
+            <p className="sa-eyebrow">Delivery</p>
+            <h2 className="sa-title mt-4">What the engagement includes</h2>
             <p className="sa-subtitle mx-auto mt-4">
-              {googleBusinessProfile.teamSize}-person team at{" "}
-              {googleBusinessProfile.address.street}. Packages from GHS 6,000 with
-              Paystack and MoMo —{" "}
+              Packages from GHS 6,000, with Paystack or MoMo when you take payment.{" "}
               <Link href="/reviews" className="sa-text-link">
                 read Google reviews
               </Link>{" "}

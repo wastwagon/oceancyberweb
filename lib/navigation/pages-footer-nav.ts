@@ -19,8 +19,41 @@ export function buildFooterServiceLinks(): NavLabelLink[] {
       label: item.heading,
       href: item.link,
     })),
-    { label: "More local guides", href: "/services#local-guides" },
+    { label: "Local guides on services hub", href: "/services#local-guides" },
     { label: "Hosting", href: "/hosting" },
+  ];
+}
+
+/** Lean footer column (~7 links) — capabilities buyers search for; geo pages live on the hub. */
+export function buildFooterServiceColumnLinks(): NavLabelLink[] {
+  const byHeading = (heading: string) => {
+    const item = servicesCapabilityMenuItems.find((i) => i.heading === heading);
+    if (!item) throw new Error(`Missing capability nav item: ${heading}`);
+    return { label: item.heading, href: item.link };
+  };
+
+  return [
+    { label: "All services", href: "/services" },
+    byHeading("Web design"),
+    byHeading("Web development"),
+    byHeading("Mobile apps"),
+    byHeading("E-commerce"),
+    byHeading("Security consulting"),
+    { label: "Hosting", href: "/hosting" },
+    { label: "Accra & Ghana guides", href: "/services#local-guides" },
+  ];
+}
+
+/** Lean footer column — conversion paths; full list stays in footerCompanyLinks / header menus. */
+export function buildFooterCompanyColumnLinks(): NavLabelLink[] {
+  return [
+    { label: "About", href: "/about" },
+    { label: "Portfolio", href: "/portfolio" },
+    { label: "Pricing", href: "/pricing" },
+    { label: "How we work", href: "/how-we-work" },
+    { label: "Reviews", href: "/reviews" },
+    { label: "Guides", href: "/guides" },
+    { label: "Contact", href: "/contact" },
   ];
 }
 

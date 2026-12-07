@@ -3,7 +3,7 @@
  *
  * Prefer over time:
  * - Live client URLs and named work (see /facts, /portfolio, Google reviews)
- * - Fixed GHS packages and office facts
+ * - Published GHS pricing and office facts
  * - Labelled in-house concept work (never as clients)
  *
  * Maps / peer search phrases ("best web design company…") stay on owner geo pages,

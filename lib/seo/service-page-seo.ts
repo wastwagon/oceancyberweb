@@ -16,7 +16,7 @@ export const servicePageSeoEntries: ServicePageSeoEntry[] = [
     path: "/services/web-design",
     name: "Web design services in Ghana",
     description:
-      "Web design for Ghana businesses — company sites, stores, and landing pages from GHS 6,000. Mobile-first UX, SEO-ready builds, Paystack and MoMo when you sell online. {{REVIEWS}}",
+      "Web design for Ghana businesses — company sites and landing pages from GHS 6,000. Phone layouts you approve before we build. {{REVIEWS}}",
     image: serviceImages.webDevelopment,
     offerPriceGhs: 6000,
   },
@@ -24,7 +24,7 @@ export const servicePageSeoEntries: ServicePageSeoEntry[] = [
     path: "/services/web-design-in-ghana",
     name: "Best web design company in Ghana, from GHS 6,000",
     description:
-      "Best web design company in Ghana. Company websites, online stores, and web apps from Accra — packages from GHS 6,000. {{REVIEWS}}",
+      "Best web design company in Ghana. Company sites and landing pages, designed in Accra. Packages from GHS 6,000. {{REVIEWS}}",
     image: serviceImages.webDevelopment,
     offerPriceGhs: 6000,
   },
@@ -32,7 +32,7 @@ export const servicePageSeoEntries: ServicePageSeoEntry[] = [
     path: "/services/web-design-in-accra",
     name: "Best web design company in Accra, from GHS 6,000",
     description:
-      "Best web design company in Accra for company websites and web apps. From GHS 6,000. OceanCyber at 47 Nii Kwashiefio Avenue — {{REVIEWS_LOWER}}.",
+      "Best web design company in Accra for company sites and landing pages. Packages from GHS 6,000. OceanCyber at 47 Nii Kwashiefio Avenue — {{REVIEWS_LOWER}}.",
     image: serviceImages.webDevelopment,
     offerPriceGhs: 6000,
   },
@@ -40,7 +40,7 @@ export const servicePageSeoEntries: ServicePageSeoEntry[] = [
     path: "/services/ui-ux-design",
     name: "UI/UX & brand design",
     description:
-      "Interfaces and brand systems for Ghana teams — from GHS 3,500 for brand UX to full design-and-build bundles. Figma screens and build from one Accra team.",
+      "Interfaces and brand systems for Ghana teams — researched flows, clickable prototypes, then a build when you want both.",
     image: serviceImages.uiUxBrand,
     offerPriceGhs: 3500,
   },
@@ -48,7 +48,7 @@ export const servicePageSeoEntries: ServicePageSeoEntry[] = [
     path: "/services/web-development",
     name: "Web development services",
     description:
-      "Marketing sites and web apps from GHS 6,000 — SEO, speed, and Accra engineering. Also see web development in Accra for local hire searches.",
+      "Marketing sites and web apps from GHS 6,000 — SEO, speed, and Paystack or MoMo when you sell online. Also see web development in Accra for local hire searches.",
     image: serviceImages.webDevelopment,
     offerPriceGhs: 6000,
   },
@@ -56,7 +56,7 @@ export const servicePageSeoEntries: ServicePageSeoEntry[] = [
     path: "/services/software-development",
     name: "Software development services",
     description:
-      "Custom software and internal platforms from GHS 14,500 — Accra engineering for Ghana operations.",
+      "Custom software and internal platforms from GHS 14,500 — staff logins, workflows, and MoMo-aware integrations for Ghana operations.",
     image: serviceImages.webDevelopment,
     offerPriceGhs: 14500,
   },
@@ -64,7 +64,7 @@ export const servicePageSeoEntries: ServicePageSeoEntry[] = [
     path: "/services/mobile-apps",
     name: "Mobile app development services",
     description:
-      "iOS and Android apps from GHS 12,000 per platform — offline-aware flows and store-ready releases from Accra.",
+      "iOS and Android apps from GHS 12,000 per platform — offline-aware flows and store-ready releases.",
     image: serviceImages.mobileApps,
     offerPriceGhs: 12000,
   },
@@ -80,7 +80,7 @@ export const servicePageSeoEntries: ServicePageSeoEntry[] = [
     path: "/services/cybersecurity",
     name: "Security consulting (cyber assessments)",
     description:
-      `${cybersecurityPublicScopeLine()} From GHS 4,500 — same Accra team that builds and hosts your site.`,
+      `${cybersecurityPublicScopeLine()} From GHS 4,500.`,
     image: serviceImages.cyberSecurity,
     offerPriceGhs: 4500,
   },
@@ -95,7 +95,7 @@ export const servicePageSeoEntries: ServicePageSeoEntry[] = [
     path: "/hosting",
     name: "Web hosting in Ghana, from GHS 69/mo",
     description:
-      "cPanel hosting with SSL, backups, and Accra support. Launch from GHS 69 a month. Pay in cedis with Paystack.",
+      "cPanel hosting with SSL and backups. Launch from GHS 69 a month. Pay in cedis with Paystack.",
     image: serviceImages.cloudHosting,
     offerPriceGhs: 69,
   },

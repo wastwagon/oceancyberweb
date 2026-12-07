@@ -69,7 +69,7 @@ export default function HowWeWorkPage() {
 
       <section className="sa-section border-b border-sa-border">
         <div className="sa-container">
-          <h2 className="sa-title mb-4 text-center">Four phases, one Accra team</h2>
+          <h2 className="sa-title mb-4 text-center">Four phases, from the first call to launch</h2>
           <p className="sa-subtitle mx-auto mb-12 max-w-2xl text-center">
             These match the process section on the homepage. Legal, fintech, governance, and
             commerce projects use the same spine with different compliance add-ons.
@@ -102,8 +102,8 @@ export default function HowWeWorkPage() {
             <p className="sa-eyebrow">Design</p>
             <h2 className="sa-title mt-3">Design process built for launch</h2>
             <p className="sa-subtitle mx-auto mt-3">
-              We do not stop at mockups. Research, Figma screens, and the build stay in
-              one delivery thread.
+              We do not stop at mockups. Research, prototypes, and the build stay with
+              one team.
             </p>
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">

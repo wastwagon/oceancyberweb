@@ -30,13 +30,12 @@ export default async function TeamPage() {
         <div className="sa-container max-w-5xl text-center">
           <p className="sa-eyebrow">Team</p>
           <h1 className="sa-title-lg mt-4 text-balance">
-            The Accra team behind the work
+            The people behind the work
           </h1>
           <p className="sa-subtitle mx-auto max-w-3xl">
             OceanCyber is {googleBusinessProfile.teamSize} people at{" "}
-            {googleBusinessProfile.address.street}. You work with founder-led
-            delivery — designers, engineers, and security specialists on the same
-            Accra team.
+            {googleBusinessProfile.address.street}, Accra. You work with the
+            designers, engineers, and security specialists on your project.
           </p>
         </div>
       </section>
@@ -48,6 +47,7 @@ export default async function TeamPage() {
               <div className="relative h-52 w-full shrink-0 md:h-auto md:w-[40%] md:min-h-[240px]">
                 {founder.imageUrl ? (
                   <Image
+                    loading="eager"
                     src={founder.imageUrl}
                     alt={founder.name}
                     fill
@@ -82,7 +82,7 @@ export default async function TeamPage() {
               </h2>
               <p className="mx-auto mb-8 max-w-2xl text-center text-sm leading-relaxed text-sa-muted/80">
                 Named practice leads for engineering, security, and design. The
-                wider delivery team joins every engagement from Accra.
+                wider team of designers and engineers joins every engagement.
               </p>
               <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
                 {leads.map((member) => (
@@ -90,6 +90,7 @@ export default async function TeamPage() {
                     <div className="relative h-44 w-full">
                       {member.imageUrl ? (
                         <Image
+                          loading="eager"
                           src={member.imageUrl}
                           alt={member.name}
                           fill

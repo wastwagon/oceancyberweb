@@ -15,7 +15,6 @@ import { SaPortfolioGallerySection } from "@/components/startup-agency/sections/
 import { SaServicesSection } from "@/components/startup-agency/sections/SaServicesSection";
 import { SaTechSection } from "@/components/startup-agency/sections/SaTechSection";
 import { SaTestimonialsSectionWithData } from "@/components/startup-agency/sections/SaTestimonialsSectionWithData";
-import { SaTrustSection } from "@/components/startup-agency/sections/SaTrustSection";
 import type { HomeTrustContent } from "@/lib/trust/home-trust";
 
 type Props = {
@@ -45,12 +44,11 @@ export function StartupAgencyHomeClassic({ homeTrust }: Props) {
         <SaDwumaPosFlagshipSection />
         <SaPortfolioGallerySection />
         <SaProcessSection />
-
         <Suspense
           fallback={
             <section
               id="testimonials"
-              className="sa-section border-b border-sa-border bg-sa-bg"
+              className="border-b border-sa-border bg-sa-bg py-8 md:py-10"
               aria-busy="true"
             >
               <div className="sa-container">
@@ -61,7 +59,6 @@ export function StartupAgencyHomeClassic({ homeTrust }: Props) {
         >
           <SaTestimonialsSectionWithData />
         </Suspense>
-        <SaTrustSection signals={homeTrust?.trustSignals} />
         <SaPricingSection />
         <SaTechSection />
         <SaHomeFaqSection items={homeTrust?.faqItems} />

@@ -4,7 +4,7 @@ export function ContactPricingCard() {
   return (
     <div className="sa-card border-sa-primary/20 bg-sa-primary/5 p-5">
       <p className="text-sm font-semibold text-sa-primary">
-        Investment
+        Pricing
       </p>
       <p className="mt-2 font-heading text-lg font-bold text-white">
         Packages from GHS 6,000

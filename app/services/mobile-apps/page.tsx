@@ -15,10 +15,9 @@ const content: ServicePageContent = {
   heroSuffix: "",
   heroHighlightTone: "white",
   heroDescription:
-    "iOS and Android apps built in Accra for Ghana phones and data — offline-aware flows, MoMo or Paystack when needed, and help getting into the stores. From GHS 12,000 per platform.",
+    "iOS and Android apps for Ghana phones and data — offline-aware flows, MoMo or Paystack when needed, and help getting into the stores.",
   heroCtaLabel: serviceHeroCta.label,
   heroCtaHref: serviceHeroCta.href,
-  showAtAGlance: true,
   showOwnership: true,
   serviceHubPath: "/services/mobile-apps",
   hireGeoHref: "/services/mobile-app-development-in-accra",
@@ -33,7 +32,7 @@ const content: ServicePageContent = {
     {
       title: "Customer apps",
       description:
-        "Bookings, wallets, catalogs, and account areas that stay usable when the network drops.",
+        "Bookings, wallets, product lists, and account areas that stay usable when the network drops.",
     },
     {
       title: "Staff and field apps",

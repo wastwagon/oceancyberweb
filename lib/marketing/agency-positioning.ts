@@ -33,7 +33,7 @@ export function buildSiteMetaDescription(ctx: SiteMetaContext): string {
   return (
     `${AGENCY_IDENTITY_GHANA}. ${ctx.reviewsOnly}. ` +
     `Websites from GHS 6,000, mobile apps from GHS 12,000, cybersecurity from GHS 4,500. ` +
-    `${ctx.teamSize} people at ${ctx.street}. Custom sites and apps. DwumaPOS is website, POS, Marketplace, and shop delivery for Ghana shops, on one stock list.`
+    `${ctx.teamSize} people at ${ctx.street}. Custom sites and apps. DwumaPOS gives Ghana shops a website, POS, Marketplace, and shop delivery on one stock list.`
   );
 }
 
@@ -58,14 +58,11 @@ export function factsPageMetaDescription(reviewsOnly: string): string {
 }
 
 export function footerTagline(
-  teamSize: number,
+  _teamSize: number,
   foundedYear: number,
-  street = "47 Nii Kwashiefio Avenue",
+  _street = "47 Nii Kwashiefio Avenue",
 ): string {
-  return (
-    `Website and mobile app development from Accra since ${foundedYear}. ` +
-    `A team of ${teamSize} at ${street} — design, engineering, hosting, and security in one place.`
-  );
+  return `Websites, apps, and security from Accra since ${foundedYear}.`;
 }
 
 /** Default social share image (app/opengraph-image.tsx). */

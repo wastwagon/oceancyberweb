@@ -17,9 +17,9 @@ export type IndustryExtrasConfig = {
 export const industryExtras: Partial<Record<string, IndustryExtrasConfig>> = {
   healthcare: {
     proof: {
-      title: "Accra-built platforms with privacy-aware patterns",
+      title: "Platforms with privacy-aware patterns",
       subtitle:
-        "Live Ghana deployments with access control and client portals — patterns we apply to clinics and health operators from our Accra office.",
+        "Live Ghana deployments with access control and client portals — the same patterns we use for clinics and health operators.",
       items: [
         {
           slug: "fitch-advisory",
@@ -48,9 +48,9 @@ export const industryExtras: Partial<Record<string, IndustryExtrasConfig>> = {
   },
   retail: {
     proof: {
-      title: "Accra commerce platforms we have shipped",
+      title: "Commerce platforms we have shipped",
       subtitle:
-        "Live retail deployments with MoMo-ready checkout — built and supported from 47 Nii Kwashiefio Avenue.",
+        "Live retail deployments with MoMo-ready checkout — built and supported for Ghana shops.",
       items: [
         {
           slug: "thinq-shopping",
@@ -66,7 +66,7 @@ export const industryExtras: Partial<Record<string, IndustryExtrasConfig>> = {
           metric: "Live",
           metricLabel: "Online store",
           summary:
-            "Storefront with inventory, accounts, and payments — Accra retail pattern for catalogue-led brands.",
+            "Website with stock, accounts, and payments — a Ghana retail pattern for product-led brands.",
         },
       ],
     },
@@ -127,9 +127,9 @@ export const industryExtras: Partial<Record<string, IndustryExtrasConfig>> = {
   },
   tourism: {
     proof: {
-      title: "Accra hospitality and booking platforms",
+      title: "Hospitality and booking platforms",
       subtitle:
-        "Live tour and destination work with availability, payments, and guest journeys — Accra engineering.",
+        "Live tour and destination work with availability, payments, and guest journeys.",
       items: [
         {
           slug: "tour-world-tourism",
@@ -207,7 +207,7 @@ export const industryExtras: Partial<Record<string, IndustryExtrasConfig>> = {
   },
   "media-entertainment": {
     proof: {
-      title: "Accra content and audience platforms",
+      title: "Content and audience platforms",
       subtitle:
         "Event, media, and programme publishing from live Ghana and continental work.",
       items: [

@@ -23,10 +23,9 @@ const content: ServicePageContent = {
   heroSuffix: "",
   heroHighlightTone: "white",
   heroDescription:
-    "Company websites and web apps for teams in Accra and across Ghana — built for speed on mobile networks, SEO, and Paystack or MoMo when you need checkout. From our office at 47 Nii Kwashiefio Avenue.",
+    "Company websites and web apps for Ghana teams — built for speed on mobile networks, SEO, and Paystack or MoMo when you need checkout.",
   heroCtaLabel: serviceHeroCta.label,
   heroCtaHref: serviceHeroCta.href,
-  showAtAGlance: true,
   showOwnership: true,
   serviceHubPath: "/services/web-development",
   hireGeoHref: "/services/web-development-in-accra",
@@ -96,7 +95,7 @@ const content: ServicePageContent = {
   outcomesEyebrow: "Outcomes",
   outcomesTitle: "Work you can open",
   outcomesSubtitle:
-    "Live Accra clients — results vary by brief and starting point.",
+    "Live client work — results vary by brief and starting point.",
   outcomes: [
     {
       title: "Client portal and booking",
@@ -106,12 +105,12 @@ const content: ServicePageContent = {
     {
       title: "Law firm web presence",
       client: "Fitch Attorneys",
-      result: "Clear service pages and contact paths for Accra clients.",
+      result: "Clear service pages and contact paths for Ghana clients.",
     },
     {
-      title: "Commerce storefront",
+      title: "Commerce website",
       client: "ThinQ Shopping",
-      result: "Catalogue and checkout shaped for Ghana buyers.",
+      result: "Products and checkout shaped for Ghana buyers.",
     },
   ],
   ctaTitle: "Ready to build your next website?",

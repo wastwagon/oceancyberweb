@@ -10,7 +10,7 @@ export const cyberLicenceStatus = cyberServiceMode;
 
 /** Hero and meta for /services/cybersecurity and geo cyber pages. */
 export function cybersecurityPublicScopeLine(): string {
-  return "Security consulting for Ghana sites and apps. We review them and fix the weak spots from our Accra team. We do not provide 24/7 monitoring.";
+  return "Security consulting for Ghana sites and apps. We review them and fix the weak spots. We do not provide 24/7 monitoring.";
 }
 
 /** Short banner on cyber hub and geo pages. */

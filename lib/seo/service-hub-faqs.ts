@@ -22,7 +22,7 @@ export const serviceHubFaqs: Record<string, readonly ServiceFaqJsonLdItem[]> = {
     },
     {
       q: "Do you design and build the website?",
-      a: "Yes. One Accra team handles UX, visual design, and development — including Paystack or Mobile Money when you sell online.",
+      a: "Yes. We design the pages, then build the site. Paystack or Mobile Money is added when you sell online.",
     },
     { q: "Who owns the website files?", a: ownershipAnswer },
     depositFaq,

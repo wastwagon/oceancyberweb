@@ -10,7 +10,7 @@ export const COMPANY_CONTACT_PHONE_DISPLAY = "+233 24 256 5695";
 
 /** Use on both oceancyber.net and dwumapos.com once legal signs off. */
 export const DWUMAPOS_RELATIONSHIP_LINE =
-  "DwumaPOS is made by OceanCyber, Accra, since 2008.";
+  "DwumaPOS is made by OceanCyber.";
 
 /** Off-site listings and directory titles. */
 export const DWUMAPOS_OFF_SITE_DESCRIPTOR =
@@ -34,7 +34,7 @@ export const DWUMAPOS_ENTERPRISE_URL =
 
 /** Canonical product sentence for every OceanCyber surface that describes DwumaPOS. */
 export const DWUMAPOS_PRODUCT_SENTENCE =
-  "DwumaPOS is website, POS, Marketplace, and shop delivery for Ghana shops, on one stock list.";
+  "DwumaPOS gives Ghana shops a website, POS, Marketplace, and shop delivery on one stock list.";
 
 export const DWUMAPOS_TRIAL_SENTENCES =
   "Get started with 30 days on your own shop. Those 30 days start on Business. Then subscribe on Starter or stay on Business.";
@@ -49,7 +49,7 @@ export const DWUMAPOS_ONE_LINE_PITCH = DWUMAPOS_PRODUCT_SENTENCE;
 
 /** Visible SEO line on home + /products — link text is always "DwumaPOS". */
 export const DWUMAPOS_SEO_LINK_SENTENCE_SUFFIX =
-  " is website, POS, Marketplace, and shop delivery for Ghana shops, on one stock list.";
+  " gives Ghana shops a website, POS, Marketplace, and shop delivery on one stock list.";
 
 /** Plain-text SEO line (meta descriptions, llms) — link URL is separate in UI. */
 export const DWUMAPOS_SEO_LINK_PLAIN = `DwumaPOS${DWUMAPOS_SEO_LINK_SENTENCE_SUFFIX}`;

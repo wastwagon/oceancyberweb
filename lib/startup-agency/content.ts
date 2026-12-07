@@ -2,7 +2,7 @@
 
 import { siteImagePaths } from "@/lib/seo/site-image-paths";
 import { publishedLivePortfolioCount } from "@/lib/site-facts";
-import { googleBusinessProfile, trustBlurb } from "@/lib/startup-agency/google-business";
+import { trustBlurb } from "@/lib/startup-agency/google-business";
 import {
   buildHomeFaqItems,
   buildTrustSignals,
@@ -27,7 +27,7 @@ export const heroServiceSlides = [
   {
     title: "Mobile Apps",
     href: "/services/mobile-apps",
-    imageAlt: "Native iOS and Android app experiences designed by OceanCyber",
+    imageAlt: "iOS and Android app screens designed by OceanCyber",
     image: serviceImages.mobileApps,
   },
   {
@@ -149,24 +149,24 @@ export const portfolioConceptWork: readonly WorkPreviewItem[] = [
 ];
 
 export const aboutStats = [
-  { value: `Since ${googleBusinessProfile.foundedYear}`, label: "Accra agency" },
-  { value: String(googleBusinessProfile.teamSize), label: "In-house team" },
-  { value: "Design to launch", label: "One accountable team" },
+  { value: "From GHS 6,000", label: "Company sites" },
+  { value: "From GHS 12,000", label: "Mobile apps" },
+  { value: "From GHS 4,500", label: "Security reviews" },
 ] as const;
 
 /** Homepage “Our Agency” — how we work, not portfolio tiles. */
 export const agencyPillars = [
   {
-    title: "Design in Figma, build in-house",
-    body: "You approve real screens before we write production code.",
+    title: "Approve the design before we build",
+    body: "You review clickable design previews on your phone before we write production code.",
   },
   {
-    title: "One Accra team end to end",
-    body: "Same people from discovery through launch — design, engineering, hosting, and security consulting.",
+    title: "One Accra team through launch",
+    body: "Design, development, hosting, and security stay with the same people from the first call to go-live.",
   },
   {
-    title: "Ghana-ready checkout and hosting",
-    body: "Paystack, MoMo (Mobile Money), and cPanel hosting with prices in cedis on our pricing page.",
+    title: "Priced for Ghana",
+    body: "Paystack, Mobile Money, and cPanel hosting — starting prices published in Ghana cedis.",
   },
 ] as const;
 
@@ -174,62 +174,58 @@ export const portfolioSectionIntro = {
   eyebrow: "Selected work",
   title: "A few highlights from many projects",
   subtitle:
-    `We have delivered sites and apps across law, retail, advisory, and public sector. These ${publishedLivePortfolioCount} live clients are a sample, not our full client list.`,
+    `Live sites for Ghana and regional clients across law, retail, advisory, and public work. These ${publishedLivePortfolioCount} examples are a sample — not our full list.`,
 } as const;
 
 export const trustSignals = buildTrustSignals(fallbackPlaceStats());
 
 export const marqueeTags = [
-  "Web · Mobile · Cloud · Security",
+  "Web · Mobile · Hosting · Security",
   "Paystack & Mobile Money",
-  "Accra office since 2008",
-  "Fixed GHS packages",
+  "Company sites from GHS 6,000",
+  "Built for Ghana mobile networks",
+  "Design & brand systems",
   "cPanel hosting & SSL",
-  "Store-ready mobile apps",
-  "Security assessments",
-  "Design and build in one Accra team",
+  "Apps from GHS 12,000",
+  "Online stores with MoMo checkout",
+  "Security reviews from GHS 4,500",
+  "One Accra team to launch",
 ] as const;
 
 export const serviceCards = [
   {
-    title: "Web Design",
-    desc: "Company sites and landing pages from GHS 6,000 — mobile-first layouts and SEO-ready builds.",
-    href: "/services/web-design",
-    image: serviceImages.webDevelopment,
-  },
-  {
     title: "UI/UX & Brand Design",
-    desc: "Interfaces your customers can use on a phone, with Figma files your developers can build from.",
+    desc: "Layouts and brand systems for phone and desktop. You approve clickable previews before we build.",
     href: "/services/ui-ux-design",
     image: serviceImages.uiUxBrand,
   },
   {
     title: "Web Development",
-    desc: "Fast company websites that load well on Ghana mobile networks — Paystack or MoMo when you sell online.",
+    desc: "Company websites and web apps that load well on Ghana mobile networks — with Paystack or Mobile Money when you sell online.",
     href: "/services/web-development",
     image: serviceImages.webDevelopment,
   },
   {
     title: "Mobile Apps",
-    desc: "iOS and Android apps with offline flows, MoMo payments, and store-ready releases.",
+    desc: "iOS and Android apps that still work when the signal drops, with store submission and Paystack or MoMo when customers pay on the phone.",
     href: "/services/mobile-apps",
     image: serviceImages.mobileApps,
   },
   {
     title: "E-commerce",
-    desc: "Online shops for real orders — catalogue, checkout, MoMo, and a screen your team uses to manage sales.",
+    desc: "Online stores with products, cart, and checkout. Buyers pay with Paystack or Mobile Money; your team manages orders from one screen.",
     href: "/services/ecommerce",
     image: serviceImages.ecommerce,
   },
   {
     title: "Security Consulting",
-    desc: "From GHS 4,500 — we review the site or app and fix the weak spots. Not a 24/7 monitoring service.",
+    desc: "We review your site or app, list the weak spots by risk, and fix the ones you approve. Not round-the-clock monitoring.",
     href: "/services/cybersecurity",
     image: serviceImages.cyberSecurity,
   },
   {
     title: "Cloud Hosting",
-    desc: "Domains, SSL, and hosting with Accra support — billed in GHS so you stay online without unpredictable forex costs.",
+    desc: "cPanel hosting, servers, SSL, and domains — backups and renewals handled by the same Accra project team.",
     href: "/hosting",
     image: serviceImages.cloudHosting,
   },
@@ -237,23 +233,28 @@ export const serviceCards = [
 
 export { deliveryPhases as processSteps } from "@/lib/marketing/delivery-phases";
 
+/** Homepage tech strip — icons mapped in SaTechSection. */
 export const techStack = [
-  "Next.js",
-  "React",
-  "TypeScript",
-  "Tailwind CSS",
-  "AWS",
-  "Paystack",
+  { name: "Next.js", icon: "nextjs" },
+  { name: "React", icon: "react" },
+  { name: "TypeScript", icon: "typescript" },
+  { name: "Tailwind CSS", icon: "tailwind" },
+  { name: "Node.js", icon: "nodejs" },
+  { name: "NestJS", icon: "nestjs" },
+  { name: "PostgreSQL", icon: "postgresql" },
+  { name: "Prisma", icon: "prisma" },
+  { name: "AWS", icon: "aws" },
+  { name: "Docker", icon: "docker" },
+  { name: "Expo", icon: "expo" },
+  { name: "Figma", icon: "figma" },
+  { name: "Paystack", icon: "paystack" },
+  { name: "cPanel", icon: "cpanel" },
+  { name: "Vercel", icon: "vercel" },
+  { name: "GitHub", icon: "github" },
 ] as const;
 
-export const projectChips = [
-  "ThinQ Shopping · MoMo store",
-  "Fitch Advisory · Client portal",
-  "Website from GHS 6,000",
-  "Paystack + MoMo checkout",
-  "cPanel hosting in GHS",
-  "Security assessments from GHS 4,500",
-] as const;
+export type TechStackIconId = (typeof techStack)[number]["icon"];
+
 
 export {
   formatPlanPrice,
@@ -313,27 +314,27 @@ export const blogTeasers = [
     author: "OceanCyber",
   },
   {
-    title: "Cybersecurity Baseline for Ghanaian SMEs in 2026",
-    date: "August 2026",
-    href: "/insights/ghana-sme-cybersecurity-baseline",
-    image: siteImagePaths.insights["ghana-sme-cybersecurity-baseline"],
+    title: "Why cyberattacks on Ghanaian businesses rose 50% in 2024",
+    date: "March 2026",
+    href: "/insights/ghana-cybersecurity-trends",
+    image: siteImagePaths.insights["ghana-cybersecurity-trends"],
     category: "Security",
     author: "OceanCyber Security",
   },
   {
-    title: "Agency vs Hiring In-House: A Cost Map for Accra Teams",
-    date: "July 2026",
-    href: "/insights/agency-vs-hire-ghana",
-    image: siteImagePaths.insights["agency-vs-hire-ghana"],
-    category: "Strategy",
-    author: "OceanCyber",
-  },
-  {
-    title: "Ghana Data Protection Act: What SaaS and Fintech Teams Must Do in 2026",
-    date: "June 2026",
-    href: "/insights/ghana-data-protection-act-2026",
-    image: siteImagePaths.insights["ghana-data-protection-act-2026"],
+    title: "Data privacy and compliance in the digital age",
+    date: "February 2024",
+    href: "/insights/data-privacy-compliance",
+    image: siteImagePaths.insights["data-privacy-compliance"],
     category: "Compliance",
     author: "OceanCyber Compliance",
+  },
+  {
+    title: "Preparing for Ghana's e-commerce boom",
+    date: "January 2026",
+    href: "/insights/ecommerce-growth-ghana",
+    image: siteImagePaths.insights["ecommerce-growth-ghana"],
+    category: "Business",
+    author: "OceanCyber",
   },
 ] as const;

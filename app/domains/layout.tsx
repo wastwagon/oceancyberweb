@@ -7,7 +7,7 @@ import { getServicePageSeo } from "@/lib/seo/service-page-seo";
 const path = "/domains";
 const fallbackTitle = "Buy a domain name in Ghana";
 const fallbackDescription =
-  "Register a domain in Ghana. Search availability, add SSL or hosting, and pay in GHS with Paystack. Accra support from OceanCyber.";
+  "Register a domain in Ghana. Search availability, add SSL or hosting, and pay in GHS with Paystack.";
 
 export const metadata: Metadata = withCanonical(
   {

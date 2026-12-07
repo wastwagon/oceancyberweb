@@ -75,7 +75,7 @@ function InsightCover({
         fill
         className={`object-cover object-center transition duration-700 ease-out group-hover:scale-[1.03] ${className}`}
         sizes={sizes}
-        priority={priority}
+        {...(priority ? { priority: true as const } : { loading: "eager" as const })}
       />
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-sa-bg via-sa-bg/20 to-transparent opacity-90" />
     </>

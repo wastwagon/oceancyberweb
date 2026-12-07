@@ -27,14 +27,14 @@ export function buildAggregateRatingJsonLd(stats: GooglePlaceStats) {
   };
 }
 
-export function formatCompanyPresenceLine(stats: GooglePlaceStats): string {
-  return `OceanCyber is at ${googleBusinessProfile.address.street} in Accra, founded in ${googleBusinessProfile.foundedYear}, with ${googleBusinessProfile.teamSize} people and a ${stats.rating.toFixed(1)} rating from ${stats.reviewCount} Google reviews.`;
+export function formatCompanyPresenceLine(_stats: GooglePlaceStats): string {
+  return "One Accra team designs, builds, hosts, and handles security — with prices published in Ghana cedis.";
 }
 
 export function buildTrustBlurb(stats: GooglePlaceStats) {
   const reviews = formatReviewsTrustLine(stats);
   return {
-    short: `Websites, mobile apps, and cybersecurity from one team. ${googleBusinessProfile.teamSize} people, founded in ${googleBusinessProfile.foundedYear}.`,
+    short: "Company sites from GHS 6,000. Apps from GHS 12,000. Security reviews from GHS 4,500.",
     office: `One office at ${googleBusinessProfile.address.street}, Accra.`,
     seo: `OceanCyber is a web and mobile development agency in Accra — design, engineering, hosting, and security in one team. ${googleBusinessProfile.teamSize} people since ${googleBusinessProfile.foundedYear}, ${reviews.toLowerCase()}. Office: ${googleBusinessProfile.address.street}.`,
     reviewsOnly: reviews,
@@ -56,7 +56,7 @@ export function buildTrustSignals(stats: GooglePlaceStats): TrustSignal[] {
       icon: "award",
       stat: "18+",
       title: "Years in business",
-      body: `Accra-based since ${googleBusinessProfile.foundedYear}, with ${googleBusinessProfile.teamSize} people at ${googleBusinessProfile.address.street}.`,
+      body: "Live client sites you can open before you sign.",
     },
     {
       icon: "star",
@@ -67,52 +67,43 @@ export function buildTrustSignals(stats: GooglePlaceStats): TrustSignal[] {
     {
       icon: "shield",
       stat: "GHS",
-      title: "Fixed packages",
-      body: "Published Startup, Professional, and Enterprise tiers in cedis — scope confirmed before build.",
+      title: "Published pricing",
+      body: "Startup, Professional, and Enterprise tiers — scope confirmed before the build starts.",
     },
   ];
 }
 
 export type HomeFaqItem = { q: string; a: string };
 
-export function buildHomeFaqItems(stats: GooglePlaceStats): HomeFaqItem[] {
-  const { reviewsOnly } = buildTrustBlurb(stats);
+export function buildHomeFaqItems(_stats: GooglePlaceStats): HomeFaqItem[] {
   return [
     {
-      q: "Where is OceanCyber based?",
-      a: `Accra — ${googleBusinessProfile.address.street}. A team of ${googleBusinessProfile.teamSize}, founded in ${googleBusinessProfile.foundedYear}. ${reviewsOnly}. We also publish Accra and Ghana web design guides under Services.`,
+      q: "How much does a company website cost in Ghana?",
+      a: "Starting prices in Ghana cedis: Startup from GHS 6,000 (up to 5 pages), Professional from GHS 14,500 (custom design, up to 12 pages), and Enterprise from GHS 30,000 (larger web systems with a named project lead). After we review your brief, we confirm a fixed quote paid in stages.",
     },
     {
       q: "How do we start a project?",
-      a: "Use Get started or talk to our team on the Contact page. Share goals, budget, and timeline — we reply with the right package or next step. The project calculator gives a rough cedis range.",
+      a: "Use Get started or Contact. Tell us your goals, budget in cedis, and launch date — we reply with the right package or next step. From the pricing page you can also open Estimate in cedis for a rough GHS range before you speak with us.",
     },
     {
-      q: "What services do you offer?",
-      a: "UI/UX, websites, mobile apps, e-commerce, security consulting, and hosting — all from the Accra office. See Services for details.",
+      q: "How long does a build take?",
+      a: "Startup sites usually take 3–5 weeks. Professional builds about 6–10 weeks. Enterprise work is 10–16 weeks or more, depending on scope. You get preview links you can open on your phone at each stage.",
     },
     {
-      q: "Do you offer maintenance?",
-      a: "Yes — retainers and milestone support after launch, sized to your site or app.",
+      q: "What is included in each package?",
+      a: "Startup: a company website, basic search setup, one Paystack or Mobile Money checkout, and 30 days of support. Professional: custom design, analytics, more connections (for example email or SMS), and 90 days of support. Enterprise: a larger web system, staff logins where needed, a security review, and six months of support. Mobile apps are separate — from GHS 12,000 — and are not included in Enterprise web pricing.",
     },
     {
-      q: "How long does a typical build take?",
-      a: "Depends on scope. Small marketing sites move faster; product work is delivered in milestones with regular demos.",
+      q: "Do you set up Paystack and Mobile Money?",
+      a: "Yes. We connect Paystack and Mobile Money (MoMo) on websites and shops so customers can pay the way Ghanaians already pay. The same Accra team can also handle hosting, domains, and SSL.",
     },
     {
-      q: "Do you require a deposit?",
-      a: "Most work uses phased billing tied to milestones — spelled out in the proposal before we start.",
+      q: "Can we change a package or add a mobile app?",
+      a: "Yes. Startup, Professional, and Enterprise are starting points — we match pages, payments, and timeline to your business. An iOS or Android app starts from GHS 12,000 as an add-on on any package.",
     },
     {
-      q: "Can we customise a package?",
-      a: "Yes. Startup, Professional, and Enterprise are starting points — we scope to your constraints. Compare inclusions on the pricing page.",
-    },
-    {
-      q: "What is included in each pricing package?",
-      a: "Startup from GHS 6,000 (up to 5 pages). Professional from GHS 14,500 adds custom UI/UX and analytics. Enterprise from GHS 30,000 covers complex platforms with a dedicated delivery lead.",
-    },
-    {
-      q: "How do you measure success?",
-      a: "We agree goals up front — traffic, sales, staff time saved, or security fixes — and review them after launch.",
+      q: "How do you bill, and what support do we get after launch?",
+      a: "Most projects are paid in stages tied to agreed deliverables, written in the proposal before we start. Support is included for 30 days (Startup), 90 days (Professional), or 6 months (Enterprise). After that you can keep a monthly care plan if you want ongoing help.",
     },
   ];
 }

@@ -5,7 +5,7 @@ export { deliveryPhases } from "@/lib/marketing/delivery-phases";
 export const designPhases = [
   {
     title: "Discover",
-    body: "Talk to your team, map how people use the product, and agree what success looks like before design starts.",
+    body: "Talk to your team, map how people use the website or app, and agree what success looks like before design starts.",
   },
   {
     title: "Wireframe",
@@ -13,7 +13,7 @@ export const designPhases = [
   },
   {
     title: "Prototype",
-    body: "Clickable Figma screens you can tap through on a phone before we write code.",
+    body: "Clickable screens you can tap through on a phone before we write code.",
   },
   {
     title: "Design system",
@@ -27,8 +27,8 @@ export const designPhases = [
 
 export const engagementModels = [
   {
-    title: "Fixed milestone delivery",
-    body: "Best for defined products with clear scope — websites, portals, apps with agreed phases and acceptance criteria.",
+    title: "Fixed-price milestones",
+    body: "Best for defined websites, portals, and apps with agreed phases and acceptance criteria.",
     fit: "Ideal when you need a launch date and board-visible milestones.",
     priceHint: "Packages from GHS 6,000",
   },
@@ -40,7 +40,7 @@ export const engagementModels = [
   },
   {
     title: "Retainer & evolution",
-    body: "Ongoing product, security, and infrastructure support after launch — tuned to your roadmap.",
+    body: "Ongoing website, app, security, and infrastructure support after launch — tuned to your roadmap.",
     fit: "Ideal when you want a long-term partner, not a one-off vendor.",
     priceHint: "Care retainers from GHS 850/mo",
   },
@@ -48,7 +48,7 @@ export const engagementModels = [
 
 export const clientCommitments = [
   {
-    title: "Named delivery lead",
+    title: "Named project lead",
     body: "One accountable lead coordinates design, engineering, and client communication — you are never lost in a ticket queue.",
   },
   {
@@ -57,11 +57,11 @@ export const clientCommitments = [
   },
   {
     title: "Security as standard",
-    body: "Identity, logging, and resilience treated as product requirements — especially for legal, fintech, and public-sector work.",
+    body: "Identity, logging, and resilience treated as requirements — especially for legal, fintech, and public-sector work.",
   },
   {
     title: "Honest scoping",
-    body: "We use the project cost estimator and Get started intake to filter mismatches early — scoped delivery with clear milestones, not lowball bait-and-switch.",
+    body: "We use the project cost estimator and Get started intake to filter mismatches early — scoped work with clear milestones, not lowball bait-and-switch.",
   },
 ] as const;
 

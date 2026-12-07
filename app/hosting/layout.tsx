@@ -5,7 +5,7 @@ import { serviceImages } from "@/lib/startup-agency/service-images";
 
 const title = "Web hosting in Ghana, from GHS 69/mo";
 const description =
-  "cPanel hosting with SSL, backups, and Accra support. Launch from GHS 69 a month. Pay in Ghana cedis with Paystack.";
+  "cPanel hosting with SSL and backups. Launch from GHS 69 a month. Pay in Ghana cedis with Paystack.";
 
 export const metadata: Metadata = withCanonical(
   {

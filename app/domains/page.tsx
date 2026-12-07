@@ -21,7 +21,7 @@ export default function DomainsPage() {
           </h1>
           <p className="sa-lead mx-auto mt-3">
             Search availability, then add SSL or hosting. Checkout in Ghana cedis
-            with Paystack — Accra support when you need it.
+            with Paystack. We help with DNS and renewals when you need it.
           </p>
 
           <div className="mx-auto mt-12 max-w-3xl">

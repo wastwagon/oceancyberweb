@@ -42,13 +42,6 @@ export function SaHeroSection({ tagline = heroTagline, heroReviewsLine }: Props)
               hoveredIndex !== null ? "bg-black/45 backdrop-blur-md" : ""
             }`}
           >
-          <div className="mb-4 flex items-center gap-3 rounded-full border border-white/20 bg-black/40 px-4 py-2 backdrop-blur-md">
-            <span className="h-1.5 w-1.5 rounded-full bg-sa-primary" />
-            <span className="text-sm font-medium text-white/80">
-              {googleBusinessProfile.teamSize} people · founded{" "}
-              {googleBusinessProfile.foundedYear}
-            </span>
-          </div>
           <h1 className="sa-title-lg mx-auto max-w-2xl text-balance text-center">
             {HOME_HERO_H1}
           </h1>
@@ -105,6 +98,7 @@ export function SaHeroSection({ tagline = heroTagline, heroReviewsLine }: Props)
         {hoveredSlide ? (
           <div className="absolute inset-0 z-0 hidden md:block">
             <Image
+              loading="eager"
               src={hoveredSlide.image}
               alt={hoveredSlide.imageAlt}
               fill

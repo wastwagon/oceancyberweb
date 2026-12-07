@@ -176,7 +176,7 @@ export const insightPosts: InsightPost[] = [
     paragraphs: [
       "Ghana's e-commerce trajectory is less about storefront aesthetics and more about whether delivery windows, returns, and mobile payments match how people in Ghana actually buy.",
       "Operators preparing for the next growth wave should prioritise inventory visibility, carrier integrations with realistic SLA messaging, and checkout flows that surface fees before confirmation. Campaign traffic amplifies weak ops faster than it fixes them.",
-      "Platform choices should support scale without re-platforming every year — catalogue tooling, promo engines, and reporting that finance and marketing both trust. Teams that build operational muscle early compound gains when demand spikes.",
+      "Platform choices should support scale without re-platforming every year — product tools, promo engines, and reporting that finance and marketing both trust. Teams that build operational muscle early compound gains when demand spikes.",
     ],
     image: insightCoverPath("ecommerce-growth-ghana"),
     category: "Business",

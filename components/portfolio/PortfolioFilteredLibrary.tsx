@@ -65,6 +65,7 @@ function PortfolioLibraryCard({
       >
         <div className="relative min-h-[260px] overflow-hidden md:min-h-[300px]">
           <Image
+            loading="eager"
             src={project.image}
             alt={project.title}
             fill
